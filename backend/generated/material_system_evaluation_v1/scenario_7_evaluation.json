@@ -1,0 +1,101 @@
+{
+    "passed": true,
+    "total_requirements": 35,
+    "successful_requirements": 35,
+    "unresolved_requirements": 0,
+    "coverage_percentage": 100.0,
+    "evaluated_materials": 80,
+    "metrics": {
+        "unique_requirements": {
+            "passed": 1,
+            "total": 1,
+            "percentage": 100.0
+        },
+        "selection_consistency": {
+            "passed": 35,
+            "total": 35,
+            "percentage": 100.0
+        },
+        "primary_exists": {
+            "passed": 35,
+            "total": 35,
+            "percentage": 100.0
+        },
+        "ranking_consistency": {
+            "passed": 35,
+            "total": 35,
+            "percentage": 100.0
+        },
+        "score_order": {
+            "passed": 35,
+            "total": 35,
+            "percentage": 100.0
+        },
+        "catalogue_membership": {
+            "passed": 80,
+            "total": 80,
+            "percentage": 100.0
+        },
+        "category_compatibility": {
+            "passed": 80,
+            "total": 80,
+            "percentage": 100.0
+        },
+        "room_compatibility": {
+            "passed": 80,
+            "total": 80,
+            "percentage": 100.0
+        },
+        "budget_compatibility": {
+            "passed": 80,
+            "total": 80,
+            "percentage": 100.0
+        },
+        "application_safety": {
+            "passed": 80,
+            "total": 80,
+            "percentage": 100.0
+        },
+        "score_range": {
+            "passed": 80,
+            "total": 80,
+            "percentage": 100.0
+        },
+        "limitations_preserved": {
+            "passed": 80,
+            "total": 80,
+            "percentage": 100.0
+        },
+        "retrieval_grounding": {
+            "passed": 80,
+            "total": 80,
+            "percentage": 100.0
+        },
+        "coverage_consistency": {
+            "passed": 1,
+            "total": 1,
+            "percentage": 100.0
+        },
+        "engineering_disclaimer": {
+            "passed": 1,
+            "total": 1,
+            "percentage": 100.0
+        }
+    },
+    "violations": [],
+    "unresolved_details": [],
+    "scenario": "Unknown climate",
+    "floorplan": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\diverse_prompt_tests_v2\\test_20261130_192732_287572\\architectural_floorplan.json",
+    "preferences": {
+        "location": "Not specified",
+        "budget": "standard",
+        "climate": "unknown",
+        "style": "modern",
+        "maintenance": "low",
+        "eco_friendly": false
+    },
+    "offline": false,
+    "execution_seconds": 0.39,
+    "semantic_retrieval_count": 35,
+    "rag_status": "deterministic_fallback"
+}

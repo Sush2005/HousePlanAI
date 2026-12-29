@@ -1,0 +1,28 @@
+Generate a modern Indian 2BHK residential architectural floor plan on a rectangular plot measuring 40 feet × 50 feet.
+
+The house should contain:
+- 1 spacious living room near the main entrance.
+- 1 master bedroom with an attached bathroom.
+- 1 additional bedroom.
+- 1 common bathroom accessible from the living area.
+- 1 kitchen positioned near the dining area.
+- 1 dining room connected to the living room.
+- 1 small storage room.
+- 1 landscaped garden with green lawn and plants.
+- 1 dedicated car parking space for a single car.
+
+Spatial and architectural requirements:
+1. Place the garden in the front portion of the plot, leaving sufficient space for the house.
+2. Provide a dedicated parking area near the main entrance with sufficient space for a car.
+3. Keep the living room close to the main entrance.
+4. Place the dining room adjacent to the kitchen.
+5. Keep the master bedroom private and away from the main entrance.
+6. Connect the attached bathroom directly to the master bedroom.
+7. Position the common bathroom so that it is accessible from common areas.
+8. Ensure that all indoor rooms are contained within the building footprint.
+9. Ensure that the garden and parking areas are outside the building footprint but within the plot boundary.
+10. Avoid overlapping rooms and outdoor spaces.
+11. Maintain practical room dimensions and efficient space utilization.
+12. Provide proper room connectivity and access from the main entrance.
+
+Generate a clean, well-organized 2D architectural floor plan with clearly identifiable rooms, walls, doors, windows, garden and parking areas. Use realistic room proportions and maintain a functional residential layout.

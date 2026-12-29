@@ -1,0 +1,84 @@
+{
+  "plot": {
+    "width": 45,
+    "length": 55,
+    "unit": "ft"
+  },
+  "house_type": "3BHK",
+  "rooms": [
+    {
+      "id": "living_1",
+      "type": "LivingRoom",
+      "size": "large"
+    },
+    {
+      "id": "master_1",
+      "type": "MasterRoom",
+      "size": "large"
+    },
+    {
+      "id": "common_1",
+      "type": "CommonRoom",
+      "size": "medium"
+    },
+    {
+      "id": "common_2",
+      "type": "CommonRoom",
+      "size": "medium"
+    },
+    {
+      "id": "attached_bath_1",
+      "type": "Bathroom",
+      "size": "small",
+      "attached_to": "master_1"
+    },
+    {
+      "id": "common_bath_1",
+      "type": "Bathroom",
+      "size": "small"
+    },
+    {
+      "id": "kitchen_1",
+      "type": "Kitchen",
+      "size": "medium"
+    },
+    {
+      "id": "dining_1",
+      "type": "DiningRoom",
+      "size": "medium"
+    },
+    {
+      "id": "pooja_1",
+      "type": "PoojaRoom",
+      "size": "small"
+    },
+    {
+      "id": "parking_1",
+      "type": "Parking",
+      "size": "large"
+    },
+    {
+      "id": "balcony_1",
+      "type": "Balcony",
+      "size": "small",
+      "attached_to": "common_1"
+    }
+  ],
+  "relationships": [
+    {
+      "room_a": "master_1",
+      "relation": "access",
+      "room_b": "attached_bath_1"
+    },
+    {
+      "room_a": "kitchen_1",
+      "relation": "near",
+      "room_b": "dining_1"
+    },
+    {
+      "room_a": "common_1",
+      "relation": "access",
+      "room_b": "balcony_1"
+    }
+  ]
+}

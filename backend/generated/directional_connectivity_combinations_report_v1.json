@@ -1,0 +1,240 @@
+{
+    "version": "1.0",
+    "stage": "directional_connectivity_combinations",
+    "success": true,
+    "valid_configurations": 8,
+    "total_room_instances": 64,
+    "total_directional_requirements": 21,
+    "total_explicit_connectivity_requirements": 16,
+    "total_verified_attachments": 16,
+    "total_mandatory_connectivity_requirements": 32,
+    "total_mandatory_spatial_requirements": 53,
+    "total_unique_contacts": 32,
+    "total_checked_room_pairs": 224,
+    "average_directional_satisfaction": 100.0,
+    "average_mandatory_connectivity_satisfaction": 100.0,
+    "combined_constraints_verified": true,
+    "room_order_independence_verified": true,
+    "doors_verified": false,
+    "circulation_verified": false,
+    "architectural_plan_complete": false,
+    "tests_passed": 691,
+    "case_reports": [
+        {
+            "case": "Kitchen left of dining with access",
+            "status": "SUCCESS",
+            "solver_status": "OPTIMAL",
+            "total_rooms": 8,
+            "directional_requirements": 1,
+            "explicit_connectivity_requirements": 1,
+            "attachments": 2,
+            "attachment_mapping": {
+                "bathroom_1": "master_1",
+                "garden_1": "master_1"
+            },
+            "mandatory_connectivity_requirements": 3,
+            "total_mandatory_spatial_requirements": 4,
+            "unique_contacts": 3,
+            "checked_room_pairs": 28,
+            "directional_satisfaction": 100.0,
+            "mandatory_connectivity_satisfaction": 100.0,
+            "execution_statistics": {
+                "wall_time_seconds": 0.0305529,
+                "user_time_seconds": 0.0305529,
+                "deterministic_time": 0.0011941918555200739,
+                "num_conflicts": 4,
+                "num_branches": 819,
+                "num_booleans": 145
+            }
+        },
+        {
+            "case": "Master behind living with connection",
+            "status": "SUCCESS",
+            "solver_status": "OPTIMAL",
+            "total_rooms": 8,
+            "directional_requirements": 1,
+            "explicit_connectivity_requirements": 1,
+            "attachments": 2,
+            "attachment_mapping": {
+                "bathroom_1": "master_1",
+                "garden_1": "master_1"
+            },
+            "mandatory_connectivity_requirements": 3,
+            "total_mandatory_spatial_requirements": 4,
+            "unique_contacts": 3,
+            "checked_room_pairs": 28,
+            "directional_satisfaction": 100.0,
+            "mandatory_connectivity_satisfaction": 100.0,
+            "execution_statistics": {
+                "wall_time_seconds": 0.0289235,
+                "user_time_seconds": 0.0289236,
+                "deterministic_time": 0.001317621055520086,
+                "num_conflicts": 11,
+                "num_branches": 930,
+                "num_booleans": 151
+            }
+        },
+        {
+            "case": "Bathroom right of attached master",
+            "status": "SUCCESS",
+            "solver_status": "OPTIMAL",
+            "total_rooms": 8,
+            "directional_requirements": 1,
+            "explicit_connectivity_requirements": 0,
+            "attachments": 2,
+            "attachment_mapping": {
+                "bathroom_1": "master_1",
+                "garden_1": "master_1"
+            },
+            "mandatory_connectivity_requirements": 2,
+            "total_mandatory_spatial_requirements": 3,
+            "unique_contacts": 2,
+            "checked_room_pairs": 28,
+            "directional_satisfaction": 100.0,
+            "mandatory_connectivity_satisfaction": 100.0,
+            "execution_statistics": {
+                "wall_time_seconds": 0.0316142,
+                "user_time_seconds": 0.031614300000000005,
+                "deterministic_time": 0.0014331295225351443,
+                "num_conflicts": 18,
+                "num_branches": 1255,
+                "num_booleans": 150
+            }
+        },
+        {
+            "case": "Garden behind attached master",
+            "status": "SUCCESS",
+            "solver_status": "OPTIMAL",
+            "total_rooms": 8,
+            "directional_requirements": 1,
+            "explicit_connectivity_requirements": 0,
+            "attachments": 2,
+            "attachment_mapping": {
+                "bathroom_1": "master_1",
+                "garden_1": "master_1"
+            },
+            "mandatory_connectivity_requirements": 2,
+            "total_mandatory_spatial_requirements": 3,
+            "unique_contacts": 2,
+            "checked_room_pairs": 28,
+            "directional_satisfaction": 100.0,
+            "mandatory_connectivity_satisfaction": 100.0,
+            "execution_statistics": {
+                "wall_time_seconds": 0.0325955,
+                "user_time_seconds": 0.0325956,
+                "deterministic_time": 0.0012072313768284357,
+                "num_conflicts": 25,
+                "num_branches": 827,
+                "num_booleans": 142
+            }
+        },
+        {
+            "case": "Front parking with living access",
+            "status": "SUCCESS",
+            "solver_status": "OPTIMAL",
+            "total_rooms": 8,
+            "directional_requirements": 2,
+            "explicit_connectivity_requirements": 1,
+            "attachments": 2,
+            "attachment_mapping": {
+                "bathroom_1": "master_1",
+                "garden_1": "master_1"
+            },
+            "mandatory_connectivity_requirements": 3,
+            "total_mandatory_spatial_requirements": 5,
+            "unique_contacts": 3,
+            "checked_room_pairs": 28,
+            "directional_satisfaction": 100.0,
+            "mandatory_connectivity_satisfaction": 100.0,
+            "execution_statistics": {
+                "wall_time_seconds": 0.0319979,
+                "user_time_seconds": 0.031998,
+                "deterministic_time": 0.0017831299351807254,
+                "num_conflicts": 52,
+                "num_branches": 1224,
+                "num_booleans": 146
+            }
+        },
+        {
+            "case": "Central living with connections",
+            "status": "SUCCESS",
+            "solver_status": "OPTIMAL",
+            "total_rooms": 8,
+            "directional_requirements": 1,
+            "explicit_connectivity_requirements": 3,
+            "attachments": 2,
+            "attachment_mapping": {
+                "bathroom_1": "master_1",
+                "garden_1": "master_1"
+            },
+            "mandatory_connectivity_requirements": 5,
+            "total_mandatory_spatial_requirements": 6,
+            "unique_contacts": 5,
+            "checked_room_pairs": 28,
+            "directional_satisfaction": 100.0,
+            "mandatory_connectivity_satisfaction": 100.0,
+            "execution_statistics": {
+                "wall_time_seconds": 0.031675100000000005,
+                "user_time_seconds": 0.0316752,
+                "deterministic_time": 0.0016239876874601699,
+                "num_conflicts": 22,
+                "num_branches": 1078,
+                "num_booleans": 166
+            }
+        },
+        {
+            "case": "Complex combined house",
+            "status": "SUCCESS",
+            "solver_status": "OPTIMAL",
+            "total_rooms": 8,
+            "directional_requirements": 7,
+            "explicit_connectivity_requirements": 5,
+            "attachments": 2,
+            "attachment_mapping": {
+                "bathroom_1": "master_1",
+                "garden_1": "master_1"
+            },
+            "mandatory_connectivity_requirements": 7,
+            "total_mandatory_spatial_requirements": 14,
+            "unique_contacts": 7,
+            "checked_room_pairs": 28,
+            "directional_satisfaction": 100.0,
+            "mandatory_connectivity_satisfaction": 100.0,
+            "execution_statistics": {
+                "wall_time_seconds": 0.028674900000000003,
+                "user_time_seconds": 0.028674900000000003,
+                "deterministic_time": 0.0011569745490683885,
+                "num_conflicts": 40,
+                "num_branches": 476,
+                "num_booleans": 118
+            }
+        },
+        {
+            "case": "Reversed complex house",
+            "status": "SUCCESS",
+            "solver_status": "OPTIMAL",
+            "total_rooms": 8,
+            "directional_requirements": 7,
+            "explicit_connectivity_requirements": 5,
+            "attachments": 2,
+            "attachment_mapping": {
+                "garden_1": "master_1",
+                "bathroom_1": "master_1"
+            },
+            "mandatory_connectivity_requirements": 7,
+            "total_mandatory_spatial_requirements": 14,
+            "unique_contacts": 7,
+            "checked_room_pairs": 28,
+            "directional_satisfaction": 100.0,
+            "mandatory_connectivity_satisfaction": 100.0,
+            "execution_statistics": {
+                "wall_time_seconds": 0.028669000000000004,
+                "user_time_seconds": 0.028669000000000004,
+                "deterministic_time": 0.0011480164490683853,
+                "num_conflicts": 39,
+                "num_branches": 461,
+                "num_booleans": 120
+            }
+        }
+    ]
+}

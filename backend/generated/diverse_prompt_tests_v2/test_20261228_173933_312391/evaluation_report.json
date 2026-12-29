@@ -1,0 +1,30 @@
+{
+    "pipeline_version": "2.0",
+    "success": false,
+    "status": "FAILED",
+    "prompt": "Design a single-storey north-facing 2BHK house on a 40 by 50 feet plot. Include a living room measuring exactly 15 by 16 feet in the northern region, a master bedroom measuring exactly 12 by 14 feet in the southwest region, and a common bedroom measuring exactly 11 by 12 feet in the northwest region. Provide an attached bathroom measuring 5 by 8 feet for the master bedroom and a common bathroom measuring 5 by 7 feet. Place a kitchen measuring exactly 10 by 10 feet in the southeast region. Include a dining room measuring approximately 10 by 12 feet near the kitchen. Preserve bedroom privacy and minimize unused indoor space. Do not include parking, garden or balcony.",
+    "mode": "existing_json",
+    "parser_used": "existing_json",
+    "router": null,
+    "architectural_preferences": null,
+    "specification_review": {
+        "required": false,
+        "approved": null
+    },
+    "output_directory": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\diverse_prompt_tests_v2\\test_20261228_173933_312391",
+    "stages": {
+        "1. INTELLIGENT PARSING": {
+            "skipped": true,
+            "reason": "Existing JSON specification"
+        }
+    },
+    "evaluation": null,
+    "failure_stage": "1C. VASTU SPECIFICATION",
+    "error": "Vastu facing conflicts with the architectural plot facing.",
+    "vastu_preferences": {
+        "enabled": true,
+        "plot_facing": "east",
+        "mode": "balanced"
+    },
+    "total_execution_seconds": 0.002
+}

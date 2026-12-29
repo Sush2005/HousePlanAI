@@ -1,0 +1,229 @@
+{
+    "version": "1.0",
+    "success": true,
+    "reference_frame": "plot",
+    "reference_frame_confirmed": false,
+    "target_count": 7,
+    "target_parameter_count": 28,
+    "position_weight": 1,
+    "size_weight": 3,
+    "targets": [
+        {
+            "room_id": "living_1",
+            "room_type": "LivingRoom",
+            "normalized_prediction": {
+                "center_x": 0.46952664852142334,
+                "center_y": 0.39932534098625183,
+                "width": 0.35470327734947205,
+                "length": 0.4316127598285675
+            },
+            "targets": {
+                "center_x2": 676,
+                "center_y2": 671,
+                "width": 255,
+                "length": 363
+            },
+            "weights": {
+                "center_x2": 1,
+                "center_y2": 1,
+                "width": 3,
+                "length": 3
+            },
+            "priority": "soft",
+            "source": "HouseTune_V2.1",
+            "reference_frame": "plot",
+            "unit": "inch",
+            "center_coordinate_scale": 2
+        },
+        {
+            "room_id": "master_1",
+            "room_type": "MasterRoom",
+            "normalized_prediction": {
+                "center_x": 0.24025079607963562,
+                "center_y": 0.46059703826904297,
+                "width": 0.1895512491464615,
+                "length": 0.22889208793640137
+            },
+            "targets": {
+                "center_x2": 346,
+                "center_y2": 774,
+                "width": 136,
+                "length": 192
+            },
+            "weights": {
+                "center_x2": 1,
+                "center_y2": 1,
+                "width": 3,
+                "length": 3
+            },
+            "priority": "soft",
+            "source": "HouseTune_V2.1",
+            "reference_frame": "plot",
+            "unit": "inch",
+            "center_coordinate_scale": 2
+        },
+        {
+            "room_id": "common_1",
+            "room_type": "CommonRoom",
+            "normalized_prediction": {
+                "center_x": 0.7327333092689514,
+                "center_y": 0.44399580359458923,
+                "width": 0.15710344910621643,
+                "length": 0.18933746218681335
+            },
+            "targets": {
+                "center_x2": 1055,
+                "center_y2": 746,
+                "width": 113,
+                "length": 159
+            },
+            "weights": {
+                "center_x2": 1,
+                "center_y2": 1,
+                "width": 3,
+                "length": 3
+            },
+            "priority": "soft",
+            "source": "HouseTune_V2.1",
+            "reference_frame": "plot",
+            "unit": "inch",
+            "center_coordinate_scale": 2
+        },
+        {
+            "room_id": "bath_1",
+            "room_type": "Bathroom",
+            "normalized_prediction": {
+                "center_x": 0.7218220233917236,
+                "center_y": 0.5638390779495239,
+                "width": 0.10248193889856339,
+                "length": 0.10557425022125244
+            },
+            "targets": {
+                "center_x2": 1039,
+                "center_y2": 947,
+                "width": 74,
+                "length": 89
+            },
+            "weights": {
+                "center_x2": 1,
+                "center_y2": 1,
+                "width": 3,
+                "length": 3
+            },
+            "priority": "soft",
+            "source": "HouseTune_V2.1",
+            "reference_frame": "plot",
+            "unit": "inch",
+            "center_coordinate_scale": 2
+        },
+        {
+            "room_id": "kitchen_1",
+            "room_type": "Kitchen",
+            "normalized_prediction": {
+                "center_x": 0.6606321930885315,
+                "center_y": 0.7005274891853333,
+                "width": 0.12444546818733215,
+                "length": 0.12895581126213074
+            },
+            "targets": {
+                "center_x2": 951,
+                "center_y2": 1177,
+                "width": 90,
+                "length": 108
+            },
+            "weights": {
+                "center_x2": 1,
+                "center_y2": 1,
+                "width": 3,
+                "length": 3
+            },
+            "priority": "soft",
+            "source": "HouseTune_V2.1",
+            "reference_frame": "plot",
+            "unit": "inch",
+            "center_coordinate_scale": 2
+        },
+        {
+            "room_id": "dining_1",
+            "room_type": "DiningRoom",
+            "normalized_prediction": {
+                "center_x": 0.4574180245399475,
+                "center_y": 0.6827608346939087,
+                "width": 0.1826300323009491,
+                "length": 0.15436303615570068
+            },
+            "targets": {
+                "center_x2": 659,
+                "center_y2": 1147,
+                "width": 131,
+                "length": 130
+            },
+            "weights": {
+                "center_x2": 1,
+                "center_y2": 1,
+                "width": 3,
+                "length": 3
+            },
+            "priority": "soft",
+            "source": "HouseTune_V2.1",
+            "reference_frame": "plot",
+            "unit": "inch",
+            "center_coordinate_scale": 2
+        },
+        {
+            "room_id": "attached_bath",
+            "room_type": "Bathroom",
+            "normalized_prediction": {
+                "center_x": 0.4645443260669708,
+                "center_y": 0.4600418210029602,
+                "width": 0.10490205138921738,
+                "length": 0.1129225641489029
+            },
+            "targets": {
+                "center_x2": 669,
+                "center_y2": 773,
+                "width": 76,
+                "length": 95
+            },
+            "weights": {
+                "center_x2": 1,
+                "center_y2": 1,
+                "width": 3,
+                "length": 3
+            },
+            "priority": "soft",
+            "source": "HouseTune_V2.1",
+            "reference_frame": "plot",
+            "unit": "inch",
+            "center_coordinate_scale": 2
+        }
+    ],
+    "excluded_room_ids": [
+        "pooja_1",
+        "garden_1",
+        "parking_1"
+    ],
+    "plot": {
+        "width": 720,
+        "length": 840,
+        "area": 604800,
+        "unit": "inch",
+        "width_ft": 60.0,
+        "length_ft": 70.0,
+        "area_sqft": 4200.0,
+        "facing": null,
+        "coordinate_system": {
+            "origin": "top_left",
+            "x_direction": "right",
+            "y_direction": "down",
+            "rear": "top",
+            "front": "bottom",
+            "left": "left",
+            "right": "right"
+        }
+    },
+    "hard_constraints_modified": false,
+    "warnings": [
+        "Plot-relative scaling is an experimental assumption pending training normalization verification."
+    ]
+}

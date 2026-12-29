@@ -1,0 +1,8 @@
+{
+    "version": "1.0",
+    "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+    "embedding_dimension": 384,
+    "max_length": 256,
+    "document_count": 48,
+    "fingerprint": "48b58186d72ae0c48a93811932910619dfff505619cec97024ebd10df8b601ef"
+}

@@ -1,0 +1,18 @@
+Design a practical single-floor 2BHK residential house on a 40 ft × 50 ft rectangular plot.
+
+Include:
+- One spacious living room near the main entrance.
+- One master bedroom with one attached bathroom.
+- One additional bedroom.
+- One common bathroom accessible from the living area.
+- One kitchen connected directly to the dining room.
+- One dining room positioned between the living room and kitchen.
+- One small storage room near the kitchen.
+- One garden in the front-left corner of the plot.
+- One single-car parking space in the front-right corner, close to the main entrance.
+
+Keep the garden and parking outside the building footprint but within the plot boundary. Place all indoor rooms inside the building footprint.
+
+Ensure that all rooms have practical dimensions, sufficient circulation space and no overlapping areas. Provide convenient access between connected rooms. Keep the building layout compact and suitable for an Indian family.
+
+Generate a clear 2D architectural floor plan with room labels, dimensions, walls, doors and windows. Prioritize functional room arrangement and accessibility.

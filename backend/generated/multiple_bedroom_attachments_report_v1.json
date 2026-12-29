@@ -1,0 +1,196 @@
+{
+    "version": "1.0",
+    "stage": "multiple_bedroom_attachments",
+    "success": true,
+    "valid_configurations": 7,
+    "invalid_configurations_rejected": 3,
+    "total_room_instances": 59,
+    "total_verified_attachments": 20,
+    "total_checked_room_pairs": 239,
+    "total_unique_contacts": 52,
+    "average_mandatory_satisfaction": 100.0,
+    "room_order_independence_verified": true,
+    "doors_verified": false,
+    "circulation_verified": false,
+    "architectural_plan_complete": false,
+    "tests_passed": 570,
+    "case_reports": [
+        {
+            "case": "Two bedroom suites",
+            "status": "SUCCESS",
+            "solver_status": "OPTIMAL",
+            "total_rooms": 7,
+            "checked_room_pairs": 21,
+            "attachments": 2,
+            "attachment_mapping": {
+                "bathroom_1": "master_1",
+                "bathroom_2": "common_1"
+            },
+            "unique_contacts": 6,
+            "mandatory_satisfaction": 100.0,
+            "execution_statistics": {
+                "wall_time_seconds": 0.0242991,
+                "user_time_seconds": 0.0242991,
+                "deterministic_time": 0.00104945499059504,
+                "num_conflicts": 8,
+                "num_branches": 746,
+                "num_booleans": 129
+            }
+        },
+        {
+            "case": "Three bedroom suites",
+            "status": "SUCCESS",
+            "solver_status": "OPTIMAL",
+            "total_rooms": 9,
+            "checked_room_pairs": 36,
+            "attachments": 3,
+            "attachment_mapping": {
+                "bathroom_1": "master_1",
+                "bathroom_2": "common_1",
+                "bathroom_3": "common_2"
+            },
+            "unique_contacts": 8,
+            "mandatory_satisfaction": 100.0,
+            "execution_statistics": {
+                "wall_time_seconds": 0.0416501,
+                "user_time_seconds": 0.041650200000000005,
+                "deterministic_time": 0.0036731282513395823,
+                "num_conflicts": 46,
+                "num_branches": 1493,
+                "num_booleans": 200
+            }
+        },
+        {
+            "case": "Four bedroom suites",
+            "status": "SUCCESS",
+            "solver_status": "OPTIMAL",
+            "total_rooms": 11,
+            "checked_room_pairs": 55,
+            "attachments": 4,
+            "attachment_mapping": {
+                "bathroom_1": "master_1",
+                "bathroom_2": "common_1",
+                "bathroom_3": "common_2",
+                "bathroom_4": "common_3"
+            },
+            "unique_contacts": 10,
+            "mandatory_satisfaction": 100.0,
+            "execution_statistics": {
+                "wall_time_seconds": 0.7405266,
+                "user_time_seconds": 0.7405267000000001,
+                "deterministic_time": 0.2529761966666358,
+                "num_conflicts": 6394,
+                "num_branches": 42104,
+                "num_booleans": 1962
+            }
+        },
+        {
+            "case": "Four suites with common bathroom",
+            "status": "SUCCESS",
+            "solver_status": "OPTIMAL",
+            "total_rooms": 12,
+            "checked_room_pairs": 66,
+            "attachments": 4,
+            "attachment_mapping": {
+                "bathroom_1": "master_1",
+                "bathroom_2": "common_1",
+                "bathroom_3": "common_2",
+                "bathroom_4": "common_3"
+            },
+            "unique_contacts": 11,
+            "mandatory_satisfaction": 100.0,
+            "execution_statistics": {
+                "wall_time_seconds": 0.2816649,
+                "user_time_seconds": 0.2816649,
+                "deterministic_time": 0.07237042818867105,
+                "num_conflicts": 2125,
+                "num_branches": 16030,
+                "num_booleans": 772
+            }
+        },
+        {
+            "case": "Multiple master bedrooms",
+            "status": "SUCCESS",
+            "solver_status": "OPTIMAL",
+            "total_rooms": 6,
+            "checked_room_pairs": 15,
+            "attachments": 2,
+            "attachment_mapping": {
+                "bathroom_1": "master_1",
+                "bathroom_2": "master_2"
+            },
+            "unique_contacts": 5,
+            "mandatory_satisfaction": 100.0,
+            "execution_statistics": {
+                "wall_time_seconds": 0.019049,
+                "user_time_seconds": 0.019049,
+                "deterministic_time": 0.0009495390597000482,
+                "num_conflicts": 34,
+                "num_branches": 796,
+                "num_booleans": 94
+            }
+        },
+        {
+            "case": "Multiple bathrooms for one bedroom",
+            "status": "SUCCESS",
+            "solver_status": "OPTIMAL",
+            "total_rooms": 5,
+            "checked_room_pairs": 10,
+            "attachments": 2,
+            "attachment_mapping": {
+                "bathroom_1": "master_1",
+                "bathroom_2": "master_1"
+            },
+            "unique_contacts": 4,
+            "mandatory_satisfaction": 100.0,
+            "execution_statistics": {
+                "wall_time_seconds": 0.014672900000000001,
+                "user_time_seconds": 0.014673,
+                "deterministic_time": 0.0005520356617900199,
+                "num_conflicts": 6,
+                "num_branches": 425,
+                "num_booleans": 72
+            }
+        },
+        {
+            "case": "Reversed room ordering",
+            "status": "SUCCESS",
+            "solver_status": "OPTIMAL",
+            "total_rooms": 9,
+            "checked_room_pairs": 36,
+            "attachments": 3,
+            "attachment_mapping": {
+                "bathroom_3": "common_2",
+                "bathroom_2": "common_1",
+                "bathroom_1": "master_1"
+            },
+            "unique_contacts": 8,
+            "mandatory_satisfaction": 100.0,
+            "execution_statistics": {
+                "wall_time_seconds": 0.035923300000000005,
+                "user_time_seconds": 0.035923300000000005,
+                "deterministic_time": 0.0024352015513400367,
+                "num_conflicts": 51,
+                "num_branches": 2048,
+                "num_booleans": 200
+            }
+        }
+    ],
+    "invalid_reports": [
+        {
+            "case": "Bathroom attached to kitchen",
+            "status": "MODEL_BUILD_REJECTED",
+            "correctly_rejected": true
+        },
+        {
+            "case": "Nonexistent attachment parent",
+            "status": "MODEL_BUILD_REJECTED",
+            "correctly_rejected": true
+        },
+        {
+            "case": "Bathroom attached to itself",
+            "status": "MODEL_BUILD_REJECTED",
+            "correctly_rejected": true
+        }
+    ]
+}

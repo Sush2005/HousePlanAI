@@ -1,0 +1,126 @@
+{
+    "pipeline_version": "2.0",
+    "success": true,
+    "status": "SUCCESS",
+    "prompt": "Design a single-storey north-facing 2BHK house on a 40 by 50 feet plot. Include a living room measuring exactly 15 by 16 feet in the northern region, a master bedroom measuring exactly 12 by 14 feet in the southwest region, and a common bedroom measuring exactly 11 by 12 feet in the northwest region. Provide an attached bathroom measuring 5 by 8 feet for the master bedroom and a common bathroom measuring 5 by 8 feet. Place a kitchen measuring exactly 11 by 10 feet in the southeast region. Include a dining room measuring approximately 10 by 12 feet near the kitchen. Preserve bedroom privacy and minimize unused indoor space. Do not include parking, garden or balcony.",
+    "mode": "existing_json",
+    "parser_used": "existing_json",
+    "router": null,
+    "architectural_preferences": null,
+    "specification_review": {
+        "required": false,
+        "approved": null
+    },
+    "output_directory": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\diverse_prompt_tests_v2\\test_20261130_185712_775740",
+    "stages": {
+        "1. INTELLIGENT PARSING": {
+            "skipped": true,
+            "reason": "Existing JSON specification"
+        },
+        "2. SPECIFICATION VALIDATION": {
+            "execution_success": true,
+            "elapsed_seconds": 0.0
+        },
+        "3. HOUSETUNE INFERENCE": {
+            "execution_success": true,
+            "elapsed_seconds": 0.257
+        },
+        "4. HYBRID SPATIAL SOLVER": {
+            "execution_success": true,
+            "elapsed_seconds": 3.021
+        },
+        "5. COMPACTNESS REFINEMENT": {
+            "execution_success": true,
+            "elapsed_seconds": 0.524
+        },
+        "6. ACCESSIBILITY REPAIR": {
+            "execution_success": true,
+            "elapsed_seconds": 1.207
+        },
+        "7. DOOR PLANNING": {
+            "execution_success": true,
+            "elapsed_seconds": 0.001
+        },
+        "8. ARCHITECTURAL RENDERING": {
+            "execution_success": true,
+            "elapsed_seconds": 0.667
+        },
+        "9. FINAL EVALUATION": {
+            "execution_success": true,
+            "elapsed_seconds": 0.001
+        }
+    },
+    "evaluation": {
+        "success": true,
+        "geometry_and_rendering_passed": true,
+        "checks": {
+            "room_preservation": true,
+            "mandatory_geometry": true,
+            "geometry_verification": true,
+            "area_conservation": true,
+            "door_verification": true,
+            "full_indoor_door_accessibility": true,
+            "main_entrance": true,
+            "wall_coverage": true,
+            "opening_consistency": true,
+            "rendering_success": true,
+            "exported_files_exist": true
+        },
+        "checks_passed": 11,
+        "total_checks": 11,
+        "check_pass_percentage": 100.0,
+        "room_preservation": {
+            "success": true,
+            "expected_room_count": 7,
+            "actual_room_count": 7,
+            "missing_rooms": [],
+            "unexpected_rooms": [],
+            "incorrect_room_types": [],
+            "duplicate_room_ids": false
+        },
+        "requested_door_connections": {
+            "all_evaluated_connections_have_direct_doors": true,
+            "satisfied": [],
+            "unsatisfied": [],
+            "outdoor_connections_not_evaluated": []
+        },
+        "area_summary": {
+            "building_area_sqft": 910.0,
+            "occupied_area_sqft": 856.0,
+            "unallocated_area_sqft": 54.0,
+            "building_utilization_percentage": 94.06593406593406,
+            "unallocated_percentage": 5.934065934065933,
+            "area_conservation_verified": true
+        },
+        "gap_free_geometry": false,
+        "door_accessibility_percentage": 100.0,
+        "internal_door_count": 6,
+        "total_door_count": 7,
+        "wall_summary": {
+            "wall_count": 36,
+            "interior_wall_count": 24,
+            "exterior_wall_count": 12,
+            "wall_segment_count": 48,
+            "door_count": 7,
+            "window_candidate_count": 5
+        },
+        "warnings": [
+            "door_2: only 5 inches of wall remains near a junction. Physical clearance requires review.",
+            "Some indoor space remains unallocated."
+        ],
+        "natural_language_fidelity_verified": false,
+        "soft_preference_satisfaction_verified": false,
+        "swing_clearance_verified": false,
+        "outdoor_access_verified": false,
+        "structural_safety_verified": false,
+        "construction_ready": false
+    },
+    "failure_stage": null,
+    "error": null,
+    "files": {
+        "png": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\diverse_prompt_tests_v2\\test_20261130_185712_775740\\architectural_floorplan.png",
+        "svg": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\diverse_prompt_tests_v2\\test_20261130_185712_775740\\architectural_floorplan.svg",
+        "json": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\diverse_prompt_tests_v2\\test_20261130_185712_775740\\architectural_floorplan.json"
+    },
+    "total_execution_seconds": 5.696
+}

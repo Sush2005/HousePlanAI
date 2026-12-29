@@ -1,0 +1,405 @@
+{
+    "success": true,
+    "version": "1.0",
+    "model_metadata": {
+        "version": "1.0",
+        "device": "cpu",
+        "checkpoint": "D:\\Sushmitha\\HousePlanAI\\backend\\models\\epoch_20.pt",
+        "checkpoint_version": "v2.1",
+        "epoch": "19",
+        "model_parameters": 6658564,
+        "text_hidden_dim": 768,
+        "load_time_seconds": 3.457012200000463
+    },
+    "active_room_count": 7,
+    "predictions": [
+        {
+            "slot": 0,
+            "room_id": "living_1",
+            "room_type": "LivingRoom",
+            "initial_geometry": {
+                "center_x": 0.5,
+                "center_y": 0.5,
+                "width": 0.3555000126361847,
+                "length": 0.4336000084877014
+            },
+            "predicted_geometry": {
+                "center_x": 0.4719218611717224,
+                "center_y": 0.39665722846984863,
+                "width": 0.3604484796524048,
+                "length": 0.44004660844802856
+            },
+            "mean_absolute_geometry_change": 0.03570399433374405,
+            "unit": "normalized"
+        },
+        {
+            "slot": 1,
+            "room_id": "master_1",
+            "room_type": "MasterRoom",
+            "initial_geometry": {
+                "center_x": 0.2199999988079071,
+                "center_y": 0.5,
+                "width": 0.1875,
+                "length": 0.22660000622272491
+            },
+            "predicted_geometry": {
+                "center_x": 0.2415912002325058,
+                "center_y": 0.4322938621044159,
+                "width": 0.17549821734428406,
+                "length": 0.2579331696033478
+            },
+            "mean_absolute_geometry_change": 0.0331580713391304,
+            "unit": "normalized"
+        },
+        {
+            "slot": 2,
+            "room_id": "bedroom_1",
+            "room_type": "CommonRoom",
+            "initial_geometry": {
+                "center_x": 0.7799999713897705,
+                "center_y": 0.5,
+                "width": 0.1679999977350235,
+                "length": 0.1875
+            },
+            "predicted_geometry": {
+                "center_x": 0.6815996766090393,
+                "center_y": 0.441464900970459,
+                "width": 0.17006392776966095,
+                "length": 0.20832648873329163
+            },
+            "mean_absolute_geometry_change": 0.044956453144550323,
+            "unit": "normalized"
+        },
+        {
+            "slot": 3,
+            "room_id": "bathroom_1",
+            "room_type": "Bathroom",
+            "initial_geometry": {
+                "center_x": 0.5,
+                "center_y": 0.2199999988079071,
+                "width": 0.10939999669790268,
+                "length": 0.10939999669790268
+            },
+            "predicted_geometry": {
+                "center_x": 0.5147773027420044,
+                "center_y": 0.35836029052734375,
+                "width": 0.10469605773687363,
+                "length": 0.10417214035987854
+            },
+            "mean_absolute_geometry_change": 0.04076734744012356,
+            "unit": "normalized"
+        },
+        {
+            "slot": 4,
+            "room_id": "bathroom_2",
+            "room_type": "Bathroom",
+            "initial_geometry": {
+                "center_x": 0.7400000095367432,
+                "center_y": 0.6600000262260437,
+                "width": 0.10939999669790268,
+                "length": 0.10939999669790268
+            },
+            "predicted_geometry": {
+                "center_x": 0.714467465877533,
+                "center_y": 0.6134392023086548,
+                "width": 0.09915369004011154,
+                "length": 0.11026464402675629
+            },
+            "mean_absolute_geometry_change": 0.020801080390810966,
+            "unit": "normalized"
+        },
+        {
+            "slot": 5,
+            "room_id": "kitchen_1",
+            "room_type": "Kitchen",
+            "initial_geometry": {
+                "center_x": 0.699999988079071,
+                "center_y": 0.800000011920929,
+                "width": 0.13279999792575836,
+                "length": 0.13279999792575836
+            },
+            "predicted_geometry": {
+                "center_x": 0.7122113108634949,
+                "center_y": 0.7103179097175598,
+                "width": 0.12882529199123383,
+                "length": 0.1354883313179016
+            },
+            "mean_absolute_geometry_change": 0.02713911607861519,
+            "unit": "normalized"
+        },
+        {
+            "slot": 6,
+            "room_id": "dining_1",
+            "room_type": "DiningRoom",
+            "initial_geometry": {
+                "center_x": 0.5,
+                "center_y": 0.800000011920929,
+                "width": 0.16410000622272491,
+                "length": 0.1581999957561493
+            },
+            "predicted_geometry": {
+                "center_x": 0.45092421770095825,
+                "center_y": 0.7067161798477173,
+                "width": 0.16794423758983612,
+                "length": 0.14199009537696838
+            },
+            "mean_absolute_geometry_change": 0.04060343652963638,
+            "unit": "normalized"
+        }
+    ],
+    "slot_to_room": {
+        "0": {
+            "id": "living_1",
+            "type": "LivingRoom",
+            "size": "medium"
+        },
+        "1": {
+            "id": "master_1",
+            "type": "MasterRoom",
+            "size": "medium"
+        },
+        "2": {
+            "id": "bedroom_1",
+            "type": "CommonRoom",
+            "size": "medium"
+        },
+        "3": {
+            "id": "bathroom_1",
+            "type": "Bathroom",
+            "size": "medium"
+        },
+        "4": {
+            "id": "bathroom_2",
+            "type": "Bathroom",
+            "size": "medium"
+        },
+        "5": {
+            "id": "kitchen_1",
+            "type": "Kitchen",
+            "size": "medium"
+        },
+        "6": {
+            "id": "dining_1",
+            "type": "DiningRoom",
+            "size": "medium"
+        }
+    },
+    "complete_spec": {
+        "schema_version": "2.0",
+        "plot": {
+            "width": 30.0,
+            "length": 40.0,
+            "unit": "ft",
+            "facing": null,
+            "area_sqft": 1200.0,
+            "aspect_ratio": 0.75,
+            "original_dimensions": {
+                "width": 30.0,
+                "length": 40.0,
+                "unit": "ft"
+            }
+        },
+        "building": {
+            "total_floors": 1,
+            "floor_level": 0
+        },
+        "house_type": "2BHK",
+        "rooms": [
+            {
+                "id": "living_1",
+                "type": "LivingRoom",
+                "size": "medium",
+                "dimensions": null,
+                "area": null,
+                "attached_to": null
+            },
+            {
+                "id": "master_1",
+                "type": "MasterRoom",
+                "size": null,
+                "dimensions": null,
+                "area": null,
+                "attached_to": null
+            },
+            {
+                "id": "bedroom_1",
+                "type": "CommonRoom",
+                "size": null,
+                "dimensions": null,
+                "area": null,
+                "attached_to": null
+            },
+            {
+                "id": "bathroom_1",
+                "type": "Bathroom",
+                "size": null,
+                "dimensions": null,
+                "area": null,
+                "attached_to": "master_1"
+            },
+            {
+                "id": "bathroom_2",
+                "type": "Bathroom",
+                "size": null,
+                "dimensions": null,
+                "area": null,
+                "attached_to": null
+            },
+            {
+                "id": "kitchen_1",
+                "type": "Kitchen",
+                "size": null,
+                "dimensions": null,
+                "area": null,
+                "attached_to": null
+            },
+            {
+                "id": "dining_1",
+                "type": "DiningRoom",
+                "size": null,
+                "dimensions": null,
+                "area": null,
+                "attached_to": null
+            }
+        ],
+        "relationships": [
+            {
+                "type": "located_in",
+                "source": "living_1",
+                "location": "front",
+                "priority": "hard",
+                "weight": null
+            },
+            {
+                "type": "located_in",
+                "source": "master_1",
+                "location": "left",
+                "priority": "hard",
+                "weight": null
+            },
+            {
+                "type": "located_in",
+                "source": "bedroom_1",
+                "location": "right",
+                "priority": "hard",
+                "weight": null
+            },
+            {
+                "type": "located_in",
+                "source": "kitchen_1",
+                "location": "rear",
+                "priority": "hard",
+                "weight": null
+            },
+            {
+                "type": "near",
+                "source": "dining_1",
+                "target": "kitchen_1",
+                "priority": "soft",
+                "weight": 5
+            }
+        ],
+        "validation": {
+            "success": true,
+            "warnings": [],
+            "area_summary": {
+                "total_min_area_sqft": 0.0,
+                "plot_area_sqft": 1200.0,
+                "remaining_area_upper_bound_sqft": 1200.0,
+                "room_area_bounds": {
+                    "living_1": {
+                        "min_area_sqft": 0.0,
+                        "max_area_sqft": 1200.0
+                    },
+                    "master_1": {
+                        "min_area_sqft": 0.0,
+                        "max_area_sqft": 1200.0
+                    },
+                    "bedroom_1": {
+                        "min_area_sqft": 0.0,
+                        "max_area_sqft": 1200.0
+                    },
+                    "bathroom_1": {
+                        "min_area_sqft": 0.0,
+                        "max_area_sqft": 1200.0
+                    },
+                    "bathroom_2": {
+                        "min_area_sqft": 0.0,
+                        "max_area_sqft": 1200.0
+                    },
+                    "kitchen_1": {
+                        "min_area_sqft": 0.0,
+                        "max_area_sqft": 1200.0
+                    },
+                    "dining_1": {
+                        "min_area_sqft": 0.0,
+                        "max_area_sqft": 1200.0
+                    }
+                }
+            },
+            "allowed_locations": {
+                "living_1": [
+                    "front_center",
+                    "front_left",
+                    "front_right"
+                ],
+                "master_1": [
+                    "front_left",
+                    "middle_left",
+                    "rear_left"
+                ],
+                "bedroom_1": [
+                    "front_right",
+                    "middle_right",
+                    "rear_right"
+                ],
+                "kitchen_1": [
+                    "rear_center",
+                    "rear_left",
+                    "rear_right"
+                ]
+            },
+            "allowed_plot_region_bounds": {
+                "living_1": {
+                    "min_x": 0,
+                    "max_x": 3,
+                    "min_y": 2,
+                    "max_y": 3,
+                    "coordinate_scale": 3,
+                    "inclusive_boundaries": true
+                },
+                "master_1": {
+                    "min_x": 0,
+                    "max_x": 1,
+                    "min_y": 0,
+                    "max_y": 3,
+                    "coordinate_scale": 3,
+                    "inclusive_boundaries": true
+                },
+                "bedroom_1": {
+                    "min_x": 2,
+                    "max_x": 3,
+                    "min_y": 0,
+                    "max_y": 3,
+                    "coordinate_scale": 3,
+                    "inclusive_boundaries": true
+                },
+                "kitchen_1": {
+                    "min_x": 0,
+                    "max_x": 3,
+                    "min_y": 0,
+                    "max_y": 1,
+                    "coordinate_scale": 3,
+                    "inclusive_boundaries": true
+                }
+            },
+            "building_central_rooms": [],
+            "hard_relationship_count": 4,
+            "soft_relationship_count": 1
+        }
+    },
+    "warnings": [],
+    "inference_time_seconds": 0.19315910000295844,
+    "solver_integrated": false,
+    "architectural_geometry_verified": false
+}

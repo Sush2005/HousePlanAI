@@ -1,0 +1,16 @@
+{
+    "version": "1.0",
+    "success": true,
+    "geometry_modified": false,
+    "doors_rendered": false,
+    "files": {
+        "optimized_png": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\visualizations_v1\\optimized_floorplan.png",
+        "baseline_png": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\visualizations_v1\\baseline_floorplan.png",
+        "comparison_png": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\visualizations_v1\\floorplan_comparison.png",
+        "optimized_svg": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\visualizations_v1\\optimized_floorplan.svg",
+        "baseline_svg": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\visualizations_v1\\baseline_floorplan.svg",
+        "comparison_svg": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\visualizations_v1\\floorplan_comparison.svg"
+    },
+    "total_files": 6,
+    "tests_passed": 81
+}

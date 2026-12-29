@@ -1,0 +1,1639 @@
+{
+    "version": "1.0",
+    "materials": [
+        {
+            "id": "wall_aac_001",
+            "name": "AAC Blocks",
+            "category": "wall",
+            "description": "Lightweight autoclaved aerated concrete masonry blocks with thermal insulation properties.",
+            "suitable_rooms": [
+                "Building"
+            ],
+            "budget_levels": [
+                "standard",
+                "premium"
+            ],
+            "suitable_climates": [
+                "hot_humid",
+                "hot_dry",
+                "moderate"
+            ],
+            "styles": [
+                "modern",
+                "traditional",
+                "minimalist",
+                "contemporary"
+            ],
+            "durability": 4,
+            "maintenance": "low",
+            "eco_friendly": true,
+            "advantages": [
+                "Lightweight",
+                "Good thermal insulation",
+                "Easy to cut and install"
+            ],
+            "limitations": [
+                "Requires suitable mortar and installation practices",
+                "Requires appropriate moisture protection",
+                "Structural suitability requires professional verification"
+            ],
+            "sources": []
+        },
+        {
+            "id": "floor_vitrified_001",
+            "name": "Vitrified Tiles",
+            "category": "flooring",
+            "description": "Dense flooring tiles with low water absorption and easy maintenance.",
+            "suitable_rooms": [
+                "LivingRoom",
+                "MasterRoom",
+                "CommonRoom",
+                "DiningRoom",
+                "PoojaRoom",
+                "Storage"
+            ],
+            "budget_levels": [
+                "standard",
+                "premium"
+            ],
+            "suitable_climates": [
+                "all"
+            ],
+            "styles": [
+                "modern",
+                "minimalist",
+                "contemporary"
+            ],
+            "durability": 4,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "advantages": [
+                "Easy to clean",
+                "Low water absorption",
+                "Available in various finishes"
+            ],
+            "limitations": [
+                "Polished finishes may become slippery when wet",
+                "Requires proper installation"
+            ],
+            "sources": []
+        },
+        {
+            "id": "roof_clay_001",
+            "name": "Clay Roof Tiles",
+            "category": "roofing",
+            "description": "Traditional roofing tiles suitable for appropriately designed sloping roof systems.",
+            "suitable_rooms": [
+                "Building"
+            ],
+            "budget_levels": [
+                "standard",
+                "premium"
+            ],
+            "suitable_climates": [
+                "hot_humid",
+                "hot_dry",
+                "moderate",
+                "heavy_rainfall"
+            ],
+            "styles": [
+                "traditional",
+                "contemporary"
+            ],
+            "durability": 4,
+            "maintenance": "medium",
+            "eco_friendly": true,
+            "advantages": [
+                "Traditional appearance",
+                "Potential thermal comfort benefits",
+                "Individual tiles can be replaced"
+            ],
+            "limitations": [
+                "Requires a suitable supporting roof structure",
+                "Requires appropriate roof slope and drainage"
+            ],
+            "sources": []
+        },
+        {
+            "id": "door_wpc_001",
+            "name": "WPC Doors",
+            "category": "door",
+            "description": "Wood plastic composite doors offering moisture resistance and low maintenance.",
+            "suitable_rooms": [
+                "Bathroom",
+                "Kitchen",
+                "MasterRoom",
+                "CommonRoom",
+                "Storage"
+            ],
+            "budget_levels": [
+                "economy",
+                "standard"
+            ],
+            "suitable_climates": [
+                "all"
+            ],
+            "styles": [
+                "modern",
+                "minimalist",
+                "contemporary"
+            ],
+            "durability": 4,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "advantages": [
+                "Moisture resistant",
+                "Low maintenance",
+                "Resistant to termite damage"
+            ],
+            "limitations": [
+                "Performance depends on product quality",
+                "Not every product is suitable for exterior or security doors"
+            ],
+            "sources": []
+        },
+        {
+            "id": "window_upvc_001",
+            "name": "uPVC Windows",
+            "category": "window",
+            "description": "Low-maintenance window frames with good moisture and corrosion resistance.",
+            "suitable_rooms": [
+                "LivingRoom",
+                "MasterRoom",
+                "CommonRoom",
+                "Kitchen",
+                "DiningRoom",
+                "Bathroom"
+            ],
+            "budget_levels": [
+                "standard",
+                "premium"
+            ],
+            "suitable_climates": [
+                "all"
+            ],
+            "styles": [
+                "modern",
+                "minimalist",
+                "contemporary"
+            ],
+            "durability": 4,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "advantages": [
+                "Low maintenance",
+                "Moisture resistant",
+                "Good sealing when properly installed"
+            ],
+            "limitations": [
+                "Quality varies by manufacturer",
+                "Requires suitable glazing and installation"
+            ],
+            "sources": []
+        },
+        {
+            "id": "finish_emulsion_001",
+            "name": "Water-Based Emulsion Paint",
+            "category": "wall_finish",
+            "description": "Water-based decorative paint suitable for properly prepared interior walls.",
+            "suitable_rooms": [
+                "LivingRoom",
+                "MasterRoom",
+                "CommonRoom",
+                "DiningRoom",
+                "PoojaRoom",
+                "Storage"
+            ],
+            "budget_levels": [
+                "economy",
+                "standard",
+                "premium"
+            ],
+            "suitable_climates": [
+                "all"
+            ],
+            "styles": [
+                "all"
+            ],
+            "durability": 3,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "advantages": [
+                "Available in many colours",
+                "Easy application",
+                "Washable variants are available"
+            ],
+            "limitations": [
+                "Requires proper surface preparation",
+                "May require periodic repainting"
+            ],
+            "sources": []
+        },
+        {
+            "id": "waterproof_cement_001",
+            "name": "Cementitious Waterproofing",
+            "category": "waterproofing",
+            "description": "Cement-based waterproofing coating for suitable concrete and masonry substrates.",
+            "suitable_rooms": [
+                "Bathroom",
+                "Kitchen"
+            ],
+            "budget_levels": [
+                "economy",
+                "standard"
+            ],
+            "suitable_climates": [
+                "all"
+            ],
+            "styles": [
+                "all"
+            ],
+            "durability": 4,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "advantages": [
+                "Suitable for many wet-area applications",
+                "Compatible with cement-based substrates"
+            ],
+            "limitations": [
+                "Requires correct surface preparation",
+                "Movement joints and cracks need appropriate treatment"
+            ],
+            "sources": []
+        },
+        {
+            "id": "counter_granite_001",
+            "name": "Granite Countertop",
+            "category": "countertop",
+            "description": "Natural stone countertop suitable for residential kitchen work surfaces.",
+            "suitable_rooms": [
+                "Kitchen"
+            ],
+            "budget_levels": [
+                "standard",
+                "premium"
+            ],
+            "suitable_climates": [
+                "all"
+            ],
+            "styles": [
+                "all"
+            ],
+            "durability": 5,
+            "maintenance": "medium",
+            "eco_friendly": false,
+            "advantages": [
+                "Durable",
+                "Good heat resistance",
+                "Natural appearance"
+            ],
+            "limitations": [
+                "Some varieties require periodic sealing",
+                "Requires adequate support"
+            ],
+            "sources": []
+        },
+        {
+            "id": "outdoor_paver_001",
+            "name": "Concrete Paver Blocks",
+            "category": "outdoor_surface",
+            "description": "Modular concrete paving blocks suitable for outdoor paths and appropriately designed parking surfaces.",
+            "suitable_rooms": [
+                "Garden",
+                "Parking"
+            ],
+            "budget_levels": [
+                "economy",
+                "standard"
+            ],
+            "suitable_climates": [
+                "all"
+            ],
+            "styles": [
+                "all"
+            ],
+            "durability": 4,
+            "maintenance": "medium",
+            "eco_friendly": false,
+            "advantages": [
+                "Individual blocks can be replaced",
+                "Suitable for outdoor applications",
+                "Available in various patterns"
+            ],
+            "limitations": [
+                "Requires proper base preparation",
+                "Vehicle loading and drainage must be considered"
+            ],
+            "sources": []
+        },
+        {
+            "id": "wall_red_brick_001",
+            "name": "Red Clay Bricks",
+            "category": "wall",
+            "description": "Traditional fired clay masonry units used in residential walls.",
+            "suitable_rooms": [
+                "Building"
+            ],
+            "budget_levels": [
+                "economy",
+                "standard"
+            ],
+            "suitable_climates": [
+                "all"
+            ],
+            "styles": [
+                "all"
+            ],
+            "durability": 4,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "advantages": [
+                "Widely used construction material",
+                "Good durability",
+                "Suitable for traditional construction"
+            ],
+            "limitations": [
+                "Relatively heavy",
+                "Firing consumes energy",
+                "Quality varies by manufacturer"
+            ],
+            "sources": []
+        },
+        {
+            "id": "wall_fly_ash_001",
+            "name": "Fly Ash Bricks",
+            "category": "wall",
+            "description": "Manufactured masonry bricks containing fly ash and suitable binding materials.",
+            "suitable_rooms": [
+                "Building"
+            ],
+            "budget_levels": [
+                "economy",
+                "standard"
+            ],
+            "suitable_climates": [
+                "all"
+            ],
+            "styles": [
+                "all"
+            ],
+            "durability": 4,
+            "maintenance": "low",
+            "eco_friendly": true,
+            "advantages": [
+                "Can utilize industrial by-products",
+                "Uniform dimensions",
+                "Potentially reduced mortar consumption"
+            ],
+            "limitations": [
+                "Requires quality-controlled manufacturing",
+                "Availability varies by region",
+                "Strength must be verified"
+            ],
+            "sources": []
+        },
+        {
+            "id": "wall_concrete_block_001",
+            "name": "Concrete Blocks",
+            "category": "wall",
+            "description": "Solid or hollow concrete masonry blocks for appropriately designed walls.",
+            "suitable_rooms": [
+                "Building"
+            ],
+            "budget_levels": [
+                "economy",
+                "standard"
+            ],
+            "suitable_climates": [
+                "all"
+            ],
+            "styles": [
+                "all"
+            ],
+            "durability": 4,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "advantages": [
+                "Available in multiple sizes",
+                "Efficient masonry installation",
+                "Good durability when correctly specified"
+            ],
+            "limitations": [
+                "Thermal performance depends on block design",
+                "Requires appropriate moisture protection"
+            ],
+            "sources": []
+        },
+        {
+            "id": "wall_cseb_001",
+            "name": "Compressed Stabilized Earth Blocks",
+            "category": "wall",
+            "description": "Compressed soil blocks stabilized using suitable binding materials.",
+            "suitable_rooms": [
+                "Building"
+            ],
+            "budget_levels": [
+                "standard",
+                "premium"
+            ],
+            "suitable_climates": [
+                "hot_dry",
+                "moderate"
+            ],
+            "styles": [
+                "traditional",
+                "contemporary"
+            ],
+            "durability": 3,
+            "maintenance": "medium",
+            "eco_friendly": true,
+            "advantages": [
+                "Potential use of local soil",
+                "Potential reduction in embodied energy",
+                "Natural architectural appearance"
+            ],
+            "limitations": [
+                "Requires suitable soil and quality testing",
+                "Needs careful moisture protection",
+                "Requires experienced construction professionals"
+            ],
+            "sources": []
+        },
+        {
+            "id": "floor_ceramic_001",
+            "name": "Ceramic Floor Tiles",
+            "category": "flooring",
+            "description": "Affordable ceramic tiles manufactured for residential floor applications.",
+            "suitable_rooms": [
+                "LivingRoom",
+                "MasterRoom",
+                "CommonRoom",
+                "DiningRoom",
+                "PoojaRoom",
+                "Storage",
+                "Kitchen"
+            ],
+            "budget_levels": [
+                "economy",
+                "standard"
+            ],
+            "suitable_climates": [
+                "all"
+            ],
+            "styles": [
+                "all"
+            ],
+            "durability": 3,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "advantages": [
+                "Affordable options",
+                "Easy cleaning"
+            ],
+            "limitations": [
+                "May chip under heavy impact",
+                "Wet-area use requires suitable slip resistance"
+            ],
+            "sources": []
+        },
+        {
+            "id": "floor_antiskid_001",
+            "name": "Slip-Resistant Floor Tiles",
+            "category": "flooring",
+            "description": "Textured floor tiles intended for wet areas with appropriate slip-resistance ratings.",
+            "suitable_rooms": [
+                "Bathroom",
+                "Kitchen"
+            ],
+            "budget_levels": [
+                "economy",
+                "standard",
+                "premium"
+            ],
+            "suitable_climates": [
+                "all"
+            ],
+            "styles": [
+                "all"
+            ],
+            "durability": 4,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "advantages": [
+                "Improved grip when appropriately rated",
+                "Suitable for wet-area flooring"
+            ],
+            "limitations": [
+                "Texture may require additional cleaning",
+                "Product slip-resistance rating must be verified"
+            ],
+            "sources": []
+        },
+        {
+            "id": "floor_granite_001",
+            "name": "Granite Flooring",
+            "category": "flooring",
+            "description": "Natural stone flooring suitable for residential interiors.",
+            "suitable_rooms": [
+                "LivingRoom",
+                "MasterRoom",
+                "CommonRoom",
+                "DiningRoom",
+                "PoojaRoom",
+                "Storage",
+                "Kitchen"
+            ],
+            "budget_levels": [
+                "standard",
+                "premium"
+            ],
+            "suitable_climates": [
+                "all"
+            ],
+            "styles": [
+                "all"
+            ],
+            "durability": 5,
+            "maintenance": "medium",
+            "eco_friendly": false,
+            "advantages": [
+                "High durability",
+                "Natural stone appearance"
+            ],
+            "limitations": [
+                "Heavy material",
+                "Polished surfaces may be slippery",
+                "May require sealing"
+            ],
+            "sources": []
+        },
+        {
+            "id": "floor_marble_001",
+            "name": "Marble Flooring",
+            "category": "flooring",
+            "description": "Decorative natural stone flooring with distinctive patterns.",
+            "suitable_rooms": [
+                "LivingRoom",
+                "MasterRoom",
+                "CommonRoom",
+                "DiningRoom",
+                "PoojaRoom"
+            ],
+            "budget_levels": [
+                "premium"
+            ],
+            "suitable_climates": [
+                "all"
+            ],
+            "styles": [
+                "all"
+            ],
+            "durability": 4,
+            "maintenance": "high",
+            "eco_friendly": false,
+            "advantages": [
+                "Premium appearance",
+                "Natural variation"
+            ],
+            "limitations": [
+                "Sensitive to acidic substances",
+                "Requires regular maintenance"
+            ],
+            "sources": []
+        },
+        {
+            "id": "floor_terracotta_001",
+            "name": "Terracotta Floor Tiles",
+            "category": "flooring",
+            "description": "Traditional fired clay tiles with warm earthy colours.",
+            "suitable_rooms": [
+                "LivingRoom",
+                "MasterRoom",
+                "CommonRoom",
+                "DiningRoom",
+                "PoojaRoom",
+                "Storage"
+            ],
+            "budget_levels": [
+                "economy",
+                "standard"
+            ],
+            "suitable_climates": [
+                "all"
+            ],
+            "styles": [
+                "traditional",
+                "contemporary"
+            ],
+            "durability": 3,
+            "maintenance": "medium",
+            "eco_friendly": false,
+            "advantages": [
+                "Traditional appearance",
+                "Natural texture"
+            ],
+            "limitations": [
+                "Porous varieties require sealing",
+                "May absorb stains without protection"
+            ],
+            "sources": []
+        },
+        {
+            "id": "floor_engineered_wood_001",
+            "name": "Engineered Wood Flooring",
+            "category": "flooring",
+            "description": "Layered wood flooring designed for suitable dry interior environments.",
+            "suitable_rooms": [
+                "LivingRoom",
+                "MasterRoom",
+                "CommonRoom"
+            ],
+            "budget_levels": [
+                "premium"
+            ],
+            "suitable_climates": [
+                "moderate",
+                "cold",
+                "hot_dry"
+            ],
+            "styles": [
+                "modern",
+                "minimalist",
+                "contemporary"
+            ],
+            "durability": 3,
+            "maintenance": "medium",
+            "eco_friendly": false,
+            "advantages": [
+                "Warm appearance",
+                "Comfortable interior finish"
+            ],
+            "limitations": [
+                "Sensitive to prolonged moisture exposure",
+                "Requires suitable indoor humidity conditions"
+            ],
+            "sources": []
+        },
+        {
+            "id": "floor_kota_001",
+            "name": "Kota Stone Flooring",
+            "category": "flooring",
+            "description": "Natural limestone flooring commonly used in residential and commercial interiors.",
+            "suitable_rooms": [
+                "LivingRoom",
+                "MasterRoom",
+                "CommonRoom",
+                "DiningRoom",
+                "PoojaRoom",
+                "Storage"
+            ],
+            "budget_levels": [
+                "economy",
+                "standard"
+            ],
+            "suitable_climates": [
+                "all"
+            ],
+            "styles": [
+                "all"
+            ],
+            "durability": 4,
+            "maintenance": "medium",
+            "eco_friendly": false,
+            "advantages": [
+                "Durable",
+                "Natural appearance"
+            ],
+            "limitations": [
+                "Requires proper polishing and installation",
+                "Surface finish affects slip resistance"
+            ],
+            "sources": []
+        },
+        {
+            "id": "roof_rcc_001",
+            "name": "RCC Roof System",
+            "category": "roofing",
+            "description": "Reinforced concrete roof system requiring professional structural design.",
+            "suitable_rooms": [
+                "Building"
+            ],
+            "budget_levels": [
+                "economy",
+                "standard",
+                "premium"
+            ],
+            "suitable_climates": [
+                "all"
+            ],
+            "styles": [
+                "all"
+            ],
+            "durability": 5,
+            "maintenance": "medium",
+            "eco_friendly": false,
+            "advantages": [
+                "Suitable for many flat-roof designs",
+                "Durable when properly designed"
+            ],
+            "limitations": [
+                "Requires structural engineering",
+                "Requires waterproofing and drainage",
+                "May require thermal insulation"
+            ],
+            "sources": []
+        },
+        {
+            "id": "roof_metal_001",
+            "name": "Insulated Metal Roofing",
+            "category": "roofing",
+            "description": "Metal roofing system combined with appropriate thermal insulation.",
+            "suitable_rooms": [
+                "Building"
+            ],
+            "budget_levels": [
+                "standard",
+                "premium"
+            ],
+            "suitable_climates": [
+                "all"
+            ],
+            "styles": [
+                "all"
+            ],
+            "durability": 4,
+            "maintenance": "medium",
+            "eco_friendly": false,
+            "advantages": [
+                "Relatively lightweight",
+                "Potential thermal benefits"
+            ],
+            "limitations": [
+                "Requires suitable support and fastening",
+                "Corrosion and condensation must be controlled"
+            ],
+            "sources": []
+        },
+        {
+            "id": "roof_cool_001",
+            "name": "Cool Roof Tile Finish",
+            "category": "roofing",
+            "description": "Reflective roof surface finish installed over a compatible roof system.",
+            "suitable_rooms": [
+                "Building"
+            ],
+            "budget_levels": [
+                "standard",
+                "premium"
+            ],
+            "suitable_climates": [
+                "hot_humid",
+                "hot_dry"
+            ],
+            "styles": [
+                "all"
+            ],
+            "durability": 3,
+            "maintenance": "medium",
+            "eco_friendly": false,
+            "advantages": [
+                "Potential reduction in solar heat absorption"
+            ],
+            "limitations": [
+                "Not a standalone structural roof",
+                "Reflective performance depends on product and maintenance"
+            ],
+            "sources": []
+        },
+        {
+            "id": "door_flush_001",
+            "name": "Flush Doors",
+            "category": "door",
+            "description": "Flat-faced residential interior doors with suitable engineered cores.",
+            "suitable_rooms": [
+                "LivingRoom",
+                "MasterRoom",
+                "CommonRoom",
+                "DiningRoom",
+                "PoojaRoom",
+                "Storage",
+                "Kitchen"
+            ],
+            "budget_levels": [
+                "economy",
+                "standard"
+            ],
+            "suitable_climates": [
+                "all"
+            ],
+            "styles": [
+                "all"
+            ],
+            "durability": 3,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "advantages": [
+                "Simple appearance",
+                "Affordable variants"
+            ],
+            "limitations": [
+                "Ordinary interior grades are unsuitable for prolonged moisture exposure",
+                "Exterior use requires an appropriate grade"
+            ],
+            "sources": []
+        },
+        {
+            "id": "door_solid_wood_001",
+            "name": "Solid Wood Doors",
+            "category": "door",
+            "description": "Traditional solid timber doors with suitable protective finishes.",
+            "suitable_rooms": [
+                "LivingRoom",
+                "MasterRoom",
+                "CommonRoom",
+                "DiningRoom",
+                "PoojaRoom",
+                "Storage"
+            ],
+            "budget_levels": [
+                "premium"
+            ],
+            "suitable_climates": [
+                "all"
+            ],
+            "styles": [
+                "all"
+            ],
+            "durability": 4,
+            "maintenance": "high",
+            "eco_friendly": false,
+            "advantages": [
+                "Natural appearance",
+                "Repairable surface"
+            ],
+            "limitations": [
+                "Requires moisture and termite protection",
+                "May expand or contract with humidity"
+            ],
+            "sources": []
+        },
+        {
+            "id": "door_pvc_001",
+            "name": "PVC Doors",
+            "category": "door",
+            "description": "Polymer doors commonly used for suitable wet-area interior applications.",
+            "suitable_rooms": [
+                "Bathroom",
+                "Storage"
+            ],
+            "budget_levels": [
+                "economy",
+                "standard"
+            ],
+            "suitable_climates": [
+                "all"
+            ],
+            "styles": [
+                "all"
+            ],
+            "durability": 3,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "advantages": [
+                "Moisture resistant",
+                "Easy cleaning"
+            ],
+            "limitations": [
+                "Limited security performance",
+                "Not recommended as a main entrance door"
+            ],
+            "sources": []
+        },
+        {
+            "id": "door_steel_001",
+            "name": "Steel Security Doors",
+            "category": "door",
+            "description": "Steel door assemblies intended for suitably specified residential entrance applications.",
+            "suitable_rooms": [
+                "Building"
+            ],
+            "budget_levels": [
+                "standard",
+                "premium"
+            ],
+            "suitable_climates": [
+                "all"
+            ],
+            "styles": [
+                "all"
+            ],
+            "durability": 5,
+            "maintenance": "medium",
+            "eco_friendly": false,
+            "advantages": [
+                "Potentially strong security performance"
+            ],
+            "limitations": [
+                "Requires suitable locks and frames",
+                "Requires corrosion protection"
+            ],
+            "sources": []
+        },
+        {
+            "id": "window_aluminium_001",
+            "name": "Aluminium Windows",
+            "category": "window",
+            "description": "Aluminium-framed residential window systems.",
+            "suitable_rooms": [
+                "LivingRoom",
+                "MasterRoom",
+                "CommonRoom",
+                "DiningRoom",
+                "Kitchen",
+                "Bathroom"
+            ],
+            "budget_levels": [
+                "economy",
+                "standard",
+                "premium"
+            ],
+            "suitable_climates": [
+                "all"
+            ],
+            "styles": [
+                "all"
+            ],
+            "durability": 4,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "advantages": [
+                "Lightweight frames",
+                "Multiple finish options"
+            ],
+            "limitations": [
+                "Thermal performance depends on frame design",
+                "Coastal exposure requires suitable protection"
+            ],
+            "sources": []
+        },
+        {
+            "id": "window_wood_001",
+            "name": "Wooden Windows",
+            "category": "window",
+            "description": "Timber-framed windows with suitable protective treatments.",
+            "suitable_rooms": [
+                "LivingRoom",
+                "MasterRoom",
+                "CommonRoom",
+                "DiningRoom"
+            ],
+            "budget_levels": [
+                "standard",
+                "premium"
+            ],
+            "suitable_climates": [
+                "all"
+            ],
+            "styles": [
+                "traditional",
+                "contemporary"
+            ],
+            "durability": 4,
+            "maintenance": "high",
+            "eco_friendly": false,
+            "advantages": [
+                "Traditional appearance",
+                "Natural material finish"
+            ],
+            "limitations": [
+                "Requires periodic protective treatment",
+                "Sensitive to moisture and termites"
+            ],
+            "sources": []
+        },
+        {
+            "id": "window_fiberglass_001",
+            "name": "Fiberglass Windows",
+            "category": "window",
+            "description": "Composite window frames with suitable glazing and sealing systems.",
+            "suitable_rooms": [
+                "LivingRoom",
+                "MasterRoom",
+                "CommonRoom",
+                "DiningRoom",
+                "Kitchen",
+                "Bathroom"
+            ],
+            "budget_levels": [
+                "premium"
+            ],
+            "suitable_climates": [
+                "all"
+            ],
+            "styles": [
+                "all"
+            ],
+            "durability": 4,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "advantages": [
+                "Good dimensional stability",
+                "Low maintenance"
+            ],
+            "limitations": [
+                "Availability may be limited",
+                "Higher initial cost in some markets"
+            ],
+            "sources": []
+        },
+        {
+            "id": "finish_lime_001",
+            "name": "Lime Plaster",
+            "category": "wall_finish",
+            "description": "Traditional lime-based plaster for compatible masonry surfaces.",
+            "suitable_rooms": [
+                "LivingRoom",
+                "MasterRoom",
+                "CommonRoom",
+                "DiningRoom",
+                "PoojaRoom",
+                "Storage"
+            ],
+            "budget_levels": [
+                "economy",
+                "standard"
+            ],
+            "suitable_climates": [
+                "all"
+            ],
+            "styles": [
+                "all"
+            ],
+            "durability": 3,
+            "maintenance": "medium",
+            "eco_friendly": true,
+            "advantages": [
+                "Breathable finish",
+                "Traditional appearance"
+            ],
+            "limitations": [
+                "Requires skilled application",
+                "Substrate compatibility must be checked"
+            ],
+            "sources": []
+        },
+        {
+            "id": "finish_washable_001",
+            "name": "Washable Interior Paint",
+            "category": "wall_finish",
+            "description": "Interior paint formulated for surfaces requiring periodic cleaning.",
+            "suitable_rooms": [
+                "LivingRoom",
+                "MasterRoom",
+                "CommonRoom",
+                "DiningRoom",
+                "PoojaRoom",
+                "Storage",
+                "Kitchen"
+            ],
+            "budget_levels": [
+                "standard",
+                "premium"
+            ],
+            "suitable_climates": [
+                "all"
+            ],
+            "styles": [
+                "all"
+            ],
+            "durability": 4,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "advantages": [
+                "Easy surface cleaning",
+                "Multiple colour options"
+            ],
+            "limitations": [
+                "Not a replacement for waterproofing",
+                "Performance varies by product"
+            ],
+            "sources": []
+        },
+        {
+            "id": "finish_wall_tile_001",
+            "name": "Glazed Ceramic Wall Tiles",
+            "category": "wall_finish",
+            "description": "Glazed wall tiles suitable for kitchen and bathroom wall finishes.",
+            "suitable_rooms": [
+                "Kitchen",
+                "Bathroom"
+            ],
+            "budget_levels": [
+                "economy",
+                "standard",
+                "premium"
+            ],
+            "suitable_climates": [
+                "all"
+            ],
+            "styles": [
+                "all"
+            ],
+            "durability": 4,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "advantages": [
+                "Easy cleaning",
+                "Moisture-resistant surface"
+            ],
+            "limitations": [
+                "Requires suitable adhesive and grout",
+                "Does not replace underlying waterproofing"
+            ],
+            "sources": []
+        },
+        {
+            "id": "finish_exterior_001",
+            "name": "Weather-Resistant Exterior Paint",
+            "category": "wall_finish",
+            "description": "Exterior coating formulated for compatible exposed wall surfaces.",
+            "suitable_rooms": [
+                "Building"
+            ],
+            "budget_levels": [
+                "economy",
+                "standard",
+                "premium"
+            ],
+            "suitable_climates": [
+                "all"
+            ],
+            "styles": [
+                "all"
+            ],
+            "durability": 3,
+            "maintenance": "medium",
+            "eco_friendly": false,
+            "advantages": [
+                "Weather protection",
+                "Decorative exterior finish"
+            ],
+            "limitations": [
+                "Requires surface preparation",
+                "Periodic repainting may be necessary"
+            ],
+            "sources": []
+        },
+        {
+            "id": "waterproof_membrane_001",
+            "name": "Liquid-Applied Waterproofing Membrane",
+            "category": "waterproofing",
+            "description": "Liquid-applied coating that forms a continuous waterproofing membrane.",
+            "suitable_rooms": [
+                "Bathroom",
+                "Kitchen",
+                "Building"
+            ],
+            "budget_levels": [
+                "standard",
+                "premium"
+            ],
+            "suitable_climates": [
+                "all"
+            ],
+            "styles": [
+                "all"
+            ],
+            "durability": 4,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "advantages": [
+                "Continuous coating",
+                "Suitable for complex surfaces"
+            ],
+            "limitations": [
+                "Requires specified coating thickness",
+                "Substrate preparation is essential",
+                "Product must match the application"
+            ],
+            "sources": []
+        },
+        {
+            "id": "waterproof_bitumen_001",
+            "name": "Bituminous Waterproofing Membrane",
+            "category": "waterproofing",
+            "description": "Bitumen-based waterproofing system for compatible roof applications.",
+            "suitable_rooms": [
+                "Building"
+            ],
+            "budget_levels": [
+                "economy",
+                "standard"
+            ],
+            "suitable_climates": [
+                "all"
+            ],
+            "styles": [
+                "all"
+            ],
+            "durability": 4,
+            "maintenance": "medium",
+            "eco_friendly": false,
+            "advantages": [
+                "Established roof waterproofing approach"
+            ],
+            "limitations": [
+                "Requires careful joint detailing",
+                "May require protective covering"
+            ],
+            "sources": []
+        },
+        {
+            "id": "waterproof_sheet_001",
+            "name": "Sheet Waterproofing Membrane",
+            "category": "waterproofing",
+            "description": "Prefabricated waterproofing sheets for compatible wet-area and roof systems.",
+            "suitable_rooms": [
+                "Bathroom",
+                "Building"
+            ],
+            "budget_levels": [
+                "standard",
+                "premium"
+            ],
+            "suitable_climates": [
+                "all"
+            ],
+            "styles": [
+                "all"
+            ],
+            "durability": 4,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "advantages": [
+                "Controlled membrane thickness"
+            ],
+            "limitations": [
+                "Requires careful seam sealing",
+                "Installation quality is critical"
+            ],
+            "sources": []
+        },
+        {
+            "id": "counter_quartz_001",
+            "name": "Engineered Quartz Countertop",
+            "category": "countertop",
+            "description": "Engineered stone countertop with mineral aggregates and resin binders.",
+            "suitable_rooms": [
+                "Kitchen"
+            ],
+            "budget_levels": [
+                "premium"
+            ],
+            "suitable_climates": [
+                "all"
+            ],
+            "styles": [
+                "all"
+            ],
+            "durability": 4,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "advantages": [
+                "Low porosity",
+                "Consistent appearance"
+            ],
+            "limitations": [
+                "Requires protection from excessive heat",
+                "Fabrication requires silica dust safety controls"
+            ],
+            "sources": []
+        },
+        {
+            "id": "counter_laminate_001",
+            "name": "Laminate Countertop",
+            "category": "countertop",
+            "description": "Decorative laminate surface bonded to a suitable supporting substrate.",
+            "suitable_rooms": [
+                "Kitchen"
+            ],
+            "budget_levels": [
+                "economy"
+            ],
+            "suitable_climates": [
+                "all"
+            ],
+            "styles": [
+                "all"
+            ],
+            "durability": 3,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "advantages": [
+                "Affordable",
+                "Multiple finish options"
+            ],
+            "limitations": [
+                "Sensitive to excessive heat",
+                "Water penetration at joints must be prevented"
+            ],
+            "sources": []
+        },
+        {
+            "id": "counter_stainless_001",
+            "name": "Stainless Steel Countertop",
+            "category": "countertop",
+            "description": "Metal kitchen work surface manufactured from suitable stainless steel.",
+            "suitable_rooms": [
+                "Kitchen"
+            ],
+            "budget_levels": [
+                "premium"
+            ],
+            "suitable_climates": [
+                "all"
+            ],
+            "styles": [
+                "all"
+            ],
+            "durability": 5,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "advantages": [
+                "Nonporous surface",
+                "Easy cleaning"
+            ],
+            "limitations": [
+                "Visible scratches may develop",
+                "Requires appropriate steel grade"
+            ],
+            "sources": []
+        },
+        {
+            "id": "counter_porcelain_001",
+            "name": "Porcelain Slab Countertop",
+            "category": "countertop",
+            "description": "Dense ceramic slab surface for suitable kitchen worktop installations.",
+            "suitable_rooms": [
+                "Kitchen"
+            ],
+            "budget_levels": [
+                "premium"
+            ],
+            "suitable_climates": [
+                "all"
+            ],
+            "styles": [
+                "all"
+            ],
+            "durability": 4,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "advantages": [
+                "Low water absorption",
+                "Good stain resistance"
+            ],
+            "limitations": [
+                "Edges may chip under impact",
+                "Requires specialist fabrication"
+            ],
+            "sources": []
+        },
+        {
+            "id": "outdoor_concrete_001",
+            "name": "Concrete Paving",
+            "category": "outdoor_surface",
+            "description": "Concrete surface for appropriately designed residential outdoor areas.",
+            "suitable_rooms": [
+                "Parking",
+                "Garden"
+            ],
+            "budget_levels": [
+                "economy",
+                "standard"
+            ],
+            "suitable_climates": [
+                "all"
+            ],
+            "styles": [
+                "all"
+            ],
+            "durability": 4,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "advantages": [
+                "Durable surface",
+                "Suitable for vehicle loads when designed"
+            ],
+            "limitations": [
+                "Requires drainage and movement joints",
+                "Impermeable surfaces may increase runoff"
+            ],
+            "sources": []
+        },
+        {
+            "id": "outdoor_stone_001",
+            "name": "Textured Natural Stone Paving",
+            "category": "outdoor_surface",
+            "description": "Natural stone paving with suitable exterior surface texture.",
+            "suitable_rooms": [
+                "Garden",
+                "Parking"
+            ],
+            "budget_levels": [
+                "standard",
+                "premium"
+            ],
+            "suitable_climates": [
+                "all"
+            ],
+            "styles": [
+                "all"
+            ],
+            "durability": 5,
+            "maintenance": "medium",
+            "eco_friendly": false,
+            "advantages": [
+                "Natural appearance",
+                "Potentially long service life"
+            ],
+            "limitations": [
+                "Slip resistance must be verified",
+                "Parking use requires adequate thickness and support"
+            ],
+            "sources": []
+        },
+        {
+            "id": "outdoor_gravel_001",
+            "name": "Gravel Garden Paths",
+            "category": "outdoor_surface",
+            "description": "Loose aggregate surface for suitable landscaped garden paths.",
+            "suitable_rooms": [
+                "Garden"
+            ],
+            "budget_levels": [
+                "economy",
+                "standard"
+            ],
+            "suitable_climates": [
+                "all"
+            ],
+            "styles": [
+                "all"
+            ],
+            "durability": 3,
+            "maintenance": "medium",
+            "eco_friendly": false,
+            "advantages": [
+                "Potentially permeable surface",
+                "Simple installation"
+            ],
+            "limitations": [
+                "May require periodic replenishment",
+                "Not suitable for every accessibility requirement"
+            ],
+            "sources": []
+        },
+        {
+            "id": "outdoor_permeable_001",
+            "name": "Permeable Paving Blocks",
+            "category": "outdoor_surface",
+            "description": "Paving system designed to permit water infiltration through suitable joints or openings.",
+            "suitable_rooms": [
+                "Garden",
+                "Parking"
+            ],
+            "budget_levels": [
+                "standard",
+                "premium"
+            ],
+            "suitable_climates": [
+                "all"
+            ],
+            "styles": [
+                "all"
+            ],
+            "durability": 4,
+            "maintenance": "medium",
+            "eco_friendly": true,
+            "advantages": [
+                "Potential stormwater management benefits"
+            ],
+            "limitations": [
+                "Requires suitable soil and drainage design",
+                "Parking use requires verified load capacity",
+                "Requires maintenance to prevent clogging"
+            ],
+            "sources": []
+        },
+        {
+            "id": "door_economy_steel_001",
+            "name": "Economy Steel Entrance Door",
+            "category": "door",
+            "description": "A basic steel exterior door assembly considered as an economical residential entrance option, subject to product-level security and weather resistance verification.",
+            "suitable_rooms": [
+                "Building"
+            ],
+            "budget_levels": [
+                "economy"
+            ],
+            "suitable_climates": [
+                "all"
+            ],
+            "styles": [
+                "all"
+            ],
+            "durability": 4,
+            "maintenance": "medium",
+            "eco_friendly": false,
+            "advantages": [
+                "Potential economical entrance option.",
+                "Steel construction can provide durability.",
+                "Protective coatings can reduce corrosion."
+            ],
+            "limitations": [
+                "Verify security performance of the complete door assembly.",
+                "Protective coating and corrosion resistance must suit local climate.",
+                "Verify frame, hinges, locking hardware and installation.",
+                "Actual affordability and local availability are unverified."
+            ],
+            "sources": []
+        },
+        {
+            "id": "door_aluminium_bathroom_001",
+            "name": "Aluminium-Framed Bathroom Door",
+            "category": "door",
+            "description": "An aluminium-framed interior door with a moisture-resistant infill panel, intended for bathroom applications.",
+            "suitable_rooms": [
+                "Bathroom"
+            ],
+            "budget_levels": [
+                "standard",
+                "premium"
+            ],
+            "suitable_climates": [
+                "all"
+            ],
+            "styles": [
+                "modern",
+                "minimalist",
+                "contemporary"
+            ],
+            "durability": 4,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "advantages": [
+                "Suitable candidate for moisture-prone interiors.",
+                "Generally straightforward surface cleaning.",
+                "Available in different panel and frame configurations."
+            ],
+            "limitations": [
+                "Verify corrosion resistance of frame and hardware.",
+                "Ensure adequate bathroom privacy.",
+                "Any glazing must meet applicable safety requirements.",
+                "Verify panel moisture resistance and installation details."
+            ],
+            "sources": []
+        },
+        {
+            "id": "door_premium_laminate_001",
+            "name": "Premium Laminate-Finished Door",
+            "category": "door",
+            "description": "An interior door assembly with a laminate surface and suitable moisture-resistant core, considered for premium kitchen and other interior applications.",
+            "suitable_rooms": [
+                "Kitchen",
+                "MasterRoom",
+                "CommonRoom",
+                "DiningRoom",
+                "LivingRoom",
+                "Storage"
+            ],
+            "budget_levels": [
+                "premium"
+            ],
+            "suitable_climates": [
+                "all"
+            ],
+            "styles": [
+                "modern",
+                "minimalist",
+                "contemporary"
+            ],
+            "durability": 4,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "advantages": [
+                "Potentially easy-to-clean finished surface.",
+                "Wide range of decorative finishes.",
+                "Suitable candidate for coordinated interior design."
+            ],
+            "limitations": [
+                "Verify moisture resistance of the complete door assembly.",
+                "Protect exposed edges and joints from water.",
+                "Verify heat exposure and applicable fire requirements.",
+                "Not automatically suitable for exterior or security applications."
+            ],
+            "sources": []
+        }
+    ]
+}

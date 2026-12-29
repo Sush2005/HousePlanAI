@@ -1,0 +1,31 @@
+{
+    "plot": {
+        "width": 20.0,
+        "length": 30.0,
+        "unit": "ft"
+    },
+    "building": {
+        "total_floors": 1,
+        "floor_level": 0
+    },
+    "house_type": "1BHK",
+    "rooms": [
+        {
+            "id": "living_1",
+            "type": "LivingRoom"
+        },
+        {
+            "id": "bedroom_1",
+            "type": "CommonRoom"
+        },
+        {
+            "id": "bathroom_1",
+            "type": "Bathroom"
+        },
+        {
+            "id": "kitchen_1",
+            "type": "Kitchen"
+        }
+    ],
+    "relationships": []
+}

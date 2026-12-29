@@ -1,0 +1,1 @@
+Design a single-storey, north-facing 2BHK residential house on a rectangular plot measuring 40 feet in width and 50 feet in length. The road is located on the northern side of the plot.

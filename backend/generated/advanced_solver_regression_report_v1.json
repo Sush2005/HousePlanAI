@@ -1,0 +1,149 @@
+{
+    "version": "1.0",
+    "success": false,
+    "total_modules": 19,
+    "passed_modules": 18,
+    "failed_modules": 1,
+    "failed_module_names": [
+        "test_connectivity_regression_v1"
+    ],
+    "missing_modules": [],
+    "duration_seconds": 163.967,
+    "results": [
+        {
+            "module": "test_diverse_specs_v2",
+            "success": true,
+            "return_code": 0,
+            "reported_assertions": null,
+            "duration_seconds": 0.084
+        },
+        {
+            "module": "test_solver_input_preparation_v1",
+            "success": true,
+            "return_code": 0,
+            "reported_assertions": null,
+            "duration_seconds": 0.68
+        },
+        {
+            "module": "test_diverse_solver_inputs_v1",
+            "success": true,
+            "return_code": 0,
+            "reported_assertions": null,
+            "duration_seconds": 0.909
+        },
+        {
+            "module": "test_connectivity_regression_v1",
+            "success": false,
+            "return_code": 1,
+            "reported_assertions": null,
+            "duration_seconds": 150.068,
+            "stdout": "\n===== COMPLETE CONNECTIVITY REGRESSION =====\n\nDiscovered additional modules:\n[\n    \"test_multiple_bedroom_attachments_v1\",\n    \"test_multiple_gardens_v1\",\n    \"test_outdoor_exclusion_constraints_v1\"\n]\n\n--- Previous geometry and directional regression ---\nRunning test_directional_regression_v1 ...\nPASS | Assertions: None | Time: 41.471s\n\n--- Connectivity preparation ---\nRunning test_connectivity_preparation_v1 ...\nPASS | Assertions: 49 | Time: 0.536s\n\n--- Shared boundary geometry ---\nRunning test_shared_boundary_geometry_v1 ...\nPASS | Assertions: 81 | Time: 0.475s\n\n--- Reified contact constraints ---\nRunning test_reified_contact_constraints_v1 ...\nPASS | Assertions: 60 | Time: 0.554s\n\n--- Adjacency and direct access ---\nRunning test_adjacency_constraints_v1 ...\nPASS | Assertions: 44 | Time: 0.580s\nRunning test_direct_access_constraints_v1 ...\nPASS | Assertions: 51 | Time: 0.556s\n\n--- Attachment constraints ---\nRunning test_attachment_constraints_v1 ...\nPASS | Assertions: 55 | Time: 0.613s\n\n--- Indoor-outdoor connectivity ---\nRunning test_spatial_connectivity_classification_v1 ...\nPASS | Assertions: 47 | Time: 0.506s\nRunning test_perimeter_contact_verification_v1 ...\nPASS | Assertions: 80 | Time: 0.489s\nRunning test_combined_spatial_connectivity_v1 ...\nPASS | Assertions: 62 | Time: 0.591s\n\n--- Independent connectivity verification ---\nRunning test_individual_connectivity_verification_v1 ...\nPASS | Assertions: 86 | Time: 0.570s\nRunning test_mandatory_connectivity_verification_v1 ...\nPASS | Assertions: 78 | Time: 0.672s\nRunning test_soft_connectivity_evaluation_v1 ...\nPASS | Assertions: 95 | Time: 0.567s\nRunning test_connectivity_constraint_coverage_v1 ...\nPASS | Assertions: 57 | Time: 0.620s\nRunning test_combined_connectivity_verification_v1 ...\nPASS | Assertions: 78 | Time: 0.676s\nRunning test_independent_connectivity_verification_v1 ...\nPASS | Assertions: 65 | Time: 0.887s\n\n--- Model integration and safe execution ---\nRunning test_connectivity_model_builder_v1 ...\nPASS | Assertions: 61 | Time: 0.527s\nRunning test_connectivity_model_statistics_v1 ...\nPASS | Assertions: 75 | Time: 0.700s\nRunning test_connectivity_solver_execution_v1 ...\nPASS | Assertions: 80 | Time: 0.659s\nRunning test_connectivity_structured_result_v1 ...\nPASS | Assertions: 96 | Time: 0.585s\nRunning test_safe_connectivity_execution_v1 ...\nPASS | Assertions: 133 | Time: 0.778s\nRunning test_connectivity_end_to_end_v1 ...\nPASS | Assertions: 146 | Time: 0.721s\n\n--- Diverse configurations and scalability ---\nRunning test_diverse_connectivity_configurations_v1 ...\nPASS | Assertions: 695 | Time: 2.732s\nRunning test_directional_connectivity_combinations_v1 ...\nPASS | Assertions: 691 | Time: 0.991s\nRunning test_impossible_connectivity_v1 ...\nPASS | Assertions: 141 | Time: 0.783s\nRunning test_connectivity_scalability_v1 ...\nFAIL | Assertions: None | Time: 86.850s\n\n        \"adjacency_relationship\": 1,\n                        \"attachment_relationship\": 4,\n                        \"building_footprint\": 7,\n                        \"connection_relationship\": 4,\n                        \"geometry_definition\": 65,\n                        \"global_non_overlap\": 1,\n                        \"indoor_area_capacity\": 1,\n                        \"indoor_containment\": 44,\n                        \"interval_definition\": 26,\n                        \"outdoor_area_capacity\": 1,\n                        \"outdoor_exclusion\": 1,\n                        \"plot_boundary\": 26,\n                        \"practical_dimension\": 52,\n                        \"reified_contact\": 24\n                    },\n                    \"semantic_connectivity_records\": 12,\n                    \"reified_contact_records\": 24,\n                    \"registry_is_mathematical_constraint_count\": false\n                }\n            },\n            \"connectivity\": {\n                \"mandatory_requirements\": 12,\n                \"applied_mandatory_requirements\": 12,\n                \"unique_geometric_contacts\": 12,\n                \"mandatory_contacts\": 12,\n                \"optional_contacts\": 0,\n                \"reused_contact_requirements\": 0,\n                \"soft_preferences\": 0,\n                \"perimeter_requirements\": 2,\n                \"direct_access_requirements\": 11\n            },\n            \"pending\": {\n                \"deferred_hard_advanced_relationships\": 0,\n                \"deferred_soft_advanced_relationships\": 0,\n                \"soft_optimization_pending\": true,\n                \"door_planning_pending\": true,\n                \"circulation_verification_pending\": true\n            },\n            \"solver_executed\": false,\n            \"feasibility_proven\": false,\n            \"geometry_verified\": false,\n            \"unit\": \"inch\"\n        },\n        \"execution_statistics\": {\n            \"wall_time_seconds\": 30.0020187,\n            \"user_time_seconds\": 30.002018800000002,\n            \"deterministic_time\": 9.02361815247748,\n            \"num_conflicts\": 103483,\n            \"num_branches\": 215397,\n            \"num_booleans\": 1949\n        }\n    },\n    \"pending\": {\n        \"deferred_hard_advanced_relationships\": 0,\n        \"deferred_soft_advanced_relationships\": 0,\n        \"door_requirements_pending\": 11,\n        \"soft_optimization_pending\": true,\n        \"door_planning_pending\": true,\n        \"circulation_verification_pending\": true\n    },\n    \"implementation_status\": {\n        \"implemented_mandatory_requirements_verified\": false,\n        \"all_mandatory_requirements_verified\": false,\n        \"doors_verified\": false,\n        \"circulation_verified\": false,\n        \"soft_optimization_implemented\": false,\n        \"architectural_plan_complete\": false\n    },\n    \"warnings\": [\n        \"Learned room count 10 is outside the usual training range (4-8). Model predictions may be less reliable.\",\n        \"dining_1: DiningRoom has only 62 dataset instances.\"\n    ],\n    \"unit\": \"inch\"\n}\n\nTraceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"D:\\Sushmitha\\HousePlanAI\\backend\\utils\\test_connectivity_scalability_v1.py\", line 1042, in <module>\n    main()\n    ~~~~^^\n  File \"D:\\Sushmitha\\HousePlanAI\\backend\\utils\\test_connectivity_scalability_v1.py\", line 540, in main\n    check(\n    ~~~~~^\n        \"Pipeline successful\",\n        ^^^^^^^^^^^^^^^^^^^^^^\n        response[\"success\"] is True,\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"D:\\Sushmitha\\HousePlanAI\\backend\\utils\\test_connectivity_scalability_v1.py\", line 411, in check\n    assert condition, name\n           ^^^^^^^^^\nAssertionError: Pipeline successful\n\n\n--- Additional discovered tests ---\nRunning test_multiple_bedroom_attachments_v1 ...\nPASS | Assertions: 570 | Time: 1.872s\nRunning test_multiple_gardens_v1 ...\nPASS | Assertions: 734 | Time: 1.127s\nRunning test_outdoor_exclusion_constraints_v1 ...\nPASS | Assertions: None | Time: 1.248s\n\n===== REGRESSION GROUP RESULTS =====\nPrevious geometry and directional regression: 1/1 - PASS\nConnectivity preparation: 1/1 - PASS\nShared boundary geometry: 1/1 - PASS\nReified contact constraints: 1/1 - PASS\nAdjacency and direct access: 2/2 - PASS\nAttachment constraints: 1/1 - PASS\nIndoor-outdoor connectivity: 3/3 - PASS\nIndependent connectivity verification: 6/6 - PASS\nModel integration and safe execution: 6/6 - PASS\nDiverse configurations and scalability: 3/4 - FAIL\nAdditional discovered tests: 3/3 - PASS\n\n===== CONNECTIVITY REGRESSION SUMMARY =====\n{\n    \"version\": \"1.0\",\n    \"stage\": \"complete_connectivity_regression\",\n    \"success\": false,\n    \"total_groups\": 11,\n    \"passed_groups\": 10,\n    \"total_direct_modules\": 29,\n    \"passed_direct_modules\": 28,\n    \"connectivity_modules\": 28,\n    \"connectivity_assertions_reported\": 4410,\n    \"directional_regression_passed\": true,\n    \"additional_discovered_modules\": [\n        \"test_multiple_bedroom_attachments_v1\",\n        \"test_multiple_gardens_v1\",\n        \"test_outdoor_exclusion_constraints_v1\"\n    ],\n    \"failed_modules\": [\n        \"test_connectivity_scalability_v1\"\n    ],\n    \"missing_modules\": [],\n    \"timed_out_modules\": [],\n    \"uncounted_modules\": [\n        \"test_outdoor_exclusion_constraints_v1\"\n    ],\n    \"total_duration_seconds\": 149.945264,\n    \"doors_implemented\": false,\n    \"circulation_verified\": false,\n    \"advanced_spatial_constraints_implemented\": false,\n    \"soft_optimization_implemented\": false\n}\n\nReport saved to: D:\\Sushmitha\\HousePlanAI\\backend\\generated\\connectivity_regression_report_v1.json\n\nConnectivity regression failed.\n",
+            "stderr": ""
+        },
+        {
+            "module": "test_advanced_spatial_foundations_v1",
+            "success": true,
+            "return_code": 0,
+            "reported_assertions": 70,
+            "duration_seconds": 0.625
+        },
+        {
+            "module": "test_advanced_relationship_validation_v1",
+            "success": true,
+            "return_code": 0,
+            "reported_assertions": 191,
+            "duration_seconds": 0.48
+        },
+        {
+            "module": "test_advanced_relationship_preparation_v1",
+            "success": true,
+            "return_code": 0,
+            "reported_assertions": 110,
+            "duration_seconds": 0.5
+        },
+        {
+            "module": "test_diverse_advanced_preparation_v1",
+            "success": true,
+            "return_code": 0,
+            "reported_assertions": 312,
+            "duration_seconds": 0.653
+        },
+        {
+            "module": "test_rectangle_distance_geometry_v1",
+            "success": true,
+            "return_code": 0,
+            "reported_assertions": 246,
+            "duration_seconds": 0.469
+        },
+        {
+            "module": "test_cp_sat_distance_variables_v1",
+            "success": true,
+            "return_code": 0,
+            "reported_assertions": 130,
+            "duration_seconds": 0.661
+        },
+        {
+            "module": "test_distance_cross_verification_v1",
+            "success": true,
+            "return_code": 0,
+            "reported_assertions": 201,
+            "duration_seconds": 0.543
+        },
+        {
+            "module": "test_individual_near_constraints_v1",
+            "success": true,
+            "return_code": 0,
+            "reported_assertions": 139,
+            "duration_seconds": 0.613
+        },
+        {
+            "module": "test_batch_near_constraints_v1",
+            "success": true,
+            "return_code": 0,
+            "reported_assertions": 97,
+            "duration_seconds": 0.546
+        },
+        {
+            "module": "test_near_verification_v1",
+            "success": true,
+            "return_code": 0,
+            "reported_assertions": 173,
+            "duration_seconds": 0.563
+        },
+        {
+            "module": "test_diverse_near_constraints_v1",
+            "success": true,
+            "return_code": 0,
+            "reported_assertions": 274,
+            "duration_seconds": 0.966
+        },
+        {
+            "module": "test_far_from_constraints_v1",
+            "success": true,
+            "return_code": 0,
+            "reported_assertions": 120,
+            "duration_seconds": 0.92
+        },
+        {
+            "module": "test_between_constraints_v1",
+            "success": true,
+            "return_code": 0,
+            "reported_assertions": 145,
+            "duration_seconds": 3.155
+        },
+        {
+            "module": "test_sequence_constraints_v1",
+            "success": true,
+            "return_code": 0,
+            "reported_assertions": 194,
+            "duration_seconds": 0.895
+        },
+        {
+            "module": "test_advanced_solver_integration_v1",
+            "success": true,
+            "return_code": 0,
+            "reported_assertions": 101,
+            "duration_seconds": 0.633
+        }
+    ]
+}

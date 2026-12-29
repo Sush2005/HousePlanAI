@@ -1,0 +1,17 @@
+{
+    "version": "1.0",
+    "success": false,
+    "status": "INFEASIBLE",
+    "message": "No feasible baseline solution found.",
+    "housetune_integrated": false,
+    "statistics": {
+        "baseline": {
+            "wall_time_seconds": 0.0331913,
+            "user_time_seconds": 0.0331914,
+            "deterministic_time": 8.582000000000029e-06,
+            "num_conflicts": 0,
+            "num_branches": 0,
+            "num_booleans": 0
+        }
+    }
+}

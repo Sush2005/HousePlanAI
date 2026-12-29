@@ -1,0 +1,63 @@
+
+{
+  "LivingRoom": {
+    "min_width_ft": 10,
+    "max_width_ft": 24,
+    "min_length_ft": 12,
+    "max_length_ft": 28
+  },
+  "MasterRoom": {
+    "min_width_ft": 10,
+    "max_width_ft": 20,
+    "min_length_ft": 11,
+    "max_length_ft": 22
+  },
+  "CommonRoom": {
+    "min_width_ft": 9,
+    "max_width_ft": 18,
+    "min_length_ft": 10,
+    "max_length_ft": 20
+  },
+  "Kitchen": {
+    "min_width_ft": 7,
+    "max_width_ft": 16,
+    "min_length_ft": 8,
+    "max_length_ft": 18
+  },
+  "Bathroom": {
+    "min_width_ft": 4,
+    "max_width_ft": 10,
+    "min_length_ft": 5,
+    "max_length_ft": 12
+  },
+  "DiningRoom": {
+    "min_width_ft": 8,
+    "max_width_ft": 18,
+    "min_length_ft": 9,
+    "max_length_ft": 20
+  },
+  "Storage": {
+    "min_width_ft": 3,
+    "max_width_ft": 10,
+    "min_length_ft": 3,
+    "max_length_ft": 12
+  },
+  "PoojaRoom": {
+    "min_width_ft": 3,
+    "max_width_ft": 8,
+    "min_length_ft": 4,
+    "max_length_ft": 10
+  },
+  "Parking": {
+    "min_width_ft": 9,
+    "max_width_ft": 20,
+    "min_length_ft": 16,
+    "max_length_ft": 24
+  },
+  "Garden": {
+    "min_width_ft": 5,
+    "max_width_ft": 25,
+    "min_length_ft": 5,
+    "max_length_ft": 30
+  }
+}

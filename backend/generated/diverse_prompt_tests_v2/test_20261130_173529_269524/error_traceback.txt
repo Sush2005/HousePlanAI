@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "D:\Sushmitha\HousePlanAI\backend\utils\test_dynamic_houseplan_pipeline_v2.py", line 806, in run_dynamic_pipeline
+    export_housetune_predictions(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        inference
+        ^^^^^^^^^
+    )
+    ^
+TypeError: export_housetune_predictions() missing 1 required positional argument: 'output_path'

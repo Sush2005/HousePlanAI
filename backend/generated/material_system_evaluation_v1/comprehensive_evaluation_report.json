@@ -1,0 +1,863 @@
+{
+    "planned_scenarios": 8,
+    "executed_scenarios": 7,
+    "passed_scenarios": 7,
+    "failed_scenarios": 0,
+    "skipped_scenarios": [
+        "Premium 3BHK"
+    ],
+    "total_requirements": 243,
+    "successful_requirements": 243,
+    "overall_coverage_percentage": 100.0,
+    "aggregate_metrics": {
+        "unique_requirements": {
+            "passed": 7,
+            "total": 7,
+            "percentage": 100.0
+        },
+        "selection_consistency": {
+            "passed": 243,
+            "total": 243,
+            "percentage": 100.0
+        },
+        "primary_exists": {
+            "passed": 243,
+            "total": 243,
+            "percentage": 100.0
+        },
+        "ranking_consistency": {
+            "passed": 243,
+            "total": 243,
+            "percentage": 100.0
+        },
+        "score_order": {
+            "passed": 243,
+            "total": 243,
+            "percentage": 100.0
+        },
+        "catalogue_membership": {
+            "passed": 501,
+            "total": 501,
+            "percentage": 100.0
+        },
+        "category_compatibility": {
+            "passed": 501,
+            "total": 501,
+            "percentage": 100.0
+        },
+        "room_compatibility": {
+            "passed": 501,
+            "total": 501,
+            "percentage": 100.0
+        },
+        "budget_compatibility": {
+            "passed": 501,
+            "total": 501,
+            "percentage": 100.0
+        },
+        "climate_compatibility": {
+            "passed": 421,
+            "total": 421,
+            "percentage": 100.0
+        },
+        "application_safety": {
+            "passed": 501,
+            "total": 501,
+            "percentage": 100.0
+        },
+        "score_range": {
+            "passed": 501,
+            "total": 501,
+            "percentage": 100.0
+        },
+        "limitations_preserved": {
+            "passed": 501,
+            "total": 501,
+            "percentage": 100.0
+        },
+        "retrieval_grounding": {
+            "passed": 421,
+            "total": 421,
+            "percentage": 100.0
+        },
+        "coverage_consistency": {
+            "passed": 7,
+            "total": 7,
+            "percentage": 100.0
+        },
+        "engineering_disclaimer": {
+            "passed": 7,
+            "total": 7,
+            "percentage": 100.0
+        },
+        "offline_retrieval_disabled": {
+            "passed": 80,
+            "total": 80,
+            "percentage": 100.0
+        }
+    },
+    "cross_scenario_checks": {
+        "preference_sensitivity": {
+            "compared_requirements": 35,
+            "changed_primary_materials": 12,
+            "change_percentage": 34.29,
+            "changed_requirement_ids": [
+                "bathroom_1_waterproofing",
+                "bathroom_2_waterproofing",
+                "bedroom_1_flooring",
+                "dining_1_flooring",
+                "door_3_material",
+                "door_4_material",
+                "door_5_material",
+                "door_6_material",
+                "kitchen_1_countertop",
+                "kitchen_1_waterproofing",
+                "living_1_flooring",
+                "master_1_flooring"
+            ]
+        },
+        "offline_selection_consistency": true
+    },
+    "scenario_results": [
+        {
+            "passed": true,
+            "total_requirements": 23,
+            "successful_requirements": 23,
+            "unresolved_requirements": 0,
+            "coverage_percentage": 100.0,
+            "evaluated_materials": 34,
+            "metrics": {
+                "unique_requirements": {
+                    "passed": 1,
+                    "total": 1,
+                    "percentage": 100.0
+                },
+                "selection_consistency": {
+                    "passed": 23,
+                    "total": 23,
+                    "percentage": 100.0
+                },
+                "primary_exists": {
+                    "passed": 23,
+                    "total": 23,
+                    "percentage": 100.0
+                },
+                "ranking_consistency": {
+                    "passed": 23,
+                    "total": 23,
+                    "percentage": 100.0
+                },
+                "score_order": {
+                    "passed": 23,
+                    "total": 23,
+                    "percentage": 100.0
+                },
+                "catalogue_membership": {
+                    "passed": 34,
+                    "total": 34,
+                    "percentage": 100.0
+                },
+                "category_compatibility": {
+                    "passed": 34,
+                    "total": 34,
+                    "percentage": 100.0
+                },
+                "room_compatibility": {
+                    "passed": 34,
+                    "total": 34,
+                    "percentage": 100.0
+                },
+                "budget_compatibility": {
+                    "passed": 34,
+                    "total": 34,
+                    "percentage": 100.0
+                },
+                "climate_compatibility": {
+                    "passed": 34,
+                    "total": 34,
+                    "percentage": 100.0
+                },
+                "application_safety": {
+                    "passed": 34,
+                    "total": 34,
+                    "percentage": 100.0
+                },
+                "score_range": {
+                    "passed": 34,
+                    "total": 34,
+                    "percentage": 100.0
+                },
+                "limitations_preserved": {
+                    "passed": 34,
+                    "total": 34,
+                    "percentage": 100.0
+                },
+                "retrieval_grounding": {
+                    "passed": 34,
+                    "total": 34,
+                    "percentage": 100.0
+                },
+                "coverage_consistency": {
+                    "passed": 1,
+                    "total": 1,
+                    "percentage": 100.0
+                },
+                "engineering_disclaimer": {
+                    "passed": 1,
+                    "total": 1,
+                    "percentage": 100.0
+                }
+            },
+            "violations": [],
+            "unresolved_details": [],
+            "scenario": "Economy 1BHK",
+            "floorplan": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\diverse_prompt_tests_v2\\test_20261130_185435_219503\\architectural_floorplan.json",
+            "preferences": {
+                "location": "Chennai",
+                "budget": "economy",
+                "climate": "hot_humid",
+                "style": "minimalist",
+                "maintenance": "low",
+                "eco_friendly": false
+            },
+            "offline": false,
+            "execution_seconds": 3.18,
+            "semantic_retrieval_count": 23,
+            "rag_status": "deterministic_fallback"
+        },
+        {
+            "passed": true,
+            "total_requirements": 35,
+            "successful_requirements": 35,
+            "unresolved_requirements": 0,
+            "coverage_percentage": 100.0,
+            "evaluated_materials": 80,
+            "metrics": {
+                "unique_requirements": {
+                    "passed": 1,
+                    "total": 1,
+                    "percentage": 100.0
+                },
+                "selection_consistency": {
+                    "passed": 35,
+                    "total": 35,
+                    "percentage": 100.0
+                },
+                "primary_exists": {
+                    "passed": 35,
+                    "total": 35,
+                    "percentage": 100.0
+                },
+                "ranking_consistency": {
+                    "passed": 35,
+                    "total": 35,
+                    "percentage": 100.0
+                },
+                "score_order": {
+                    "passed": 35,
+                    "total": 35,
+                    "percentage": 100.0
+                },
+                "catalogue_membership": {
+                    "passed": 80,
+                    "total": 80,
+                    "percentage": 100.0
+                },
+                "category_compatibility": {
+                    "passed": 80,
+                    "total": 80,
+                    "percentage": 100.0
+                },
+                "room_compatibility": {
+                    "passed": 80,
+                    "total": 80,
+                    "percentage": 100.0
+                },
+                "budget_compatibility": {
+                    "passed": 80,
+                    "total": 80,
+                    "percentage": 100.0
+                },
+                "climate_compatibility": {
+                    "passed": 80,
+                    "total": 80,
+                    "percentage": 100.0
+                },
+                "application_safety": {
+                    "passed": 80,
+                    "total": 80,
+                    "percentage": 100.0
+                },
+                "score_range": {
+                    "passed": 80,
+                    "total": 80,
+                    "percentage": 100.0
+                },
+                "limitations_preserved": {
+                    "passed": 80,
+                    "total": 80,
+                    "percentage": 100.0
+                },
+                "retrieval_grounding": {
+                    "passed": 80,
+                    "total": 80,
+                    "percentage": 100.0
+                },
+                "coverage_consistency": {
+                    "passed": 1,
+                    "total": 1,
+                    "percentage": 100.0
+                },
+                "engineering_disclaimer": {
+                    "passed": 1,
+                    "total": 1,
+                    "percentage": 100.0
+                }
+            },
+            "violations": [],
+            "unresolved_details": [],
+            "scenario": "Standard 2BHK",
+            "floorplan": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\diverse_prompt_tests_v2\\test_20261130_192732_287572\\architectural_floorplan.json",
+            "preferences": {
+                "location": "Chennai",
+                "budget": "standard",
+                "climate": "hot_humid",
+                "style": "modern",
+                "maintenance": "low",
+                "eco_friendly": true
+            },
+            "offline": false,
+            "execution_seconds": 0.554,
+            "semantic_retrieval_count": 35,
+            "rag_status": "deterministic_fallback"
+        },
+        {
+            "passed": true,
+            "total_requirements": 40,
+            "successful_requirements": 40,
+            "unresolved_requirements": 0,
+            "coverage_percentage": 100.0,
+            "evaluated_materials": 92,
+            "metrics": {
+                "unique_requirements": {
+                    "passed": 1,
+                    "total": 1,
+                    "percentage": 100.0
+                },
+                "selection_consistency": {
+                    "passed": 40,
+                    "total": 40,
+                    "percentage": 100.0
+                },
+                "primary_exists": {
+                    "passed": 40,
+                    "total": 40,
+                    "percentage": 100.0
+                },
+                "ranking_consistency": {
+                    "passed": 40,
+                    "total": 40,
+                    "percentage": 100.0
+                },
+                "score_order": {
+                    "passed": 40,
+                    "total": 40,
+                    "percentage": 100.0
+                },
+                "catalogue_membership": {
+                    "passed": 92,
+                    "total": 92,
+                    "percentage": 100.0
+                },
+                "category_compatibility": {
+                    "passed": 92,
+                    "total": 92,
+                    "percentage": 100.0
+                },
+                "room_compatibility": {
+                    "passed": 92,
+                    "total": 92,
+                    "percentage": 100.0
+                },
+                "budget_compatibility": {
+                    "passed": 92,
+                    "total": 92,
+                    "percentage": 100.0
+                },
+                "climate_compatibility": {
+                    "passed": 92,
+                    "total": 92,
+                    "percentage": 100.0
+                },
+                "application_safety": {
+                    "passed": 92,
+                    "total": 92,
+                    "percentage": 100.0
+                },
+                "score_range": {
+                    "passed": 92,
+                    "total": 92,
+                    "percentage": 100.0
+                },
+                "limitations_preserved": {
+                    "passed": 92,
+                    "total": 92,
+                    "percentage": 100.0
+                },
+                "retrieval_grounding": {
+                    "passed": 92,
+                    "total": 92,
+                    "percentage": 100.0
+                },
+                "coverage_consistency": {
+                    "passed": 1,
+                    "total": 1,
+                    "percentage": 100.0
+                },
+                "engineering_disclaimer": {
+                    "passed": 1,
+                    "total": 1,
+                    "percentage": 100.0
+                }
+            },
+            "violations": [],
+            "unresolved_details": [],
+            "scenario": "Garden and heavy rainfall",
+            "floorplan": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\diverse_prompt_tests_v2\\test_20261130_192020_363392\\architectural_floorplan.json",
+            "preferences": {
+                "location": "Kochi",
+                "budget": "standard",
+                "climate": "heavy_rainfall",
+                "style": "traditional",
+                "maintenance": "medium",
+                "eco_friendly": true
+            },
+            "offline": false,
+            "execution_seconds": 0.466,
+            "semantic_retrieval_count": 40,
+            "rag_status": "deterministic_fallback"
+        },
+        {
+            "passed": true,
+            "total_requirements": 40,
+            "successful_requirements": 40,
+            "unresolved_requirements": 0,
+            "coverage_percentage": 100.0,
+            "evaluated_materials": 65,
+            "metrics": {
+                "unique_requirements": {
+                    "passed": 1,
+                    "total": 1,
+                    "percentage": 100.0
+                },
+                "selection_consistency": {
+                    "passed": 40,
+                    "total": 40,
+                    "percentage": 100.0
+                },
+                "primary_exists": {
+                    "passed": 40,
+                    "total": 40,
+                    "percentage": 100.0
+                },
+                "ranking_consistency": {
+                    "passed": 40,
+                    "total": 40,
+                    "percentage": 100.0
+                },
+                "score_order": {
+                    "passed": 40,
+                    "total": 40,
+                    "percentage": 100.0
+                },
+                "catalogue_membership": {
+                    "passed": 65,
+                    "total": 65,
+                    "percentage": 100.0
+                },
+                "category_compatibility": {
+                    "passed": 65,
+                    "total": 65,
+                    "percentage": 100.0
+                },
+                "room_compatibility": {
+                    "passed": 65,
+                    "total": 65,
+                    "percentage": 100.0
+                },
+                "budget_compatibility": {
+                    "passed": 65,
+                    "total": 65,
+                    "percentage": 100.0
+                },
+                "climate_compatibility": {
+                    "passed": 65,
+                    "total": 65,
+                    "percentage": 100.0
+                },
+                "application_safety": {
+                    "passed": 65,
+                    "total": 65,
+                    "percentage": 100.0
+                },
+                "score_range": {
+                    "passed": 65,
+                    "total": 65,
+                    "percentage": 100.0
+                },
+                "limitations_preserved": {
+                    "passed": 65,
+                    "total": 65,
+                    "percentage": 100.0
+                },
+                "retrieval_grounding": {
+                    "passed": 65,
+                    "total": 65,
+                    "percentage": 100.0
+                },
+                "coverage_consistency": {
+                    "passed": 1,
+                    "total": 1,
+                    "percentage": 100.0
+                },
+                "engineering_disclaimer": {
+                    "passed": 1,
+                    "total": 1,
+                    "percentage": 100.0
+                }
+            },
+            "violations": [],
+            "unresolved_details": [],
+            "scenario": "Economy house with parking",
+            "floorplan": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\diverse_prompt_tests_v2\\test_20261130_192020_363392\\architectural_floorplan.json",
+            "preferences": {
+                "location": "Madurai",
+                "budget": "economy",
+                "climate": "hot_dry",
+                "style": "modern",
+                "maintenance": "low",
+                "eco_friendly": false
+            },
+            "offline": false,
+            "execution_seconds": 0.432,
+            "semantic_retrieval_count": 40,
+            "rag_status": "deterministic_fallback"
+        },
+        {
+            "passed": true,
+            "total_requirements": 35,
+            "successful_requirements": 35,
+            "unresolved_requirements": 0,
+            "coverage_percentage": 100.0,
+            "evaluated_materials": 70,
+            "metrics": {
+                "unique_requirements": {
+                    "passed": 1,
+                    "total": 1,
+                    "percentage": 100.0
+                },
+                "selection_consistency": {
+                    "passed": 35,
+                    "total": 35,
+                    "percentage": 100.0
+                },
+                "primary_exists": {
+                    "passed": 35,
+                    "total": 35,
+                    "percentage": 100.0
+                },
+                "ranking_consistency": {
+                    "passed": 35,
+                    "total": 35,
+                    "percentage": 100.0
+                },
+                "score_order": {
+                    "passed": 35,
+                    "total": 35,
+                    "percentage": 100.0
+                },
+                "catalogue_membership": {
+                    "passed": 70,
+                    "total": 70,
+                    "percentage": 100.0
+                },
+                "category_compatibility": {
+                    "passed": 70,
+                    "total": 70,
+                    "percentage": 100.0
+                },
+                "room_compatibility": {
+                    "passed": 70,
+                    "total": 70,
+                    "percentage": 100.0
+                },
+                "budget_compatibility": {
+                    "passed": 70,
+                    "total": 70,
+                    "percentage": 100.0
+                },
+                "climate_compatibility": {
+                    "passed": 70,
+                    "total": 70,
+                    "percentage": 100.0
+                },
+                "application_safety": {
+                    "passed": 70,
+                    "total": 70,
+                    "percentage": 100.0
+                },
+                "score_range": {
+                    "passed": 70,
+                    "total": 70,
+                    "percentage": 100.0
+                },
+                "limitations_preserved": {
+                    "passed": 70,
+                    "total": 70,
+                    "percentage": 100.0
+                },
+                "retrieval_grounding": {
+                    "passed": 70,
+                    "total": 70,
+                    "percentage": 100.0
+                },
+                "coverage_consistency": {
+                    "passed": 1,
+                    "total": 1,
+                    "percentage": 100.0
+                },
+                "engineering_disclaimer": {
+                    "passed": 1,
+                    "total": 1,
+                    "percentage": 100.0
+                }
+            },
+            "violations": [],
+            "unresolved_details": [],
+            "scenario": "Premium preference variation",
+            "floorplan": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\diverse_prompt_tests_v2\\test_20261130_192732_287572\\architectural_floorplan.json",
+            "preferences": {
+                "location": "Chennai",
+                "budget": "premium",
+                "climate": "hot_humid",
+                "style": "contemporary",
+                "maintenance": "high",
+                "eco_friendly": false
+            },
+            "offline": false,
+            "execution_seconds": 0.379,
+            "semantic_retrieval_count": 35,
+            "rag_status": "deterministic_fallback"
+        },
+        {
+            "passed": true,
+            "total_requirements": 35,
+            "successful_requirements": 35,
+            "unresolved_requirements": 0,
+            "coverage_percentage": 100.0,
+            "evaluated_materials": 80,
+            "metrics": {
+                "unique_requirements": {
+                    "passed": 1,
+                    "total": 1,
+                    "percentage": 100.0
+                },
+                "selection_consistency": {
+                    "passed": 35,
+                    "total": 35,
+                    "percentage": 100.0
+                },
+                "primary_exists": {
+                    "passed": 35,
+                    "total": 35,
+                    "percentage": 100.0
+                },
+                "ranking_consistency": {
+                    "passed": 35,
+                    "total": 35,
+                    "percentage": 100.0
+                },
+                "score_order": {
+                    "passed": 35,
+                    "total": 35,
+                    "percentage": 100.0
+                },
+                "catalogue_membership": {
+                    "passed": 80,
+                    "total": 80,
+                    "percentage": 100.0
+                },
+                "category_compatibility": {
+                    "passed": 80,
+                    "total": 80,
+                    "percentage": 100.0
+                },
+                "room_compatibility": {
+                    "passed": 80,
+                    "total": 80,
+                    "percentage": 100.0
+                },
+                "budget_compatibility": {
+                    "passed": 80,
+                    "total": 80,
+                    "percentage": 100.0
+                },
+                "application_safety": {
+                    "passed": 80,
+                    "total": 80,
+                    "percentage": 100.0
+                },
+                "score_range": {
+                    "passed": 80,
+                    "total": 80,
+                    "percentage": 100.0
+                },
+                "limitations_preserved": {
+                    "passed": 80,
+                    "total": 80,
+                    "percentage": 100.0
+                },
+                "retrieval_grounding": {
+                    "passed": 80,
+                    "total": 80,
+                    "percentage": 100.0
+                },
+                "coverage_consistency": {
+                    "passed": 1,
+                    "total": 1,
+                    "percentage": 100.0
+                },
+                "engineering_disclaimer": {
+                    "passed": 1,
+                    "total": 1,
+                    "percentage": 100.0
+                }
+            },
+            "violations": [],
+            "unresolved_details": [],
+            "scenario": "Unknown climate",
+            "floorplan": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\diverse_prompt_tests_v2\\test_20261130_192732_287572\\architectural_floorplan.json",
+            "preferences": {
+                "location": "Not specified",
+                "budget": "standard",
+                "climate": "unknown",
+                "style": "modern",
+                "maintenance": "low",
+                "eco_friendly": false
+            },
+            "offline": false,
+            "execution_seconds": 0.39,
+            "semantic_retrieval_count": 35,
+            "rag_status": "deterministic_fallback"
+        },
+        {
+            "passed": true,
+            "total_requirements": 35,
+            "successful_requirements": 35,
+            "unresolved_requirements": 0,
+            "coverage_percentage": 100.0,
+            "evaluated_materials": 80,
+            "metrics": {
+                "unique_requirements": {
+                    "passed": 1,
+                    "total": 1,
+                    "percentage": 100.0
+                },
+                "selection_consistency": {
+                    "passed": 35,
+                    "total": 35,
+                    "percentage": 100.0
+                },
+                "primary_exists": {
+                    "passed": 35,
+                    "total": 35,
+                    "percentage": 100.0
+                },
+                "ranking_consistency": {
+                    "passed": 35,
+                    "total": 35,
+                    "percentage": 100.0
+                },
+                "score_order": {
+                    "passed": 35,
+                    "total": 35,
+                    "percentage": 100.0
+                },
+                "catalogue_membership": {
+                    "passed": 80,
+                    "total": 80,
+                    "percentage": 100.0
+                },
+                "category_compatibility": {
+                    "passed": 80,
+                    "total": 80,
+                    "percentage": 100.0
+                },
+                "room_compatibility": {
+                    "passed": 80,
+                    "total": 80,
+                    "percentage": 100.0
+                },
+                "budget_compatibility": {
+                    "passed": 80,
+                    "total": 80,
+                    "percentage": 100.0
+                },
+                "climate_compatibility": {
+                    "passed": 80,
+                    "total": 80,
+                    "percentage": 100.0
+                },
+                "application_safety": {
+                    "passed": 80,
+                    "total": 80,
+                    "percentage": 100.0
+                },
+                "score_range": {
+                    "passed": 80,
+                    "total": 80,
+                    "percentage": 100.0
+                },
+                "limitations_preserved": {
+                    "passed": 80,
+                    "total": 80,
+                    "percentage": 100.0
+                },
+                "offline_retrieval_disabled": {
+                    "passed": 80,
+                    "total": 80,
+                    "percentage": 100.0
+                },
+                "coverage_consistency": {
+                    "passed": 1,
+                    "total": 1,
+                    "percentage": 100.0
+                },
+                "engineering_disclaimer": {
+                    "passed": 1,
+                    "total": 1,
+                    "percentage": 100.0
+                }
+            },
+            "violations": [],
+            "unresolved_details": [],
+            "scenario": "Offline recommendation",
+            "floorplan": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\diverse_prompt_tests_v2\\test_20261130_192732_287572\\architectural_floorplan.json",
+            "preferences": {
+                "location": "Chennai",
+                "budget": "standard",
+                "climate": "hot_humid",
+                "style": "modern",
+                "maintenance": "low",
+                "eco_friendly": true
+            },
+            "offline": true,
+            "execution_seconds": 0.009,
+            "semantic_retrieval_count": 0,
+            "rag_status": "deterministic_fallback"
+        }
+    ],
+    "gemini_live_test": "deferred",
+    "engineering_verified": false,
+    "construction_ready": false
+}

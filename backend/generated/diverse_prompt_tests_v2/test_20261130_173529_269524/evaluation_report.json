@@ -1,0 +1,26 @@
+{
+    "pipeline_version": "2.0",
+    "success": false,
+    "status": "FAILED",
+    "prompt": "Design a 1BHK house on a 20 by 30 feet plot with a living room, one bedroom, a kitchen and one common bathroom.",
+    "mode": "natural_language",
+    "output_directory": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\diverse_prompt_tests_v2\\test_20261130_173529_269524",
+    "stages": {
+        "1. GEMINI PARSING": {
+            "execution_success": true,
+            "elapsed_seconds": 129.371
+        },
+        "2. SPECIFICATION VALIDATION": {
+            "execution_success": true,
+            "elapsed_seconds": 0.0
+        },
+        "3. HOUSETUNE INFERENCE": {
+            "execution_success": true,
+            "elapsed_seconds": 4.876
+        }
+    },
+    "evaluation": null,
+    "failure_stage": "3. HOUSETUNE INFERENCE",
+    "error": "export_housetune_predictions() missing 1 required positional argument: 'output_path'",
+    "total_execution_seconds": 134.305
+}

@@ -1,0 +1,58 @@
+{
+    "pipeline_version": "2.0",
+    "success": false,
+    "status": "clarification_required",
+    "prompt": "string",
+    "mode": "automatic",
+    "parser_used": "offline",
+    "router": {
+        "version": "2.0",
+        "parser_used": "offline",
+        "fallback_used": true,
+        "fallback_reason": "online_timeout",
+        "online_attempted": true,
+        "online_timeout_seconds": 25.0,
+        "online_elapsed_seconds": 25.054,
+        "total_elapsed_seconds": 25.061,
+        "requires_specification_review": false
+    },
+    "architectural_preferences": {
+        "main_entrance": {
+            "requested": false,
+            "direction": null,
+            "opens_into": null
+        },
+        "preserve_bedroom_privacy": false,
+        "common_bathroom_public_access": false,
+        "attached_bathroom_exclusive_access": false,
+        "minimize_unused_space": false
+    },
+    "specification_review": {
+        "required": false,
+        "approved": null
+    },
+    "output_directory": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\diverse_prompt_tests_v2\\test_20261201_220418_104503",
+    "stages": {
+        "1. INTELLIGENT PARSING": {
+            "execution_success": true,
+            "elapsed_seconds": 25.062
+        }
+    },
+    "evaluation": null,
+    "failure_stage": "1. INTELLIGENT PARSING",
+    "error": null,
+    "parser_response": {
+        "status": "clarification_required",
+        "message": "Additional information is required before generating your house plan.",
+        "can_generate_plan": false,
+        "questions": [
+            "What are the plot width and length?",
+            "Which rooms should the house contain?"
+        ],
+        "unsupported_requirements": [],
+        "warnings": [],
+        "assumptions": [],
+        "error": null
+    },
+    "total_execution_seconds": 25.066
+}

@@ -1,0 +1,90 @@
+{
+    "user_response": {
+        "status": "error",
+        "message": "Unable to process your architectural requirements.",
+        "can_generate_plan": false,
+        "questions": [],
+        "unsupported_requirements": [],
+        "warnings": [],
+        "assumptions": [],
+        "error": "The AI service is temporarily unavailable. Please try again shortly."
+    },
+    "parser_response": {
+        "parser_version": "2.0",
+        "status": "error",
+        "specification": null,
+        "questions": [],
+        "unsupported_requirements": [],
+        "warnings": [],
+        "assumptions": [],
+        "error": "The AI service is temporarily unavailable. Please try again shortly."
+    },
+    "prepared_inputs": null,
+    "reliability": {
+        "primary_model": "gemini-3.6-flash",
+        "selected_model": null,
+        "fallback_used": false,
+        "total_attempts": 4,
+        "attempted_models": [
+            "gemini-3.6-flash",
+            "gemini-3.5-flash"
+        ],
+        "attempt_history": [
+            {
+                "model": "gemini-3.6-flash",
+                "attempt": 1,
+                "status": "failed",
+                "error": {
+                    "action": "retry",
+                    "category": "temporary_api_error",
+                    "error_code": 504,
+                    "message": "Gemini request deadline exceeded.",
+                    "retryable": true,
+                    "fallback_allowed": true
+                },
+                "retry_delay_seconds": 2
+            },
+            {
+                "model": "gemini-3.6-flash",
+                "attempt": 2,
+                "status": "failed",
+                "error": {
+                    "action": "retry",
+                    "category": "temporary_api_error",
+                    "error_code": 504,
+                    "message": "Gemini request deadline exceeded.",
+                    "retryable": true,
+                    "fallback_allowed": true
+                }
+            },
+            {
+                "model": "gemini-3.5-flash",
+                "attempt": 1,
+                "status": "failed",
+                "error": {
+                    "action": "retry",
+                    "category": "temporary_api_error",
+                    "error_code": 503,
+                    "message": "Gemini service is temporarily unavailable.",
+                    "retryable": true,
+                    "fallback_allowed": true
+                },
+                "retry_delay_seconds": 2
+            },
+            {
+                "model": "gemini-3.5-flash",
+                "attempt": 2,
+                "status": "failed",
+                "error": {
+                    "action": "retry",
+                    "category": "temporary_api_error",
+                    "error_code": 504,
+                    "message": "Gemini request deadline exceeded.",
+                    "retryable": true,
+                    "fallback_allowed": true
+                }
+            }
+        ],
+        "termination_reason": "attempt_budget_exhausted"
+    }
+}

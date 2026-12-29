@@ -1,0 +1,280 @@
+{
+    "user_response": {
+        "status": "success",
+        "message": "Architectural requirements processed successfully.",
+        "can_generate_plan": true,
+        "questions": [],
+        "unsupported_requirements": [],
+        "warnings": [
+            "Requirements were extracted using the local rule-based parser.",
+            "Review the extracted specification before generating the floor plan."
+        ],
+        "assumptions": [],
+        "error": null
+    },
+    "parser_response": {
+        "parser_version": "2.0",
+        "status": "success",
+        "specification": {
+            "plot": {
+                "width": 20.0,
+                "length": 30.0,
+                "unit": "ft"
+            },
+            "building": {
+                "total_floors": 1,
+                "floor_level": 0
+            },
+            "house_type": "1BHK",
+            "rooms": [
+                {
+                    "id": "living_1",
+                    "type": "LivingRoom"
+                },
+                {
+                    "id": "bedroom_1",
+                    "type": "CommonRoom"
+                },
+                {
+                    "id": "bathroom_1",
+                    "type": "Bathroom"
+                },
+                {
+                    "id": "kitchen_1",
+                    "type": "Kitchen"
+                }
+            ],
+            "relationships": []
+        },
+        "questions": [],
+        "unsupported_requirements": [],
+        "warnings": [
+            "Requirements were extracted using the local rule-based parser.",
+            "Review the extracted specification before generating the floor plan."
+        ],
+        "assumptions": [],
+        "error": null
+    },
+    "prepared_inputs": {
+        "complete_spec": {
+            "schema_version": "2.0",
+            "plot": {
+                "width": 20.0,
+                "length": 30.0,
+                "unit": "ft",
+                "facing": null,
+                "area_sqft": 600.0,
+                "aspect_ratio": 0.6666666666666666,
+                "original_dimensions": {
+                    "width": 20.0,
+                    "length": 30.0,
+                    "unit": "ft"
+                }
+            },
+            "building": {
+                "total_floors": 1,
+                "floor_level": 0
+            },
+            "house_type": "1BHK",
+            "rooms": [
+                {
+                    "id": "living_1",
+                    "type": "LivingRoom",
+                    "size": null,
+                    "dimensions": null,
+                    "area": null,
+                    "attached_to": null
+                },
+                {
+                    "id": "bedroom_1",
+                    "type": "CommonRoom",
+                    "size": null,
+                    "dimensions": null,
+                    "area": null,
+                    "attached_to": null
+                },
+                {
+                    "id": "bathroom_1",
+                    "type": "Bathroom",
+                    "size": null,
+                    "dimensions": null,
+                    "area": null,
+                    "attached_to": null
+                },
+                {
+                    "id": "kitchen_1",
+                    "type": "Kitchen",
+                    "size": null,
+                    "dimensions": null,
+                    "area": null,
+                    "attached_to": null
+                }
+            ],
+            "relationships": [],
+            "validation": {
+                "success": true,
+                "warnings": [],
+                "area_summary": {
+                    "total_min_area_sqft": 0.0,
+                    "plot_area_sqft": 600.0,
+                    "remaining_area_upper_bound_sqft": 600.0,
+                    "room_area_bounds": {
+                        "living_1": {
+                            "min_area_sqft": 0.0,
+                            "max_area_sqft": 600.0
+                        },
+                        "bedroom_1": {
+                            "min_area_sqft": 0.0,
+                            "max_area_sqft": 600.0
+                        },
+                        "bathroom_1": {
+                            "min_area_sqft": 0.0,
+                            "max_area_sqft": 600.0
+                        },
+                        "kitchen_1": {
+                            "min_area_sqft": 0.0,
+                            "max_area_sqft": 600.0
+                        }
+                    }
+                },
+                "allowed_locations": {},
+                "allowed_plot_region_bounds": {},
+                "building_central_rooms": [],
+                "hard_relationship_count": 0,
+                "soft_relationship_count": 0
+            }
+        },
+        "model_spec": {
+            "plot": {
+                "width": 20.0,
+                "length": 30.0,
+                "unit": "ft"
+            },
+            "house_type": "1BHK",
+            "rooms": [
+                {
+                    "id": "living_1",
+                    "type": "LivingRoom",
+                    "size": "medium"
+                },
+                {
+                    "id": "bedroom_1",
+                    "type": "CommonRoom",
+                    "size": "medium"
+                },
+                {
+                    "id": "bathroom_1",
+                    "type": "Bathroom",
+                    "size": "medium"
+                },
+                {
+                    "id": "kitchen_1",
+                    "type": "Kitchen",
+                    "size": "medium"
+                }
+            ],
+            "relationships": []
+        },
+        "learned_rooms": [
+            {
+                "id": "living_1",
+                "type": "LivingRoom",
+                "size": null,
+                "dimensions": null,
+                "area": null,
+                "attached_to": null
+            },
+            {
+                "id": "bedroom_1",
+                "type": "CommonRoom",
+                "size": null,
+                "dimensions": null,
+                "area": null,
+                "attached_to": null
+            },
+            {
+                "id": "bathroom_1",
+                "type": "Bathroom",
+                "size": null,
+                "dimensions": null,
+                "area": null,
+                "attached_to": null
+            },
+            {
+                "id": "kitchen_1",
+                "type": "Kitchen",
+                "size": null,
+                "dimensions": null,
+                "area": null,
+                "attached_to": null
+            }
+        ],
+        "architectural_spaces": [],
+        "deferred_relationships": [],
+        "summary": {
+            "total_rooms": 4,
+            "learned_room_count": 4,
+            "architectural_space_count": 0,
+            "model_relationship_count": 0,
+            "deferred_relationship_count": 0
+        },
+        "slot_mapping": {
+            "slot_to_room": {
+                "0": "living_1",
+                "1": "bedroom_1",
+                "2": "bathroom_1",
+                "3": "kitchen_1"
+            },
+            "room_to_slot": {
+                "living_1": 0,
+                "bedroom_1": 1,
+                "bathroom_1": 2,
+                "kitchen_1": 3
+            },
+            "room_mask": [
+                1,
+                1,
+                1,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "active_room_count": 4,
+            "max_rooms": 12,
+            "vector_dim": 14
+        }
+    },
+    "architectural_preferences": {
+        "main_entrance": {
+            "requested": false,
+            "direction": null,
+            "opens_into": null
+        },
+        "preserve_bedroom_privacy": false,
+        "common_bathroom_public_access": false,
+        "attached_bathroom_exclusive_access": false,
+        "minimize_unused_space": false
+    },
+    "reliability": {
+        "parser": "offline",
+        "api_calls": 0,
+        "external_api_required": false
+    },
+    "router": {
+        "version": "2.0",
+        "parser_used": "offline",
+        "fallback_used": false,
+        "fallback_reason": "forced_offline",
+        "online_attempted": false,
+        "online_timeout_seconds": 25.0,
+        "online_elapsed_seconds": 0.0,
+        "total_elapsed_seconds": 0.005,
+        "requires_specification_review": true
+    }
+}

@@ -1,0 +1,28 @@
+{
+    "pipeline_version": "2.0",
+    "success": false,
+    "status": "error",
+    "prompt": "Design a single-storey, north-facing 2BHK residential house on a rectangular plot measuring 40 feet in width and 50 feet in length. The road is located on the northern side of the plot. Include a living room measuring exactly 15 by 16 feet in the northern region, a master bedroom measuring exactly 12 by 14 feet in the southwest region, and a common bedroom measuring exactly 11 by 12 feet in the northwest region. Provide an attached bathroom measuring 5 by 8 feet for the master bedroom and a separate common bathroom measuring 5 by 7 feet. Place a kitchen measuring exactly 10 by 10 feet in the southeast region. Include a dining room measuring approximately 10 by 12 feet near the kitchen. The common bathroom must be accessible without passing through either bedroom. The attached bathroom must be accessible exclusively from the master bedroom.The main entrance should be on the northern side of the building and open directly into the living room. Ensure all indoor rooms are accessible, preserve bedroom privacy, avoid overlapping rooms, and minimize unnecessary unused indoor space. Do not include a balcony or additional floors.",
+    "mode": "natural_language",
+    "output_directory": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\diverse_prompt_tests_v2\\test_20261130_180205_046961",
+    "stages": {
+        "1. GEMINI PARSING": {
+            "execution_success": true,
+            "elapsed_seconds": 368.036
+        }
+    },
+    "evaluation": null,
+    "failure_stage": "1. GEMINI PARSING",
+    "error": null,
+    "parser_response": {
+        "status": "error",
+        "message": "Unable to process your architectural requirements.",
+        "can_generate_plan": false,
+        "questions": [],
+        "unsupported_requirements": [],
+        "warnings": [],
+        "assumptions": [],
+        "error": "The AI service is temporarily unavailable. Please try again shortly."
+    },
+    "total_execution_seconds": 368.04
+}

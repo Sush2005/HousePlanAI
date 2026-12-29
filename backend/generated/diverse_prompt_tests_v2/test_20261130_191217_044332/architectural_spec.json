@@ -1,0 +1,293 @@
+{
+    "schema_version": "2.0",
+    "plot": {
+        "width": 50.0,
+        "length": 60.0,
+        "unit": "ft",
+        "facing": "east",
+        "area_sqft": 3000.0,
+        "aspect_ratio": 0.8333333333333334,
+        "original_dimensions": {
+            "width": 50.0,
+            "length": 60.0,
+            "unit": "ft"
+        }
+    },
+    "building": {
+        "total_floors": 1,
+        "floor_level": 0
+    },
+    "house_type": "2BHK",
+    "rooms": [
+        {
+            "id": "living_1",
+            "type": "LivingRoom",
+            "size": "large",
+            "dimensions": {
+                "width": 20.0,
+                "length": 22.0,
+                "unit": "ft",
+                "mode": "exact",
+                "area_sqft": 440.0,
+                "priority": "hard",
+                "weight": null
+            },
+            "area": null,
+            "attached_to": null
+        },
+        {
+            "id": "master_1",
+            "type": "MasterRoom",
+            "size": null,
+            "dimensions": {
+                "width": 16.0,
+                "length": 18.0,
+                "unit": "ft",
+                "mode": "exact",
+                "area_sqft": 288.0,
+                "priority": "hard",
+                "weight": null
+            },
+            "area": null,
+            "attached_to": null
+        },
+        {
+            "id": "bedroom_1",
+            "type": "CommonRoom",
+            "size": null,
+            "dimensions": {
+                "width": 14.0,
+                "length": 16.0,
+                "unit": "ft",
+                "mode": "exact",
+                "area_sqft": 224.0,
+                "priority": "hard",
+                "weight": null
+            },
+            "area": null,
+            "attached_to": null
+        },
+        {
+            "id": "bathroom_1",
+            "type": "Bathroom",
+            "size": null,
+            "dimensions": {
+                "width": 8.0,
+                "length": 10.0,
+                "unit": "ft",
+                "mode": "exact",
+                "area_sqft": 80.0,
+                "priority": "hard",
+                "weight": null
+            },
+            "area": null,
+            "attached_to": "master_1"
+        },
+        {
+            "id": "bathroom_2",
+            "type": "Bathroom",
+            "size": null,
+            "dimensions": {
+                "width": 7.0,
+                "length": 9.0,
+                "unit": "ft",
+                "mode": "exact",
+                "area_sqft": 63.0,
+                "priority": "hard",
+                "weight": null
+            },
+            "area": null,
+            "attached_to": null
+        },
+        {
+            "id": "kitchen_1",
+            "type": "Kitchen",
+            "size": null,
+            "dimensions": {
+                "width": 12.0,
+                "length": 14.0,
+                "unit": "ft",
+                "mode": "exact",
+                "area_sqft": 168.0,
+                "priority": "hard",
+                "weight": null
+            },
+            "area": null,
+            "attached_to": null
+        },
+        {
+            "id": "dining_1",
+            "type": "DiningRoom",
+            "size": null,
+            "dimensions": {
+                "width": 14.0,
+                "length": 16.0,
+                "unit": "ft",
+                "mode": "exact",
+                "area_sqft": 224.0,
+                "priority": "hard",
+                "weight": null
+            },
+            "area": null,
+            "attached_to": null
+        },
+        {
+            "id": "pooja_1",
+            "type": "PoojaRoom",
+            "size": null,
+            "dimensions": {
+                "width": 5.0,
+                "length": 6.0,
+                "unit": "ft",
+                "mode": "exact",
+                "area_sqft": 30.0,
+                "priority": "hard",
+                "weight": null
+            },
+            "area": null,
+            "attached_to": null
+        },
+        {
+            "id": "parking_1",
+            "type": "Parking",
+            "size": null,
+            "dimensions": {
+                "width": 10.0,
+                "length": 18.0,
+                "unit": "ft",
+                "mode": "exact",
+                "area_sqft": 180.0,
+                "priority": "hard",
+                "weight": null
+            },
+            "area": null,
+            "attached_to": null
+        },
+        {
+            "id": "garden_1",
+            "type": "Garden",
+            "size": null,
+            "dimensions": {
+                "width": 12.0,
+                "length": 15.0,
+                "unit": "ft",
+                "mode": "exact",
+                "area_sqft": 180.0,
+                "priority": "hard",
+                "weight": null
+            },
+            "area": null,
+            "attached_to": null
+        }
+    ],
+    "relationships": [
+        {
+            "type": "located_in",
+            "source": "parking_1",
+            "location": "front_right",
+            "priority": "hard",
+            "weight": null
+        },
+        {
+            "type": "located_in",
+            "source": "garden_1",
+            "location": "front_left",
+            "priority": "hard",
+            "weight": null
+        },
+        {
+            "type": "near",
+            "source": "dining_1",
+            "target": "kitchen_1",
+            "priority": "soft",
+            "weight": 5
+        },
+        {
+            "type": "near",
+            "source": "pooja_1",
+            "target": "living_1",
+            "priority": "soft",
+            "weight": 5
+        }
+    ],
+    "validation": {
+        "success": true,
+        "warnings": [],
+        "area_summary": {
+            "total_min_area_sqft": 1877.0,
+            "plot_area_sqft": 3000.0,
+            "remaining_area_upper_bound_sqft": 1123.0,
+            "room_area_bounds": {
+                "living_1": {
+                    "min_area_sqft": 440.0,
+                    "max_area_sqft": 440.0
+                },
+                "master_1": {
+                    "min_area_sqft": 288.0,
+                    "max_area_sqft": 288.0
+                },
+                "bedroom_1": {
+                    "min_area_sqft": 224.0,
+                    "max_area_sqft": 224.0
+                },
+                "bathroom_1": {
+                    "min_area_sqft": 80.0,
+                    "max_area_sqft": 80.0
+                },
+                "bathroom_2": {
+                    "min_area_sqft": 63.0,
+                    "max_area_sqft": 63.0
+                },
+                "kitchen_1": {
+                    "min_area_sqft": 168.0,
+                    "max_area_sqft": 168.0
+                },
+                "dining_1": {
+                    "min_area_sqft": 224.0,
+                    "max_area_sqft": 224.0
+                },
+                "pooja_1": {
+                    "min_area_sqft": 30.0,
+                    "max_area_sqft": 30.0
+                },
+                "parking_1": {
+                    "min_area_sqft": 180.0,
+                    "max_area_sqft": 180.0
+                },
+                "garden_1": {
+                    "min_area_sqft": 180.0,
+                    "max_area_sqft": 180.0
+                }
+            }
+        },
+        "allowed_locations": {
+            "parking_1": [
+                "front_right"
+            ],
+            "garden_1": [
+                "front_left"
+            ]
+        },
+        "allowed_plot_region_bounds": {
+            "parking_1": {
+                "min_x": 2,
+                "max_x": 3,
+                "min_y": 2,
+                "max_y": 3,
+                "coordinate_scale": 3,
+                "inclusive_boundaries": true
+            },
+            "garden_1": {
+                "min_x": 0,
+                "max_x": 1,
+                "min_y": 2,
+                "max_y": 3,
+                "coordinate_scale": 3,
+                "inclusive_boundaries": true
+            }
+        },
+        "building_central_rooms": [],
+        "hard_relationship_count": 2,
+        "soft_relationship_count": 2
+    }
+}

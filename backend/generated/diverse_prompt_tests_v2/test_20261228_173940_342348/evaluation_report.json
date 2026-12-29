@@ -1,0 +1,63 @@
+{
+    "pipeline_version": "2.0",
+    "success": false,
+    "status": "review_required",
+    "prompt": "Design a single-storey north-facing 2BHK house on a 40 by 50 feet plot. Include a living room measuring exactly 15 by 16 feet in the northern region, a master bedroom measuring exactly 12 by 14 feet in the southwest region, and a common bedroom measuring exactly 11 by 12 feet in the northwest region. Provide an attached bathroom measuring 5 by 8 feet for the master bedroom and a common bathroom measuring 5 by 7 feet. Place a kitchen measuring exactly 10 by 10 feet in the southeast region. Include a dining room measuring approximately 10 by 12 feet near the kitchen. Preserve bedroom privacy and minimize unused indoor space. Do not include parking, garden or balcony.",
+    "mode": "automatic",
+    "parser_used": "offline",
+    "router": {
+        "version": "2.0",
+        "parser_used": "offline",
+        "fallback_used": true,
+        "fallback_reason": "online_timeout",
+        "online_attempted": true,
+        "online_timeout_seconds": 25.0,
+        "online_elapsed_seconds": 25.023,
+        "total_elapsed_seconds": 25.025,
+        "requires_specification_review": true
+    },
+    "architectural_preferences": {
+        "main_entrance": {
+            "requested": false,
+            "direction": null,
+            "opens_into": null
+        },
+        "preserve_bedroom_privacy": true,
+        "common_bathroom_public_access": false,
+        "attached_bathroom_exclusive_access": false,
+        "minimize_unused_space": true
+    },
+    "specification_review": {
+        "required": true,
+        "approved": null
+    },
+    "output_directory": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\diverse_prompt_tests_v2\\test_20261228_173940_342348",
+    "stages": {
+        "1. INTELLIGENT PARSING": {
+            "execution_success": true,
+            "elapsed_seconds": 25.026
+        }
+    },
+    "evaluation": null,
+    "failure_stage": "1B. SPECIFICATION REVIEW",
+    "error": null,
+    "vastu_preferences": {
+        "enabled": true,
+        "plot_facing": "west",
+        "mode": "balanced"
+    },
+    "parser_response": {
+        "status": "success",
+        "message": "Architectural requirements processed successfully.",
+        "can_generate_plan": true,
+        "questions": [],
+        "unsupported_requirements": [],
+        "warnings": [
+            "Requirements were extracted using the local rule-based parser.",
+            "Review the extracted specification before generating the floor plan."
+        ],
+        "assumptions": [],
+        "error": null
+    },
+    "total_execution_seconds": 25.03
+}

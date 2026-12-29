@@ -1,0 +1,11 @@
+{
+    "version": "2.0",
+    "parser_used": "offline",
+    "fallback_used": false,
+    "fallback_reason": "forced_offline",
+    "online_attempted": false,
+    "online_timeout_seconds": 25.0,
+    "online_elapsed_seconds": 0.0,
+    "total_elapsed_seconds": 0.001,
+    "requires_specification_review": true
+}

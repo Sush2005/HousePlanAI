@@ -1,0 +1,224 @@
+{
+    "version": "1.0",
+    "stage": "multiple_gardens",
+    "success": true,
+    "valid_configurations": 7,
+    "invalid_configurations_rejected": 3,
+    "total_room_instances": 59,
+    "total_garden_instances": 16,
+    "total_outdoor_instances": 17,
+    "total_verified_garden_attachments": 15,
+    "total_checked_room_pairs": 220,
+    "total_unique_contacts": 53,
+    "total_mandatory_requirements": 53,
+    "average_mandatory_satisfaction": 100.0,
+    "outdoor_exclusion_verified": true,
+    "garden_perimeter_verified": true,
+    "room_order_independence_verified": true,
+    "doors_verified": false,
+    "circulation_verified": false,
+    "architectural_plan_complete": false,
+    "tests_passed": 734,
+    "case_reports": [
+        {
+            "case": "Two gardens attached to different rooms",
+            "status": "SUCCESS",
+            "solver_status": "OPTIMAL",
+            "total_rooms": 8,
+            "indoor_rooms": 6,
+            "outdoor_rooms": 2,
+            "gardens": 2,
+            "garden_attachments": 2,
+            "garden_attachment_mapping": {
+                "garden_1": "master_1",
+                "garden_2": "living_1"
+            },
+            "checked_room_pairs": 28,
+            "unique_contacts": 7,
+            "mandatory_requirements": 7,
+            "mandatory_satisfaction": 100.0,
+            "execution_statistics": {
+                "wall_time_seconds": 0.0532122,
+                "user_time_seconds": 0.0532122,
+                "deterministic_time": 0.005107556947727213,
+                "num_conflicts": 150,
+                "num_branches": 3672,
+                "num_booleans": 168
+            }
+        },
+        {
+            "case": "Multiple gardens attached to one room",
+            "status": "SUCCESS",
+            "solver_status": "OPTIMAL",
+            "total_rooms": 8,
+            "indoor_rooms": 6,
+            "outdoor_rooms": 2,
+            "gardens": 2,
+            "garden_attachments": 2,
+            "garden_attachment_mapping": {
+                "garden_1": "master_1",
+                "garden_2": "master_1"
+            },
+            "checked_room_pairs": 28,
+            "unique_contacts": 7,
+            "mandatory_requirements": 7,
+            "mandatory_satisfaction": 100.0,
+            "execution_statistics": {
+                "wall_time_seconds": 0.0525078,
+                "user_time_seconds": 0.0525079,
+                "deterministic_time": 0.006815660953428641,
+                "num_conflicts": 44,
+                "num_branches": 1605,
+                "num_booleans": 168
+            }
+        },
+        {
+            "case": "Three gardens with individual parents",
+            "status": "SUCCESS",
+            "solver_status": "OPTIMAL",
+            "total_rooms": 9,
+            "indoor_rooms": 6,
+            "outdoor_rooms": 3,
+            "gardens": 3,
+            "garden_attachments": 3,
+            "garden_attachment_mapping": {
+                "garden_1": "master_1",
+                "garden_2": "living_1",
+                "garden_3": "dining_1"
+            },
+            "checked_room_pairs": 36,
+            "unique_contacts": 8,
+            "mandatory_requirements": 8,
+            "mandatory_satisfaction": 100.0,
+            "execution_statistics": {
+                "wall_time_seconds": 0.067107,
+                "user_time_seconds": 0.067107,
+                "deterministic_time": 0.007627785087138555,
+                "num_conflicts": 221,
+                "num_branches": 4999,
+                "num_booleans": 211
+            }
+        },
+        {
+            "case": "Garden and parking connectivity",
+            "status": "SUCCESS",
+            "solver_status": "OPTIMAL",
+            "total_rooms": 9,
+            "indoor_rooms": 6,
+            "outdoor_rooms": 3,
+            "gardens": 2,
+            "garden_attachments": 2,
+            "garden_attachment_mapping": {
+                "garden_1": "master_1",
+                "garden_2": "living_1"
+            },
+            "checked_room_pairs": 36,
+            "unique_contacts": 9,
+            "mandatory_requirements": 9,
+            "mandatory_satisfaction": 100.0,
+            "execution_statistics": {
+                "wall_time_seconds": 0.076062,
+                "user_time_seconds": 0.076062,
+                "deterministic_time": 0.01066146256096378,
+                "num_conflicts": 63,
+                "num_branches": 2998,
+                "num_booleans": 213
+            }
+        },
+        {
+            "case": "Outdoor garden adjacency",
+            "status": "SUCCESS",
+            "solver_status": "OPTIMAL",
+            "total_rooms": 8,
+            "indoor_rooms": 6,
+            "outdoor_rooms": 2,
+            "gardens": 2,
+            "garden_attachments": 2,
+            "garden_attachment_mapping": {
+                "garden_1": "living_1",
+                "garden_2": "living_1"
+            },
+            "checked_room_pairs": 28,
+            "unique_contacts": 8,
+            "mandatory_requirements": 8,
+            "mandatory_satisfaction": 100.0,
+            "execution_statistics": {
+                "wall_time_seconds": 0.0360303,
+                "user_time_seconds": 0.0360303,
+                "deterministic_time": 0.0022624522864151467,
+                "num_conflicts": 51,
+                "num_branches": 2025,
+                "num_booleans": 171
+            }
+        },
+        {
+            "case": "Independent garden",
+            "status": "SUCCESS",
+            "solver_status": "OPTIMAL",
+            "total_rooms": 8,
+            "indoor_rooms": 6,
+            "outdoor_rooms": 2,
+            "gardens": 2,
+            "garden_attachments": 1,
+            "garden_attachment_mapping": {
+                "garden_1": "master_1"
+            },
+            "checked_room_pairs": 28,
+            "unique_contacts": 6,
+            "mandatory_requirements": 6,
+            "mandatory_satisfaction": 100.0,
+            "execution_statistics": {
+                "wall_time_seconds": 0.0314884,
+                "user_time_seconds": 0.0314884,
+                "deterministic_time": 0.0016681024204451772,
+                "num_conflicts": 20,
+                "num_branches": 1321,
+                "num_booleans": 170
+            }
+        },
+        {
+            "case": "Reversed room ordering",
+            "status": "SUCCESS",
+            "solver_status": "OPTIMAL",
+            "total_rooms": 9,
+            "indoor_rooms": 6,
+            "outdoor_rooms": 3,
+            "gardens": 3,
+            "garden_attachments": 3,
+            "garden_attachment_mapping": {
+                "garden_3": "dining_1",
+                "garden_2": "living_1",
+                "garden_1": "master_1"
+            },
+            "checked_room_pairs": 36,
+            "unique_contacts": 8,
+            "mandatory_requirements": 8,
+            "mandatory_satisfaction": 100.0,
+            "execution_statistics": {
+                "wall_time_seconds": 0.0702801,
+                "user_time_seconds": 0.0702802,
+                "deterministic_time": 0.007933384763282262,
+                "num_conflicts": 170,
+                "num_branches": 4999,
+                "num_booleans": 205
+            }
+        }
+    ],
+    "invalid_reports": [
+        {
+            "case": "Garden attached to bathroom",
+            "status": "MODEL_BUILD_REJECTED",
+            "correctly_rejected": true
+        },
+        {
+            "case": "Garden attached to nonexistent room",
+            "status": "MODEL_BUILD_REJECTED",
+            "correctly_rejected": true
+        },
+        {
+            "case": "Garden attached to itself",
+            "status": "MODEL_BUILD_REJECTED",
+            "correctly_rejected": true
+        }
+    ]
+}

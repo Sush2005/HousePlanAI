@@ -1,0 +1,207 @@
+{
+    "success": true,
+    "version": "1.0",
+    "model_metadata": {
+        "version": "1.0",
+        "device": "cpu",
+        "checkpoint": "D:\\Sushmitha\\HousePlanAI\\backend\\models\\epoch_20.pt",
+        "checkpoint_version": "v2.1",
+        "epoch": "19",
+        "model_parameters": 6658564,
+        "text_hidden_dim": 768,
+        "load_time_seconds": 3.457012200000463
+    },
+    "active_room_count": 4,
+    "predictions": [
+        {
+            "slot": 0,
+            "room_id": "living_1",
+            "room_type": "LivingRoom",
+            "initial_geometry": {
+                "center_x": 0.5,
+                "center_y": 0.5,
+                "width": 0.3555000126361847,
+                "length": 0.4336000084877014
+            },
+            "predicted_geometry": {
+                "center_x": 0.49312078952789307,
+                "center_y": 0.3900102376937866,
+                "width": 0.3622795641422272,
+                "length": 0.41389843821525574
+            },
+            "mean_absolute_geometry_change": 0.03583752363920212,
+            "unit": "normalized"
+        },
+        {
+            "slot": 1,
+            "room_id": "bedroom_1",
+            "room_type": "CommonRoom",
+            "initial_geometry": {
+                "center_x": 0.2199999988079071,
+                "center_y": 0.5,
+                "width": 0.1679999977350235,
+                "length": 0.1875
+            },
+            "predicted_geometry": {
+                "center_x": 0.22886702418327332,
+                "center_y": 0.43456023931503296,
+                "width": 0.15531863272190094,
+                "length": 0.20106151700019836
+            },
+            "mean_absolute_geometry_change": 0.025137417018413544,
+            "unit": "normalized"
+        },
+        {
+            "slot": 2,
+            "room_id": "kitchen_1",
+            "room_type": "Kitchen",
+            "initial_geometry": {
+                "center_x": 0.7599999904632568,
+                "center_y": 0.5,
+                "width": 0.13279999792575836,
+                "length": 0.13279999792575836
+            },
+            "predicted_geometry": {
+                "center_x": 0.7780804634094238,
+                "center_y": 0.42654383182525635,
+                "width": 0.10532306134700775,
+                "length": 0.14457184076309204
+            },
+            "mean_absolute_geometry_change": 0.032696355134248734,
+            "unit": "normalized"
+        },
+        {
+            "slot": 3,
+            "room_id": "bathroom_1",
+            "room_type": "Bathroom",
+            "initial_geometry": {
+                "center_x": 0.7400000095367432,
+                "center_y": 0.36000001430511475,
+                "width": 0.10939999669790268,
+                "length": 0.10939999669790268
+            },
+            "predicted_geometry": {
+                "center_x": 0.741626501083374,
+                "center_y": 0.3956771790981293,
+                "width": 0.0967215821146965,
+                "length": 0.1120627224445343
+            },
+            "mean_absolute_geometry_change": 0.013161199167370796,
+            "unit": "normalized"
+        }
+    ],
+    "slot_to_room": {
+        "0": {
+            "id": "living_1",
+            "type": "LivingRoom",
+            "size": "medium"
+        },
+        "1": {
+            "id": "bedroom_1",
+            "type": "CommonRoom",
+            "size": "medium"
+        },
+        "2": {
+            "id": "kitchen_1",
+            "type": "Kitchen",
+            "size": "medium"
+        },
+        "3": {
+            "id": "bathroom_1",
+            "type": "Bathroom",
+            "size": "medium"
+        }
+    },
+    "complete_spec": {
+        "schema_version": "2.0",
+        "plot": {
+            "width": 20.0,
+            "length": 30.0,
+            "unit": "ft",
+            "facing": null,
+            "area_sqft": 600.0,
+            "aspect_ratio": 0.6666666666666666,
+            "original_dimensions": {
+                "width": 20.0,
+                "length": 30.0,
+                "unit": "ft"
+            }
+        },
+        "building": {
+            "total_floors": 1,
+            "floor_level": 0
+        },
+        "house_type": "1BHK",
+        "rooms": [
+            {
+                "id": "living_1",
+                "type": "LivingRoom",
+                "size": null,
+                "dimensions": null,
+                "area": null,
+                "attached_to": null
+            },
+            {
+                "id": "bedroom_1",
+                "type": "CommonRoom",
+                "size": null,
+                "dimensions": null,
+                "area": null,
+                "attached_to": null
+            },
+            {
+                "id": "kitchen_1",
+                "type": "Kitchen",
+                "size": null,
+                "dimensions": null,
+                "area": null,
+                "attached_to": null
+            },
+            {
+                "id": "bathroom_1",
+                "type": "Bathroom",
+                "size": null,
+                "dimensions": null,
+                "area": null,
+                "attached_to": null
+            }
+        ],
+        "relationships": [],
+        "validation": {
+            "success": true,
+            "warnings": [],
+            "area_summary": {
+                "total_min_area_sqft": 0.0,
+                "plot_area_sqft": 600.0,
+                "remaining_area_upper_bound_sqft": 600.0,
+                "room_area_bounds": {
+                    "living_1": {
+                        "min_area_sqft": 0.0,
+                        "max_area_sqft": 600.0
+                    },
+                    "bedroom_1": {
+                        "min_area_sqft": 0.0,
+                        "max_area_sqft": 600.0
+                    },
+                    "kitchen_1": {
+                        "min_area_sqft": 0.0,
+                        "max_area_sqft": 600.0
+                    },
+                    "bathroom_1": {
+                        "min_area_sqft": 0.0,
+                        "max_area_sqft": 600.0
+                    }
+                }
+            },
+            "allowed_locations": {},
+            "allowed_plot_region_bounds": {},
+            "building_central_rooms": [],
+            "hard_relationship_count": 0,
+            "soft_relationship_count": 0
+        }
+    },
+    "warnings": [],
+    "inference_time_seconds": 0.07439630000044417,
+    "solver_integrated": false,
+    "architectural_geometry_verified": false
+}

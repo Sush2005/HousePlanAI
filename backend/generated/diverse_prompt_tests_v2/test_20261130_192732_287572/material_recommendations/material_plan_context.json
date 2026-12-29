@@ -1,0 +1,494 @@
+{
+    "version": "1.0",
+    "success": true,
+    "house_type": "2BHK",
+    "plot": {
+        "width_ft": 30.0,
+        "length_ft": 40.0,
+        "area_sqft": 1200.0,
+        "facing": null
+    },
+    "building": {
+        "width_ft": 20.0,
+        "length_ft": 29.0,
+        "area_sqft": 580.0
+    },
+    "area_summary": {
+        "plot_area_sqft": 1200.0,
+        "indoor_room_area_sqft": 580.0,
+        "outdoor_room_area_sqft": 0.0,
+        "total_room_area_sqft": 580.0,
+        "building_footprint_area_sqft": 580.0,
+        "unallocated_building_area_sqft": 0.0,
+        "unallocated_plot_area_sqft": 620.0,
+        "room_utilization_percentage": 48.333333333333336
+    },
+    "rooms": [
+        {
+            "room_id": "living_1",
+            "room_type": "LivingRoom",
+            "size": "medium",
+            "width_ft": 10.83,
+            "length_ft": 13.0,
+            "area_sqft": 140.83,
+            "is_outdoor_space": false,
+            "is_architectural_space": false,
+            "attached_to": null,
+            "internal_door_ids": [
+                "door_2",
+                "door_3",
+                "door_5"
+            ],
+            "window_ids": [
+                "window_1"
+            ],
+            "has_main_entrance": true,
+            "supported_for_recommendation": true,
+            "internal_door_count": 3,
+            "window_count": 1,
+            "has_window_candidate": true
+        },
+        {
+            "room_id": "master_1",
+            "room_type": "MasterRoom",
+            "size": "medium",
+            "width_ft": 10.83,
+            "length_ft": 11.0,
+            "area_sqft": 119.17,
+            "is_outdoor_space": false,
+            "is_architectural_space": false,
+            "attached_to": null,
+            "internal_door_ids": [
+                "door_1",
+                "door_6"
+            ],
+            "window_ids": [
+                "window_2"
+            ],
+            "has_main_entrance": false,
+            "supported_for_recommendation": true,
+            "internal_door_count": 2,
+            "window_count": 1,
+            "has_window_candidate": true
+        },
+        {
+            "room_id": "bedroom_1",
+            "room_type": "CommonRoom",
+            "size": "medium",
+            "width_ft": 9.17,
+            "length_ft": 10.0,
+            "area_sqft": 91.67,
+            "is_outdoor_space": false,
+            "is_architectural_space": false,
+            "attached_to": null,
+            "internal_door_ids": [
+                "door_3"
+            ],
+            "window_ids": [
+                "window_4"
+            ],
+            "has_main_entrance": false,
+            "supported_for_recommendation": true,
+            "internal_door_count": 1,
+            "window_count": 1,
+            "has_window_candidate": true
+        },
+        {
+            "room_id": "bathroom_1",
+            "room_type": "Bathroom",
+            "size": "medium",
+            "width_ft": 6.83,
+            "length_ft": 5.0,
+            "area_sqft": 34.17,
+            "is_outdoor_space": false,
+            "is_architectural_space": false,
+            "attached_to": "master_1",
+            "internal_door_ids": [
+                "door_1"
+            ],
+            "window_ids": [
+                "window_6"
+            ],
+            "has_main_entrance": false,
+            "supported_for_recommendation": true,
+            "internal_door_count": 1,
+            "window_count": 1,
+            "has_window_candidate": true
+        },
+        {
+            "room_id": "bathroom_2",
+            "room_type": "Bathroom",
+            "size": "medium",
+            "width_ft": 4.0,
+            "length_ft": 5.0,
+            "area_sqft": 20.0,
+            "is_outdoor_space": false,
+            "is_architectural_space": false,
+            "attached_to": null,
+            "internal_door_ids": [
+                "door_2"
+            ],
+            "window_ids": [],
+            "has_main_entrance": false,
+            "supported_for_recommendation": true,
+            "internal_door_count": 1,
+            "window_count": 0,
+            "has_window_candidate": false
+        },
+        {
+            "room_id": "kitchen_1",
+            "room_type": "Kitchen",
+            "size": "medium",
+            "width_ft": 9.17,
+            "length_ft": 8.0,
+            "area_sqft": 73.33,
+            "is_outdoor_space": false,
+            "is_architectural_space": false,
+            "attached_to": null,
+            "internal_door_ids": [
+                "door_4"
+            ],
+            "window_ids": [
+                "window_5"
+            ],
+            "has_main_entrance": false,
+            "supported_for_recommendation": true,
+            "internal_door_count": 1,
+            "window_count": 1,
+            "has_window_candidate": true
+        },
+        {
+            "room_id": "dining_1",
+            "room_type": "DiningRoom",
+            "size": "medium",
+            "width_ft": 9.17,
+            "length_ft": 11.0,
+            "area_sqft": 100.83,
+            "is_outdoor_space": false,
+            "is_architectural_space": false,
+            "attached_to": null,
+            "internal_door_ids": [
+                "door_4",
+                "door_5",
+                "door_6"
+            ],
+            "window_ids": [
+                "window_3"
+            ],
+            "has_main_entrance": false,
+            "supported_for_recommendation": true,
+            "internal_door_count": 3,
+            "window_count": 1,
+            "has_window_candidate": true
+        }
+    ],
+    "indoor_rooms": [
+        {
+            "room_id": "living_1",
+            "room_type": "LivingRoom",
+            "size": "medium",
+            "width_ft": 10.83,
+            "length_ft": 13.0,
+            "area_sqft": 140.83,
+            "is_outdoor_space": false,
+            "is_architectural_space": false,
+            "attached_to": null,
+            "internal_door_ids": [
+                "door_2",
+                "door_3",
+                "door_5"
+            ],
+            "window_ids": [
+                "window_1"
+            ],
+            "has_main_entrance": true,
+            "supported_for_recommendation": true,
+            "internal_door_count": 3,
+            "window_count": 1,
+            "has_window_candidate": true
+        },
+        {
+            "room_id": "master_1",
+            "room_type": "MasterRoom",
+            "size": "medium",
+            "width_ft": 10.83,
+            "length_ft": 11.0,
+            "area_sqft": 119.17,
+            "is_outdoor_space": false,
+            "is_architectural_space": false,
+            "attached_to": null,
+            "internal_door_ids": [
+                "door_1",
+                "door_6"
+            ],
+            "window_ids": [
+                "window_2"
+            ],
+            "has_main_entrance": false,
+            "supported_for_recommendation": true,
+            "internal_door_count": 2,
+            "window_count": 1,
+            "has_window_candidate": true
+        },
+        {
+            "room_id": "bedroom_1",
+            "room_type": "CommonRoom",
+            "size": "medium",
+            "width_ft": 9.17,
+            "length_ft": 10.0,
+            "area_sqft": 91.67,
+            "is_outdoor_space": false,
+            "is_architectural_space": false,
+            "attached_to": null,
+            "internal_door_ids": [
+                "door_3"
+            ],
+            "window_ids": [
+                "window_4"
+            ],
+            "has_main_entrance": false,
+            "supported_for_recommendation": true,
+            "internal_door_count": 1,
+            "window_count": 1,
+            "has_window_candidate": true
+        },
+        {
+            "room_id": "bathroom_1",
+            "room_type": "Bathroom",
+            "size": "medium",
+            "width_ft": 6.83,
+            "length_ft": 5.0,
+            "area_sqft": 34.17,
+            "is_outdoor_space": false,
+            "is_architectural_space": false,
+            "attached_to": "master_1",
+            "internal_door_ids": [
+                "door_1"
+            ],
+            "window_ids": [
+                "window_6"
+            ],
+            "has_main_entrance": false,
+            "supported_for_recommendation": true,
+            "internal_door_count": 1,
+            "window_count": 1,
+            "has_window_candidate": true
+        },
+        {
+            "room_id": "bathroom_2",
+            "room_type": "Bathroom",
+            "size": "medium",
+            "width_ft": 4.0,
+            "length_ft": 5.0,
+            "area_sqft": 20.0,
+            "is_outdoor_space": false,
+            "is_architectural_space": false,
+            "attached_to": null,
+            "internal_door_ids": [
+                "door_2"
+            ],
+            "window_ids": [],
+            "has_main_entrance": false,
+            "supported_for_recommendation": true,
+            "internal_door_count": 1,
+            "window_count": 0,
+            "has_window_candidate": false
+        },
+        {
+            "room_id": "kitchen_1",
+            "room_type": "Kitchen",
+            "size": "medium",
+            "width_ft": 9.17,
+            "length_ft": 8.0,
+            "area_sqft": 73.33,
+            "is_outdoor_space": false,
+            "is_architectural_space": false,
+            "attached_to": null,
+            "internal_door_ids": [
+                "door_4"
+            ],
+            "window_ids": [
+                "window_5"
+            ],
+            "has_main_entrance": false,
+            "supported_for_recommendation": true,
+            "internal_door_count": 1,
+            "window_count": 1,
+            "has_window_candidate": true
+        },
+        {
+            "room_id": "dining_1",
+            "room_type": "DiningRoom",
+            "size": "medium",
+            "width_ft": 9.17,
+            "length_ft": 11.0,
+            "area_sqft": 100.83,
+            "is_outdoor_space": false,
+            "is_architectural_space": false,
+            "attached_to": null,
+            "internal_door_ids": [
+                "door_4",
+                "door_5",
+                "door_6"
+            ],
+            "window_ids": [
+                "window_3"
+            ],
+            "has_main_entrance": false,
+            "supported_for_recommendation": true,
+            "internal_door_count": 3,
+            "window_count": 1,
+            "has_window_candidate": true
+        }
+    ],
+    "outdoor_spaces": [],
+    "room_counts": {
+        "LivingRoom": 1,
+        "MasterRoom": 1,
+        "CommonRoom": 1,
+        "Bathroom": 2,
+        "Kitchen": 1,
+        "DiningRoom": 1
+    },
+    "room_count": 7,
+    "indoor_room_count": 7,
+    "outdoor_space_count": 0,
+    "bedroom_count": 2,
+    "doors": [
+        {
+            "door_id": "door_1",
+            "door_type": "internal",
+            "room_a": "bathroom_1",
+            "room_b": "master_1",
+            "width_inches": 30,
+            "width_ft": 2.5,
+            "swing_clearance_verified": false
+        },
+        {
+            "door_id": "door_2",
+            "door_type": "internal",
+            "room_a": "bathroom_2",
+            "room_b": "living_1",
+            "width_inches": 30,
+            "width_ft": 2.5,
+            "swing_clearance_verified": false
+        },
+        {
+            "door_id": "door_3",
+            "door_type": "internal",
+            "room_a": "bedroom_1",
+            "room_b": "living_1",
+            "width_inches": 32,
+            "width_ft": 2.67,
+            "swing_clearance_verified": false
+        },
+        {
+            "door_id": "door_4",
+            "door_type": "internal",
+            "room_a": "dining_1",
+            "room_b": "kitchen_1",
+            "width_inches": 32,
+            "width_ft": 2.67,
+            "swing_clearance_verified": false
+        },
+        {
+            "door_id": "door_5",
+            "door_type": "internal",
+            "room_a": "dining_1",
+            "room_b": "living_1",
+            "width_inches": 32,
+            "width_ft": 2.67,
+            "swing_clearance_verified": false
+        },
+        {
+            "door_id": "door_6",
+            "door_type": "internal",
+            "room_a": "dining_1",
+            "room_b": "master_1",
+            "width_inches": 32,
+            "width_ft": 2.67,
+            "swing_clearance_verified": false
+        },
+        {
+            "door_id": "main_entrance",
+            "door_type": "main_entrance",
+            "room_a": "EXTERIOR",
+            "room_b": "living_1",
+            "width_inches": 36,
+            "width_ft": 3.0,
+            "swing_clearance_verified": false
+        }
+    ],
+    "door_count": 7,
+    "internal_door_count": 6,
+    "main_entrance_count": 1,
+    "windows": [
+        {
+            "window_id": "window_1",
+            "wall_id": "wall_13",
+            "room_id": "living_1",
+            "width_inches": 48,
+            "width_ft": 4.0,
+            "candidate_only": true,
+            "ventilation_verified": false
+        },
+        {
+            "window_id": "window_2",
+            "wall_id": "wall_11",
+            "room_id": "master_1",
+            "width_inches": 48,
+            "width_ft": 4.0,
+            "candidate_only": true,
+            "ventilation_verified": false
+        },
+        {
+            "window_id": "window_3",
+            "wall_id": "wall_21",
+            "room_id": "dining_1",
+            "width_inches": 36,
+            "width_ft": 3.0,
+            "candidate_only": true,
+            "ventilation_verified": false
+        },
+        {
+            "window_id": "window_4",
+            "wall_id": "wall_22",
+            "room_id": "bedroom_1",
+            "width_inches": 48,
+            "width_ft": 4.0,
+            "candidate_only": true,
+            "ventilation_verified": false
+        },
+        {
+            "window_id": "window_5",
+            "wall_id": "wall_2",
+            "room_id": "kitchen_1",
+            "width_inches": 36,
+            "width_ft": 3.0,
+            "candidate_only": true,
+            "ventilation_verified": false
+        },
+        {
+            "window_id": "window_6",
+            "wall_id": "wall_12",
+            "room_id": "bathroom_1",
+            "width_inches": 24,
+            "width_ft": 2.0,
+            "candidate_only": true,
+            "ventilation_verified": false
+        }
+    ],
+    "window_count": 6,
+    "wall_count": 22,
+    "exterior_wall_count": 10,
+    "interior_wall_count": 12,
+    "warnings": [
+        "bathroom_2 has no planned window candidate. Ventilation requires professional review.",
+        "Window candidates are preliminary and require architectural verification.",
+        "Window ventilation performance has not been verified.",
+        "Door swing clearance has not been verified.",
+        "Material recommendations are advisory and are not construction specifications."
+    ],
+    "engineering_verified": false,
+    "construction_ready": false
+}

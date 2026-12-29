@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "D:\Sushmitha\HousePlanAI\backend\utils\test_dynamic_houseplan_pipeline_v2.py", line 895, in run_dynamic_pipeline
+    report["specification_review"][
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'specification_review'

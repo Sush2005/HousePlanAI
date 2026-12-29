@@ -1,0 +1,58 @@
+{
+    "pipeline_version": "2.0",
+    "success": false,
+    "status": "review_required",
+    "prompt": "Generate a single floor 1BHK house on a 20 by 30 feet plot with one living room, one bedroom and one bathroom, 1 kitchen",
+    "mode": "forced_offline",
+    "parser_used": "offline",
+    "router": {
+        "version": "2.0",
+        "parser_used": "offline",
+        "fallback_used": false,
+        "fallback_reason": "forced_offline",
+        "online_attempted": false,
+        "online_timeout_seconds": 25.0,
+        "online_elapsed_seconds": 0.0,
+        "total_elapsed_seconds": 0.001,
+        "requires_specification_review": true
+    },
+    "architectural_preferences": {
+        "main_entrance": {
+            "requested": false,
+            "direction": null,
+            "opens_into": null
+        },
+        "preserve_bedroom_privacy": false,
+        "common_bathroom_public_access": false,
+        "attached_bathroom_exclusive_access": false,
+        "minimize_unused_space": false
+    },
+    "specification_review": {
+        "required": true,
+        "approved": null
+    },
+    "output_directory": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\diverse_prompt_tests_v2\\test_20261201_220640_528056",
+    "stages": {
+        "1. INTELLIGENT PARSING": {
+            "execution_success": true,
+            "elapsed_seconds": 0.004
+        }
+    },
+    "evaluation": null,
+    "failure_stage": "1B. SPECIFICATION REVIEW",
+    "error": null,
+    "parser_response": {
+        "status": "success",
+        "message": "Architectural requirements processed successfully.",
+        "can_generate_plan": true,
+        "questions": [],
+        "unsupported_requirements": [],
+        "warnings": [
+            "Requirements were extracted using the local rule-based parser.",
+            "Review the extracted specification before generating the floor plan."
+        ],
+        "assumptions": [],
+        "error": null
+    },
+    "total_execution_seconds": 0.008
+}

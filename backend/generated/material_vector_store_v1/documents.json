@@ -1,0 +1,770 @@
+[
+    {
+        "id": "wall_aac_001",
+        "text": "Material: AAC Blocks\nCategory: Wall construction\nDescription: Lightweight autoclaved aerated concrete masonry blocks with thermal insulation properties.\nSuitable rooms: Building\nBudget categories: standard, premium\nClimate compatibility: hot humid, hot dry, moderate\nArchitectural styles: modern, traditional, minimalist, contemporary\nCatalogue durability rating: 4 out of 5\nMaintenance requirement: low\nSustainability: Preliminary positive sustainability indicator\nAdvantages: Lightweight; Good thermal insulation; Easy to cut and install\nLimitations: Requires suitable mortar and installation practices; Requires appropriate moisture protection; Structural suitability requires professional verification",
+        "metadata": {
+            "material_id": "wall_aac_001",
+            "name": "AAC Blocks",
+            "category": "wall",
+            "durability": 4,
+            "maintenance": "low",
+            "eco_friendly": true,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "floor_vitrified_001",
+        "text": "Material: Vitrified Tiles\nCategory: Flooring\nDescription: Dense flooring tiles with low water absorption and easy maintenance.\nSuitable rooms: Living room, Master bedroom, Common bedroom, Dining room, Pooja room, Storage room\nBudget categories: standard, premium\nClimate compatibility: All catalogue climate categories\nArchitectural styles: modern, minimalist, contemporary\nCatalogue durability rating: 4 out of 5\nMaintenance requirement: low\nSustainability: No positive sustainability indicator recorded\nAdvantages: Easy to clean; Low water absorption; Available in various finishes\nLimitations: Polished finishes may become slippery when wet; Requires proper installation",
+        "metadata": {
+            "material_id": "floor_vitrified_001",
+            "name": "Vitrified Tiles",
+            "category": "flooring",
+            "durability": 4,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "roof_clay_001",
+        "text": "Material: Clay Roof Tiles\nCategory: Roofing\nDescription: Traditional roofing tiles suitable for appropriately designed sloping roof systems.\nSuitable rooms: Building\nBudget categories: standard, premium\nClimate compatibility: hot humid, hot dry, moderate, heavy rainfall\nArchitectural styles: traditional, contemporary\nCatalogue durability rating: 4 out of 5\nMaintenance requirement: medium\nSustainability: Preliminary positive sustainability indicator\nAdvantages: Traditional appearance; Potential thermal comfort benefits; Individual tiles can be replaced\nLimitations: Requires a suitable supporting roof structure; Requires appropriate roof slope and drainage",
+        "metadata": {
+            "material_id": "roof_clay_001",
+            "name": "Clay Roof Tiles",
+            "category": "roofing",
+            "durability": 4,
+            "maintenance": "medium",
+            "eco_friendly": true,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "door_wpc_001",
+        "text": "Material: WPC Doors\nCategory: Doors\nDescription: Wood plastic composite doors offering moisture resistance and low maintenance.\nSuitable rooms: Bathroom, Kitchen, Master bedroom, Common bedroom, Storage room\nBudget categories: economy, standard\nClimate compatibility: All catalogue climate categories\nArchitectural styles: modern, minimalist, contemporary\nCatalogue durability rating: 4 out of 5\nMaintenance requirement: low\nSustainability: No positive sustainability indicator recorded\nAdvantages: Moisture resistant; Low maintenance; Resistant to termite damage\nLimitations: Performance depends on product quality; Not every product is suitable for exterior or security doors",
+        "metadata": {
+            "material_id": "door_wpc_001",
+            "name": "WPC Doors",
+            "category": "door",
+            "durability": 4,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "window_upvc_001",
+        "text": "Material: uPVC Windows\nCategory: Windows\nDescription: Low-maintenance window frames with good moisture and corrosion resistance.\nSuitable rooms: Living room, Master bedroom, Common bedroom, Kitchen, Dining room, Bathroom\nBudget categories: standard, premium\nClimate compatibility: All catalogue climate categories\nArchitectural styles: modern, minimalist, contemporary\nCatalogue durability rating: 4 out of 5\nMaintenance requirement: low\nSustainability: No positive sustainability indicator recorded\nAdvantages: Low maintenance; Moisture resistant; Good sealing when properly installed\nLimitations: Quality varies by manufacturer; Requires suitable glazing and installation",
+        "metadata": {
+            "material_id": "window_upvc_001",
+            "name": "uPVC Windows",
+            "category": "window",
+            "durability": 4,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "finish_emulsion_001",
+        "text": "Material: Water-Based Emulsion Paint\nCategory: Wall finishes\nDescription: Water-based decorative paint suitable for properly prepared interior walls.\nSuitable rooms: Living room, Master bedroom, Common bedroom, Dining room, Pooja room, Storage room\nBudget categories: economy, standard, premium\nClimate compatibility: All catalogue climate categories\nArchitectural styles: All architectural styles\nCatalogue durability rating: 3 out of 5\nMaintenance requirement: low\nSustainability: No positive sustainability indicator recorded\nAdvantages: Available in many colours; Easy application; Washable variants are available\nLimitations: Requires proper surface preparation; May require periodic repainting",
+        "metadata": {
+            "material_id": "finish_emulsion_001",
+            "name": "Water-Based Emulsion Paint",
+            "category": "wall_finish",
+            "durability": 3,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "waterproof_cement_001",
+        "text": "Material: Cementitious Waterproofing\nCategory: Waterproofing\nDescription: Cement-based waterproofing coating for suitable concrete and masonry substrates.\nSuitable rooms: Bathroom, Kitchen\nBudget categories: economy, standard\nClimate compatibility: All catalogue climate categories\nArchitectural styles: All architectural styles\nCatalogue durability rating: 4 out of 5\nMaintenance requirement: low\nSustainability: No positive sustainability indicator recorded\nAdvantages: Suitable for many wet-area applications; Compatible with cement-based substrates\nLimitations: Requires correct surface preparation; Movement joints and cracks need appropriate treatment",
+        "metadata": {
+            "material_id": "waterproof_cement_001",
+            "name": "Cementitious Waterproofing",
+            "category": "waterproofing",
+            "durability": 4,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "counter_granite_001",
+        "text": "Material: Granite Countertop\nCategory: Kitchen countertops\nDescription: Natural stone countertop suitable for residential kitchen work surfaces.\nSuitable rooms: Kitchen\nBudget categories: standard, premium\nClimate compatibility: All catalogue climate categories\nArchitectural styles: All architectural styles\nCatalogue durability rating: 5 out of 5\nMaintenance requirement: medium\nSustainability: No positive sustainability indicator recorded\nAdvantages: Durable; Good heat resistance; Natural appearance\nLimitations: Some varieties require periodic sealing; Requires adequate support",
+        "metadata": {
+            "material_id": "counter_granite_001",
+            "name": "Granite Countertop",
+            "category": "countertop",
+            "durability": 5,
+            "maintenance": "medium",
+            "eco_friendly": false,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "outdoor_paver_001",
+        "text": "Material: Concrete Paver Blocks\nCategory: Outdoor surfaces\nDescription: Modular concrete paving blocks suitable for outdoor paths and appropriately designed parking surfaces.\nSuitable rooms: Garden, Car parking\nBudget categories: economy, standard\nClimate compatibility: All catalogue climate categories\nArchitectural styles: All architectural styles\nCatalogue durability rating: 4 out of 5\nMaintenance requirement: medium\nSustainability: No positive sustainability indicator recorded\nAdvantages: Individual blocks can be replaced; Suitable for outdoor applications; Available in various patterns\nLimitations: Requires proper base preparation; Vehicle loading and drainage must be considered",
+        "metadata": {
+            "material_id": "outdoor_paver_001",
+            "name": "Concrete Paver Blocks",
+            "category": "outdoor_surface",
+            "durability": 4,
+            "maintenance": "medium",
+            "eco_friendly": false,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "wall_red_brick_001",
+        "text": "Material: Red Clay Bricks\nCategory: Wall construction\nDescription: Traditional fired clay masonry units used in residential walls.\nSuitable rooms: Building\nBudget categories: economy, standard\nClimate compatibility: All catalogue climate categories\nArchitectural styles: All architectural styles\nCatalogue durability rating: 4 out of 5\nMaintenance requirement: low\nSustainability: No positive sustainability indicator recorded\nAdvantages: Widely used construction material; Good durability; Suitable for traditional construction\nLimitations: Relatively heavy; Firing consumes energy; Quality varies by manufacturer",
+        "metadata": {
+            "material_id": "wall_red_brick_001",
+            "name": "Red Clay Bricks",
+            "category": "wall",
+            "durability": 4,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "wall_fly_ash_001",
+        "text": "Material: Fly Ash Bricks\nCategory: Wall construction\nDescription: Manufactured masonry bricks containing fly ash and suitable binding materials.\nSuitable rooms: Building\nBudget categories: economy, standard\nClimate compatibility: All catalogue climate categories\nArchitectural styles: All architectural styles\nCatalogue durability rating: 4 out of 5\nMaintenance requirement: low\nSustainability: Preliminary positive sustainability indicator\nAdvantages: Can utilize industrial by-products; Uniform dimensions; Potentially reduced mortar consumption\nLimitations: Requires quality-controlled manufacturing; Availability varies by region; Strength must be verified",
+        "metadata": {
+            "material_id": "wall_fly_ash_001",
+            "name": "Fly Ash Bricks",
+            "category": "wall",
+            "durability": 4,
+            "maintenance": "low",
+            "eco_friendly": true,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "wall_concrete_block_001",
+        "text": "Material: Concrete Blocks\nCategory: Wall construction\nDescription: Solid or hollow concrete masonry blocks for appropriately designed walls.\nSuitable rooms: Building\nBudget categories: economy, standard\nClimate compatibility: All catalogue climate categories\nArchitectural styles: All architectural styles\nCatalogue durability rating: 4 out of 5\nMaintenance requirement: low\nSustainability: No positive sustainability indicator recorded\nAdvantages: Available in multiple sizes; Efficient masonry installation; Good durability when correctly specified\nLimitations: Thermal performance depends on block design; Requires appropriate moisture protection",
+        "metadata": {
+            "material_id": "wall_concrete_block_001",
+            "name": "Concrete Blocks",
+            "category": "wall",
+            "durability": 4,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "wall_cseb_001",
+        "text": "Material: Compressed Stabilized Earth Blocks\nCategory: Wall construction\nDescription: Compressed soil blocks stabilized using suitable binding materials.\nSuitable rooms: Building\nBudget categories: standard, premium\nClimate compatibility: hot dry, moderate\nArchitectural styles: traditional, contemporary\nCatalogue durability rating: 3 out of 5\nMaintenance requirement: medium\nSustainability: Preliminary positive sustainability indicator\nAdvantages: Potential use of local soil; Potential reduction in embodied energy; Natural architectural appearance\nLimitations: Requires suitable soil and quality testing; Needs careful moisture protection; Requires experienced construction professionals",
+        "metadata": {
+            "material_id": "wall_cseb_001",
+            "name": "Compressed Stabilized Earth Blocks",
+            "category": "wall",
+            "durability": 3,
+            "maintenance": "medium",
+            "eco_friendly": true,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "floor_ceramic_001",
+        "text": "Material: Ceramic Floor Tiles\nCategory: Flooring\nDescription: Affordable ceramic tiles manufactured for residential floor applications.\nSuitable rooms: Living room, Master bedroom, Common bedroom, Dining room, Pooja room, Storage room, Kitchen\nBudget categories: economy, standard\nClimate compatibility: All catalogue climate categories\nArchitectural styles: All architectural styles\nCatalogue durability rating: 3 out of 5\nMaintenance requirement: low\nSustainability: No positive sustainability indicator recorded\nAdvantages: Affordable options; Easy cleaning\nLimitations: May chip under heavy impact; Wet-area use requires suitable slip resistance",
+        "metadata": {
+            "material_id": "floor_ceramic_001",
+            "name": "Ceramic Floor Tiles",
+            "category": "flooring",
+            "durability": 3,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "floor_antiskid_001",
+        "text": "Material: Slip-Resistant Floor Tiles\nCategory: Flooring\nDescription: Textured floor tiles intended for wet areas with appropriate slip-resistance ratings.\nSuitable rooms: Bathroom, Kitchen\nBudget categories: economy, standard, premium\nClimate compatibility: All catalogue climate categories\nArchitectural styles: All architectural styles\nCatalogue durability rating: 4 out of 5\nMaintenance requirement: low\nSustainability: No positive sustainability indicator recorded\nAdvantages: Improved grip when appropriately rated; Suitable for wet-area flooring\nLimitations: Texture may require additional cleaning; Product slip-resistance rating must be verified",
+        "metadata": {
+            "material_id": "floor_antiskid_001",
+            "name": "Slip-Resistant Floor Tiles",
+            "category": "flooring",
+            "durability": 4,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "floor_granite_001",
+        "text": "Material: Granite Flooring\nCategory: Flooring\nDescription: Natural stone flooring suitable for residential interiors.\nSuitable rooms: Living room, Master bedroom, Common bedroom, Dining room, Pooja room, Storage room, Kitchen\nBudget categories: standard, premium\nClimate compatibility: All catalogue climate categories\nArchitectural styles: All architectural styles\nCatalogue durability rating: 5 out of 5\nMaintenance requirement: medium\nSustainability: No positive sustainability indicator recorded\nAdvantages: High durability; Natural stone appearance\nLimitations: Heavy material; Polished surfaces may be slippery; May require sealing",
+        "metadata": {
+            "material_id": "floor_granite_001",
+            "name": "Granite Flooring",
+            "category": "flooring",
+            "durability": 5,
+            "maintenance": "medium",
+            "eco_friendly": false,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "floor_marble_001",
+        "text": "Material: Marble Flooring\nCategory: Flooring\nDescription: Decorative natural stone flooring with distinctive patterns.\nSuitable rooms: Living room, Master bedroom, Common bedroom, Dining room, Pooja room\nBudget categories: premium\nClimate compatibility: All catalogue climate categories\nArchitectural styles: All architectural styles\nCatalogue durability rating: 4 out of 5\nMaintenance requirement: high\nSustainability: No positive sustainability indicator recorded\nAdvantages: Premium appearance; Natural variation\nLimitations: Sensitive to acidic substances; Requires regular maintenance",
+        "metadata": {
+            "material_id": "floor_marble_001",
+            "name": "Marble Flooring",
+            "category": "flooring",
+            "durability": 4,
+            "maintenance": "high",
+            "eco_friendly": false,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "floor_terracotta_001",
+        "text": "Material: Terracotta Floor Tiles\nCategory: Flooring\nDescription: Traditional fired clay tiles with warm earthy colours.\nSuitable rooms: Living room, Master bedroom, Common bedroom, Dining room, Pooja room, Storage room\nBudget categories: economy, standard\nClimate compatibility: All catalogue climate categories\nArchitectural styles: traditional, contemporary\nCatalogue durability rating: 3 out of 5\nMaintenance requirement: medium\nSustainability: No positive sustainability indicator recorded\nAdvantages: Traditional appearance; Natural texture\nLimitations: Porous varieties require sealing; May absorb stains without protection",
+        "metadata": {
+            "material_id": "floor_terracotta_001",
+            "name": "Terracotta Floor Tiles",
+            "category": "flooring",
+            "durability": 3,
+            "maintenance": "medium",
+            "eco_friendly": false,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "floor_engineered_wood_001",
+        "text": "Material: Engineered Wood Flooring\nCategory: Flooring\nDescription: Layered wood flooring designed for suitable dry interior environments.\nSuitable rooms: Living room, Master bedroom, Common bedroom\nBudget categories: premium\nClimate compatibility: moderate, cold, hot dry\nArchitectural styles: modern, minimalist, contemporary\nCatalogue durability rating: 3 out of 5\nMaintenance requirement: medium\nSustainability: No positive sustainability indicator recorded\nAdvantages: Warm appearance; Comfortable interior finish\nLimitations: Sensitive to prolonged moisture exposure; Requires suitable indoor humidity conditions",
+        "metadata": {
+            "material_id": "floor_engineered_wood_001",
+            "name": "Engineered Wood Flooring",
+            "category": "flooring",
+            "durability": 3,
+            "maintenance": "medium",
+            "eco_friendly": false,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "floor_kota_001",
+        "text": "Material: Kota Stone Flooring\nCategory: Flooring\nDescription: Natural limestone flooring commonly used in residential and commercial interiors.\nSuitable rooms: Living room, Master bedroom, Common bedroom, Dining room, Pooja room, Storage room\nBudget categories: economy, standard\nClimate compatibility: All catalogue climate categories\nArchitectural styles: All architectural styles\nCatalogue durability rating: 4 out of 5\nMaintenance requirement: medium\nSustainability: No positive sustainability indicator recorded\nAdvantages: Durable; Natural appearance\nLimitations: Requires proper polishing and installation; Surface finish affects slip resistance",
+        "metadata": {
+            "material_id": "floor_kota_001",
+            "name": "Kota Stone Flooring",
+            "category": "flooring",
+            "durability": 4,
+            "maintenance": "medium",
+            "eco_friendly": false,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "roof_rcc_001",
+        "text": "Material: RCC Roof System\nCategory: Roofing\nDescription: Reinforced concrete roof system requiring professional structural design.\nSuitable rooms: Building\nBudget categories: economy, standard, premium\nClimate compatibility: All catalogue climate categories\nArchitectural styles: All architectural styles\nCatalogue durability rating: 5 out of 5\nMaintenance requirement: medium\nSustainability: No positive sustainability indicator recorded\nAdvantages: Suitable for many flat-roof designs; Durable when properly designed\nLimitations: Requires structural engineering; Requires waterproofing and drainage; May require thermal insulation",
+        "metadata": {
+            "material_id": "roof_rcc_001",
+            "name": "RCC Roof System",
+            "category": "roofing",
+            "durability": 5,
+            "maintenance": "medium",
+            "eco_friendly": false,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "roof_metal_001",
+        "text": "Material: Insulated Metal Roofing\nCategory: Roofing\nDescription: Metal roofing system combined with appropriate thermal insulation.\nSuitable rooms: Building\nBudget categories: standard, premium\nClimate compatibility: All catalogue climate categories\nArchitectural styles: All architectural styles\nCatalogue durability rating: 4 out of 5\nMaintenance requirement: medium\nSustainability: No positive sustainability indicator recorded\nAdvantages: Relatively lightweight; Potential thermal benefits\nLimitations: Requires suitable support and fastening; Corrosion and condensation must be controlled",
+        "metadata": {
+            "material_id": "roof_metal_001",
+            "name": "Insulated Metal Roofing",
+            "category": "roofing",
+            "durability": 4,
+            "maintenance": "medium",
+            "eco_friendly": false,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "roof_cool_001",
+        "text": "Material: Cool Roof Tile Finish\nCategory: Roofing\nDescription: Reflective roof surface finish installed over a compatible roof system.\nSuitable rooms: Building\nBudget categories: standard, premium\nClimate compatibility: hot humid, hot dry\nArchitectural styles: All architectural styles\nCatalogue durability rating: 3 out of 5\nMaintenance requirement: medium\nSustainability: No positive sustainability indicator recorded\nAdvantages: Potential reduction in solar heat absorption\nLimitations: Not a standalone structural roof; Reflective performance depends on product and maintenance",
+        "metadata": {
+            "material_id": "roof_cool_001",
+            "name": "Cool Roof Tile Finish",
+            "category": "roofing",
+            "durability": 3,
+            "maintenance": "medium",
+            "eco_friendly": false,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "door_flush_001",
+        "text": "Material: Flush Doors\nCategory: Doors\nDescription: Flat-faced residential interior doors with suitable engineered cores.\nSuitable rooms: Living room, Master bedroom, Common bedroom, Dining room, Pooja room, Storage room, Kitchen\nBudget categories: economy, standard\nClimate compatibility: All catalogue climate categories\nArchitectural styles: All architectural styles\nCatalogue durability rating: 3 out of 5\nMaintenance requirement: low\nSustainability: No positive sustainability indicator recorded\nAdvantages: Simple appearance; Affordable variants\nLimitations: Ordinary interior grades are unsuitable for prolonged moisture exposure; Exterior use requires an appropriate grade",
+        "metadata": {
+            "material_id": "door_flush_001",
+            "name": "Flush Doors",
+            "category": "door",
+            "durability": 3,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "door_solid_wood_001",
+        "text": "Material: Solid Wood Doors\nCategory: Doors\nDescription: Traditional solid timber doors with suitable protective finishes.\nSuitable rooms: Living room, Master bedroom, Common bedroom, Dining room, Pooja room, Storage room\nBudget categories: premium\nClimate compatibility: All catalogue climate categories\nArchitectural styles: All architectural styles\nCatalogue durability rating: 4 out of 5\nMaintenance requirement: high\nSustainability: No positive sustainability indicator recorded\nAdvantages: Natural appearance; Repairable surface\nLimitations: Requires moisture and termite protection; May expand or contract with humidity",
+        "metadata": {
+            "material_id": "door_solid_wood_001",
+            "name": "Solid Wood Doors",
+            "category": "door",
+            "durability": 4,
+            "maintenance": "high",
+            "eco_friendly": false,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "door_pvc_001",
+        "text": "Material: PVC Doors\nCategory: Doors\nDescription: Polymer doors commonly used for suitable wet-area interior applications.\nSuitable rooms: Bathroom, Storage room\nBudget categories: economy, standard\nClimate compatibility: All catalogue climate categories\nArchitectural styles: All architectural styles\nCatalogue durability rating: 3 out of 5\nMaintenance requirement: low\nSustainability: No positive sustainability indicator recorded\nAdvantages: Moisture resistant; Easy cleaning\nLimitations: Limited security performance; Not recommended as a main entrance door",
+        "metadata": {
+            "material_id": "door_pvc_001",
+            "name": "PVC Doors",
+            "category": "door",
+            "durability": 3,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "door_steel_001",
+        "text": "Material: Steel Security Doors\nCategory: Doors\nDescription: Steel door assemblies intended for suitably specified residential entrance applications.\nSuitable rooms: Building\nBudget categories: standard, premium\nClimate compatibility: All catalogue climate categories\nArchitectural styles: All architectural styles\nCatalogue durability rating: 5 out of 5\nMaintenance requirement: medium\nSustainability: No positive sustainability indicator recorded\nAdvantages: Potentially strong security performance\nLimitations: Requires suitable locks and frames; Requires corrosion protection",
+        "metadata": {
+            "material_id": "door_steel_001",
+            "name": "Steel Security Doors",
+            "category": "door",
+            "durability": 5,
+            "maintenance": "medium",
+            "eco_friendly": false,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "window_aluminium_001",
+        "text": "Material: Aluminium Windows\nCategory: Windows\nDescription: Aluminium-framed residential window systems.\nSuitable rooms: Living room, Master bedroom, Common bedroom, Dining room, Kitchen, Bathroom\nBudget categories: economy, standard, premium\nClimate compatibility: All catalogue climate categories\nArchitectural styles: All architectural styles\nCatalogue durability rating: 4 out of 5\nMaintenance requirement: low\nSustainability: No positive sustainability indicator recorded\nAdvantages: Lightweight frames; Multiple finish options\nLimitations: Thermal performance depends on frame design; Coastal exposure requires suitable protection",
+        "metadata": {
+            "material_id": "window_aluminium_001",
+            "name": "Aluminium Windows",
+            "category": "window",
+            "durability": 4,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "window_wood_001",
+        "text": "Material: Wooden Windows\nCategory: Windows\nDescription: Timber-framed windows with suitable protective treatments.\nSuitable rooms: Living room, Master bedroom, Common bedroom, Dining room\nBudget categories: standard, premium\nClimate compatibility: All catalogue climate categories\nArchitectural styles: traditional, contemporary\nCatalogue durability rating: 4 out of 5\nMaintenance requirement: high\nSustainability: No positive sustainability indicator recorded\nAdvantages: Traditional appearance; Natural material finish\nLimitations: Requires periodic protective treatment; Sensitive to moisture and termites",
+        "metadata": {
+            "material_id": "window_wood_001",
+            "name": "Wooden Windows",
+            "category": "window",
+            "durability": 4,
+            "maintenance": "high",
+            "eco_friendly": false,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "window_fiberglass_001",
+        "text": "Material: Fiberglass Windows\nCategory: Windows\nDescription: Composite window frames with suitable glazing and sealing systems.\nSuitable rooms: Living room, Master bedroom, Common bedroom, Dining room, Kitchen, Bathroom\nBudget categories: premium\nClimate compatibility: All catalogue climate categories\nArchitectural styles: All architectural styles\nCatalogue durability rating: 4 out of 5\nMaintenance requirement: low\nSustainability: No positive sustainability indicator recorded\nAdvantages: Good dimensional stability; Low maintenance\nLimitations: Availability may be limited; Higher initial cost in some markets",
+        "metadata": {
+            "material_id": "window_fiberglass_001",
+            "name": "Fiberglass Windows",
+            "category": "window",
+            "durability": 4,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "finish_lime_001",
+        "text": "Material: Lime Plaster\nCategory: Wall finishes\nDescription: Traditional lime-based plaster for compatible masonry surfaces.\nSuitable rooms: Living room, Master bedroom, Common bedroom, Dining room, Pooja room, Storage room\nBudget categories: economy, standard\nClimate compatibility: All catalogue climate categories\nArchitectural styles: All architectural styles\nCatalogue durability rating: 3 out of 5\nMaintenance requirement: medium\nSustainability: Preliminary positive sustainability indicator\nAdvantages: Breathable finish; Traditional appearance\nLimitations: Requires skilled application; Substrate compatibility must be checked",
+        "metadata": {
+            "material_id": "finish_lime_001",
+            "name": "Lime Plaster",
+            "category": "wall_finish",
+            "durability": 3,
+            "maintenance": "medium",
+            "eco_friendly": true,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "finish_washable_001",
+        "text": "Material: Washable Interior Paint\nCategory: Wall finishes\nDescription: Interior paint formulated for surfaces requiring periodic cleaning.\nSuitable rooms: Living room, Master bedroom, Common bedroom, Dining room, Pooja room, Storage room, Kitchen\nBudget categories: standard, premium\nClimate compatibility: All catalogue climate categories\nArchitectural styles: All architectural styles\nCatalogue durability rating: 4 out of 5\nMaintenance requirement: low\nSustainability: No positive sustainability indicator recorded\nAdvantages: Easy surface cleaning; Multiple colour options\nLimitations: Not a replacement for waterproofing; Performance varies by product",
+        "metadata": {
+            "material_id": "finish_washable_001",
+            "name": "Washable Interior Paint",
+            "category": "wall_finish",
+            "durability": 4,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "finish_wall_tile_001",
+        "text": "Material: Glazed Ceramic Wall Tiles\nCategory: Wall finishes\nDescription: Glazed wall tiles suitable for kitchen and bathroom wall finishes.\nSuitable rooms: Kitchen, Bathroom\nBudget categories: economy, standard, premium\nClimate compatibility: All catalogue climate categories\nArchitectural styles: All architectural styles\nCatalogue durability rating: 4 out of 5\nMaintenance requirement: low\nSustainability: No positive sustainability indicator recorded\nAdvantages: Easy cleaning; Moisture-resistant surface\nLimitations: Requires suitable adhesive and grout; Does not replace underlying waterproofing",
+        "metadata": {
+            "material_id": "finish_wall_tile_001",
+            "name": "Glazed Ceramic Wall Tiles",
+            "category": "wall_finish",
+            "durability": 4,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "finish_exterior_001",
+        "text": "Material: Weather-Resistant Exterior Paint\nCategory: Wall finishes\nDescription: Exterior coating formulated for compatible exposed wall surfaces.\nSuitable rooms: Building\nBudget categories: economy, standard, premium\nClimate compatibility: All catalogue climate categories\nArchitectural styles: All architectural styles\nCatalogue durability rating: 3 out of 5\nMaintenance requirement: medium\nSustainability: No positive sustainability indicator recorded\nAdvantages: Weather protection; Decorative exterior finish\nLimitations: Requires surface preparation; Periodic repainting may be necessary",
+        "metadata": {
+            "material_id": "finish_exterior_001",
+            "name": "Weather-Resistant Exterior Paint",
+            "category": "wall_finish",
+            "durability": 3,
+            "maintenance": "medium",
+            "eco_friendly": false,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "waterproof_membrane_001",
+        "text": "Material: Liquid-Applied Waterproofing Membrane\nCategory: Waterproofing\nDescription: Liquid-applied coating that forms a continuous waterproofing membrane.\nSuitable rooms: Bathroom, Kitchen, Building\nBudget categories: standard, premium\nClimate compatibility: All catalogue climate categories\nArchitectural styles: All architectural styles\nCatalogue durability rating: 4 out of 5\nMaintenance requirement: low\nSustainability: No positive sustainability indicator recorded\nAdvantages: Continuous coating; Suitable for complex surfaces\nLimitations: Requires specified coating thickness; Substrate preparation is essential; Product must match the application",
+        "metadata": {
+            "material_id": "waterproof_membrane_001",
+            "name": "Liquid-Applied Waterproofing Membrane",
+            "category": "waterproofing",
+            "durability": 4,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "waterproof_bitumen_001",
+        "text": "Material: Bituminous Waterproofing Membrane\nCategory: Waterproofing\nDescription: Bitumen-based waterproofing system for compatible roof applications.\nSuitable rooms: Building\nBudget categories: economy, standard\nClimate compatibility: All catalogue climate categories\nArchitectural styles: All architectural styles\nCatalogue durability rating: 4 out of 5\nMaintenance requirement: medium\nSustainability: No positive sustainability indicator recorded\nAdvantages: Established roof waterproofing approach\nLimitations: Requires careful joint detailing; May require protective covering",
+        "metadata": {
+            "material_id": "waterproof_bitumen_001",
+            "name": "Bituminous Waterproofing Membrane",
+            "category": "waterproofing",
+            "durability": 4,
+            "maintenance": "medium",
+            "eco_friendly": false,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "waterproof_sheet_001",
+        "text": "Material: Sheet Waterproofing Membrane\nCategory: Waterproofing\nDescription: Prefabricated waterproofing sheets for compatible wet-area and roof systems.\nSuitable rooms: Bathroom, Building\nBudget categories: standard, premium\nClimate compatibility: All catalogue climate categories\nArchitectural styles: All architectural styles\nCatalogue durability rating: 4 out of 5\nMaintenance requirement: low\nSustainability: No positive sustainability indicator recorded\nAdvantages: Controlled membrane thickness\nLimitations: Requires careful seam sealing; Installation quality is critical",
+        "metadata": {
+            "material_id": "waterproof_sheet_001",
+            "name": "Sheet Waterproofing Membrane",
+            "category": "waterproofing",
+            "durability": 4,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "counter_quartz_001",
+        "text": "Material: Engineered Quartz Countertop\nCategory: Kitchen countertops\nDescription: Engineered stone countertop with mineral aggregates and resin binders.\nSuitable rooms: Kitchen\nBudget categories: premium\nClimate compatibility: All catalogue climate categories\nArchitectural styles: All architectural styles\nCatalogue durability rating: 4 out of 5\nMaintenance requirement: low\nSustainability: No positive sustainability indicator recorded\nAdvantages: Low porosity; Consistent appearance\nLimitations: Requires protection from excessive heat; Fabrication requires silica dust safety controls",
+        "metadata": {
+            "material_id": "counter_quartz_001",
+            "name": "Engineered Quartz Countertop",
+            "category": "countertop",
+            "durability": 4,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "counter_laminate_001",
+        "text": "Material: Laminate Countertop\nCategory: Kitchen countertops\nDescription: Decorative laminate surface bonded to a suitable supporting substrate.\nSuitable rooms: Kitchen\nBudget categories: economy\nClimate compatibility: All catalogue climate categories\nArchitectural styles: All architectural styles\nCatalogue durability rating: 3 out of 5\nMaintenance requirement: low\nSustainability: No positive sustainability indicator recorded\nAdvantages: Affordable; Multiple finish options\nLimitations: Sensitive to excessive heat; Water penetration at joints must be prevented",
+        "metadata": {
+            "material_id": "counter_laminate_001",
+            "name": "Laminate Countertop",
+            "category": "countertop",
+            "durability": 3,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "counter_stainless_001",
+        "text": "Material: Stainless Steel Countertop\nCategory: Kitchen countertops\nDescription: Metal kitchen work surface manufactured from suitable stainless steel.\nSuitable rooms: Kitchen\nBudget categories: premium\nClimate compatibility: All catalogue climate categories\nArchitectural styles: All architectural styles\nCatalogue durability rating: 5 out of 5\nMaintenance requirement: low\nSustainability: No positive sustainability indicator recorded\nAdvantages: Nonporous surface; Easy cleaning\nLimitations: Visible scratches may develop; Requires appropriate steel grade",
+        "metadata": {
+            "material_id": "counter_stainless_001",
+            "name": "Stainless Steel Countertop",
+            "category": "countertop",
+            "durability": 5,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "counter_porcelain_001",
+        "text": "Material: Porcelain Slab Countertop\nCategory: Kitchen countertops\nDescription: Dense ceramic slab surface for suitable kitchen worktop installations.\nSuitable rooms: Kitchen\nBudget categories: premium\nClimate compatibility: All catalogue climate categories\nArchitectural styles: All architectural styles\nCatalogue durability rating: 4 out of 5\nMaintenance requirement: low\nSustainability: No positive sustainability indicator recorded\nAdvantages: Low water absorption; Good stain resistance\nLimitations: Edges may chip under impact; Requires specialist fabrication",
+        "metadata": {
+            "material_id": "counter_porcelain_001",
+            "name": "Porcelain Slab Countertop",
+            "category": "countertop",
+            "durability": 4,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "outdoor_concrete_001",
+        "text": "Material: Concrete Paving\nCategory: Outdoor surfaces\nDescription: Concrete surface for appropriately designed residential outdoor areas.\nSuitable rooms: Car parking, Garden\nBudget categories: economy, standard\nClimate compatibility: All catalogue climate categories\nArchitectural styles: All architectural styles\nCatalogue durability rating: 4 out of 5\nMaintenance requirement: low\nSustainability: No positive sustainability indicator recorded\nAdvantages: Durable surface; Suitable for vehicle loads when designed\nLimitations: Requires drainage and movement joints; Impermeable surfaces may increase runoff",
+        "metadata": {
+            "material_id": "outdoor_concrete_001",
+            "name": "Concrete Paving",
+            "category": "outdoor_surface",
+            "durability": 4,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "outdoor_stone_001",
+        "text": "Material: Textured Natural Stone Paving\nCategory: Outdoor surfaces\nDescription: Natural stone paving with suitable exterior surface texture.\nSuitable rooms: Garden, Car parking\nBudget categories: standard, premium\nClimate compatibility: All catalogue climate categories\nArchitectural styles: All architectural styles\nCatalogue durability rating: 5 out of 5\nMaintenance requirement: medium\nSustainability: No positive sustainability indicator recorded\nAdvantages: Natural appearance; Potentially long service life\nLimitations: Slip resistance must be verified; Parking use requires adequate thickness and support",
+        "metadata": {
+            "material_id": "outdoor_stone_001",
+            "name": "Textured Natural Stone Paving",
+            "category": "outdoor_surface",
+            "durability": 5,
+            "maintenance": "medium",
+            "eco_friendly": false,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "outdoor_gravel_001",
+        "text": "Material: Gravel Garden Paths\nCategory: Outdoor surfaces\nDescription: Loose aggregate surface for suitable landscaped garden paths.\nSuitable rooms: Garden\nBudget categories: economy, standard\nClimate compatibility: All catalogue climate categories\nArchitectural styles: All architectural styles\nCatalogue durability rating: 3 out of 5\nMaintenance requirement: medium\nSustainability: No positive sustainability indicator recorded\nAdvantages: Potentially permeable surface; Simple installation\nLimitations: May require periodic replenishment; Not suitable for every accessibility requirement",
+        "metadata": {
+            "material_id": "outdoor_gravel_001",
+            "name": "Gravel Garden Paths",
+            "category": "outdoor_surface",
+            "durability": 3,
+            "maintenance": "medium",
+            "eco_friendly": false,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "outdoor_permeable_001",
+        "text": "Material: Permeable Paving Blocks\nCategory: Outdoor surfaces\nDescription: Paving system designed to permit water infiltration through suitable joints or openings.\nSuitable rooms: Garden, Car parking\nBudget categories: standard, premium\nClimate compatibility: All catalogue climate categories\nArchitectural styles: All architectural styles\nCatalogue durability rating: 4 out of 5\nMaintenance requirement: medium\nSustainability: Preliminary positive sustainability indicator\nAdvantages: Potential stormwater management benefits\nLimitations: Requires suitable soil and drainage design; Parking use requires verified load capacity; Requires maintenance to prevent clogging",
+        "metadata": {
+            "material_id": "outdoor_permeable_001",
+            "name": "Permeable Paving Blocks",
+            "category": "outdoor_surface",
+            "durability": 4,
+            "maintenance": "medium",
+            "eco_friendly": true,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "door_economy_steel_001",
+        "text": "Material: Economy Steel Entrance Door\nCategory: Doors\nDescription: A basic steel exterior door assembly considered as an economical residential entrance option, subject to product-level security and weather resistance verification.\nSuitable rooms: Building\nBudget categories: economy\nClimate compatibility: All catalogue climate categories\nArchitectural styles: All architectural styles\nCatalogue durability rating: 4 out of 5\nMaintenance requirement: medium\nSustainability: No positive sustainability indicator recorded\nAdvantages: Potential economical entrance option.; Steel construction can provide durability.; Protective coatings can reduce corrosion.\nLimitations: Verify security performance of the complete door assembly.; Protective coating and corrosion resistance must suit local climate.; Verify frame, hinges, locking hardware and installation.; Actual affordability and local availability are unverified.",
+        "metadata": {
+            "material_id": "door_economy_steel_001",
+            "name": "Economy Steel Entrance Door",
+            "category": "door",
+            "durability": 4,
+            "maintenance": "medium",
+            "eco_friendly": false,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "door_aluminium_bathroom_001",
+        "text": "Material: Aluminium-Framed Bathroom Door\nCategory: Doors\nDescription: An aluminium-framed interior door with a moisture-resistant infill panel, intended for bathroom applications.\nSuitable rooms: Bathroom\nBudget categories: standard, premium\nClimate compatibility: All catalogue climate categories\nArchitectural styles: modern, minimalist, contemporary\nCatalogue durability rating: 4 out of 5\nMaintenance requirement: low\nSustainability: No positive sustainability indicator recorded\nAdvantages: Suitable candidate for moisture-prone interiors.; Generally straightforward surface cleaning.; Available in different panel and frame configurations.\nLimitations: Verify corrosion resistance of frame and hardware.; Ensure adequate bathroom privacy.; Any glazing must meet applicable safety requirements.; Verify panel moisture resistance and installation details.",
+        "metadata": {
+            "material_id": "door_aluminium_bathroom_001",
+            "name": "Aluminium-Framed Bathroom Door",
+            "category": "door",
+            "durability": 4,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    },
+    {
+        "id": "door_premium_laminate_001",
+        "text": "Material: Premium Laminate-Finished Door\nCategory: Doors\nDescription: An interior door assembly with a laminate surface and suitable moisture-resistant core, considered for premium kitchen and other interior applications.\nSuitable rooms: Kitchen, Master bedroom, Common bedroom, Dining room, Living room, Storage room\nBudget categories: premium\nClimate compatibility: All catalogue climate categories\nArchitectural styles: modern, minimalist, contemporary\nCatalogue durability rating: 4 out of 5\nMaintenance requirement: low\nSustainability: No positive sustainability indicator recorded\nAdvantages: Potentially easy-to-clean finished surface.; Wide range of decorative finishes.; Suitable candidate for coordinated interior design.\nLimitations: Verify moisture resistance of the complete door assembly.; Protect exposed edges and joints from water.; Verify heat exposure and applicable fire requirements.; Not automatically suitable for exterior or security applications.",
+        "metadata": {
+            "material_id": "door_premium_laminate_001",
+            "name": "Premium Laminate-Finished Door",
+            "category": "door",
+            "durability": 4,
+            "maintenance": "low",
+            "eco_friendly": false,
+            "has_sources": false,
+            "source_verified": false,
+            "document_version": "1.0"
+        },
+        "sources": []
+    }
+]

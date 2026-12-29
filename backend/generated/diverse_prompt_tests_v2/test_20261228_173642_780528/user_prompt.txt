@@ -1,0 +1,17 @@
+Create a single-floor 2BHK house plan on a rectangular 40 ft × 50 ft plot.
+
+Required indoor rooms:
+1. One living room.
+2. One master bedroom with its own attached bathroom.
+3. One additional bedroom.
+4. One common bathroom.
+5. One kitchen.
+6. One dining room.
+
+Required outdoor spaces:
+1. One garden in the front-left portion of the plot.
+2. One car parking space in the front-right portion of the plot.
+
+Keep all indoor rooms within the building footprint. Keep the garden and parking outside the building footprint but inside the plot boundary.
+
+Provide a compact, practical Indian residential layout with proper room dimensions, walls, doors, windows and circulation space. Avoid overlapping rooms.

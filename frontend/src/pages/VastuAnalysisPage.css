@@ -1,0 +1,525 @@
+
+/* =========================================
+   OPTIONAL VASTU PREFERENCES
+   ========================================= */
+
+.va-preferences {
+  margin: 22px 0;
+  padding: 18px;
+  border: 1px solid #dce3dc;
+  border-radius: 12px;
+  background: #f8faf7;
+  color: #26382f;
+}
+
+.va-toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  cursor: pointer;
+}
+
+.va-toggle-row strong {
+  font-size: 15px;
+}
+
+.va-toggle-row p {
+  margin: 6px 0 0;
+  font-size: 13px;
+  color: #65736a;
+  line-height: 1.6;
+}
+
+.va-toggle-row input,
+.va-grid-toggle input {
+  width: 19px;
+  height: 19px;
+  accent-color: #365b46;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.va-preference-fields {
+  display: grid;
+  gap: 16px;
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid #dce3dc;
+}
+
+.va-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.va-field span {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.va-field select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccd6cd;
+  border-radius: 8px;
+  background: white;
+  color: #26382f;
+  font: inherit;
+}
+
+.va-field select:focus {
+  outline: 2px solid #63836d;
+  outline-offset: 2px;
+}
+
+.va-mode-description {
+  padding: 12px;
+  background: #edf3ec;
+  border-radius: 8px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.va-advisory {
+  font-size: 12px;
+  line-height: 1.7;
+  color: #6b756d;
+}
+
+/* =========================================
+   VASTU ANALYSIS PAGE
+   ========================================= */
+
+.va-page {
+  max-width: 1380px;
+  margin: 0 auto;
+  padding: 45px 32px 80px;
+  color: #26382f;
+}
+
+.va-page * {
+  box-sizing: border-box;
+}
+
+.va-back-button {
+  padding: 11px 18px;
+  margin: 10px 0 24px;
+  border: 1px solid #d7dfd7;
+  border-radius: 8px;
+  background: white;
+  color: #365b46;
+  font: inherit;
+  cursor: pointer;
+}
+
+.va-overview {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 28px;
+}
+
+.va-card {
+  background: white;
+  border: 1px solid #e0e5df;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 4px 18px rgba(31, 49, 39, 0.04);
+}
+
+.va-card h2 {
+  margin: 12px 0;
+  font-size: 23px;
+  color: #26382f;
+}
+
+.va-card p {
+  line-height: 1.7;
+  color: #637168;
+  font-size: 14px;
+}
+
+.va-eyebrow {
+  color: #6c806e;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.va-score-number {
+  margin: 14px 0;
+  font-size: 38px;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.va-score-number small {
+  font-size: 15px;
+  color: #748176;
+  font-weight: 400;
+}
+
+.va-progress {
+  height: 9px;
+  border-radius: 20px;
+  background: #edf0ed;
+  overflow: hidden;
+  margin-bottom: 15px;
+}
+
+.va-progress-fill {
+  height: 100%;
+  border-radius: 20px;
+}
+
+.va-status {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.va-status.excellent {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.va-status.good {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.va-status.partial {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.va-status.low {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.va-status.unknown {
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.va-progress-fill.excellent,
+.va-legend i.excellent {
+  background: #86d9a3;
+}
+
+.va-progress-fill.good,
+.va-legend i.good {
+  background: #93b9ed;
+}
+
+.va-progress-fill.partial,
+.va-legend i.partial {
+  background: #e9c66a;
+}
+
+.va-progress-fill.low,
+.va-legend i.low {
+  background: #e99a9a;
+}
+
+.va-visualization {
+  margin-bottom: 35px;
+}
+
+.va-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.va-section-heading h2 {
+  margin: 8px 0;
+  font-size: 25px;
+}
+
+.va-view-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  padding: 5px;
+  background: #f0f3ef;
+  border-radius: 9px;
+}
+
+.va-view-tabs button {
+  border: none;
+  background: transparent;
+  padding: 11px 15px;
+  border-radius: 7px;
+  color: #5b695f;
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+}
+
+.va-view-tabs button.active {
+  background: #365b46;
+  color: white;
+}
+
+.va-grid-toggle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  margin: 16px 0;
+  cursor: pointer;
+}
+
+.va-image-container {
+  padding: 15px;
+  background: #fafbf9;
+  border: 1px solid #e5e9e3;
+  border-radius: 10px;
+}
+
+.va-image-container img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 850px;
+  object-fit: contain;
+}
+
+.va-image-error {
+  padding: 40px 20px;
+  text-align: center;
+  color: #991b1b;
+}
+
+.va-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.va-legend span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12px;
+}
+
+.va-legend i {
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+}
+
+/* =========================================
+   ROOM-WISE EVALUATION
+   ========================================= */
+
+.va-room-section {
+  margin: 35px 0;
+}
+
+.va-room-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.va-room-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #e7ebe6;
+}
+
+.va-room-heading h3 {
+  margin: 0 0 6px;
+  font-size: 18px;
+}
+
+.va-room-heading small {
+  color: #7a857d;
+  font-size: 12px;
+}
+
+.va-room-information {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin: 20px 0;
+}
+
+.va-room-information div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.va-room-information span {
+  color: #738076;
+  font-size: 12px;
+}
+
+.va-room-information strong {
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.va-explanation {
+  background: #f7f9f6;
+  padding: 14px;
+  border-radius: 8px;
+}
+
+.va-room-suggestions {
+  margin-top: 16px;
+  padding: 14px;
+  border-left: 3px solid #d7b35e;
+  background: #fffaf0;
+  border-radius: 5px;
+  font-size: 13px;
+}
+
+.va-room-suggestions ul,
+.va-improvement-item ul,
+.va-disclaimer ul {
+  padding-left: 20px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   IMPROVEMENT RECOMMENDATIONS
+   ========================================= */
+
+.va-improvements {
+  margin-bottom: 25px;
+}
+
+.va-improvement-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 22px 0;
+  border-bottom: 1px solid #e6eae5;
+}
+
+.va-priority-number {
+  display: grid;
+  place-items: center;
+  min-width: 42px;
+  height: 42px;
+  border-radius: 9px;
+  background: #edf3ec;
+  color: #365b46;
+  font-weight: 700;
+}
+
+.va-improvement-item h3 {
+  margin: 0 0 10px;
+}
+
+.va-improvement-item p {
+  margin: 5px 0;
+}
+
+.va-improvement-item li {
+  font-size: 14px;
+  color: #526158;
+}
+
+.va-report-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.va-primary-button {
+  display: inline-block;
+  padding: 14px 20px;
+  background: #365b46;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.va-primary-button:hover {
+  background: #284736;
+}
+
+.va-disclaimer {
+  margin-top: 28px;
+  padding: 22px;
+  background: #f5f6f3;
+  border: 1px solid #e0e5dc;
+  border-radius: 12px;
+  color: #647067;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.va-disclaimer h3 {
+  color: #36483c;
+  margin-top: 0;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+   ========================================= */
+
+@media (max-width: 1050px) {
+  .va-overview {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .va-page {
+    padding: 25px 16px 50px;
+  }
+
+  .va-overview,
+  .va-room-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .va-card {
+    padding: 18px;
+  }
+
+  .va-score-number {
+    font-size: 32px;
+  }
+
+  .va-section-heading {
+    align-items: flex-start;
+  }
+
+  .va-image-container {
+    padding: 4px;
+  }
+
+  .va-view-tabs {
+    width: 100%;
+  }
+
+  .va-view-tabs button {
+    flex: 1;
+  }
+}

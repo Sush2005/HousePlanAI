@@ -1,0 +1,201 @@
+{
+    "original_specification_unchanged": true,
+    "gemini_called": false,
+    "housetune_called": false,
+    "total_tests": 24,
+    "feasible_tests": 5,
+    "results": [
+        {
+            "test": "Test 1 - Original complete specification",
+            "status": "INFEASIBLE",
+            "feasible": false,
+            "elapsed_seconds": 0.053,
+            "room_count": 9,
+            "relationship_count": 8
+        },
+        {
+            "test": "Test 2 - Without garden left-of parking",
+            "status": "INFEASIBLE",
+            "feasible": false,
+            "elapsed_seconds": 0.042,
+            "room_count": 9,
+            "relationship_count": 7
+        },
+        {
+            "test": "Test 3 - Without garden direction",
+            "status": "INFEASIBLE",
+            "feasible": false,
+            "elapsed_seconds": 0.041,
+            "room_count": 9,
+            "relationship_count": 7
+        },
+        {
+            "test": "Test 4 - Without parking direction",
+            "status": "INFEASIBLE",
+            "feasible": false,
+            "elapsed_seconds": 0.043,
+            "room_count": 9,
+            "relationship_count": 7
+        },
+        {
+            "test": "Test 5 - Without garden",
+            "status": "INFEASIBLE",
+            "feasible": false,
+            "elapsed_seconds": 0.034,
+            "room_count": 8,
+            "relationship_count": 6
+        },
+        {
+            "test": "Test 6 - Without parking",
+            "status": "OPTIMAL",
+            "feasible": true,
+            "elapsed_seconds": 0.088,
+            "room_count": 8,
+            "relationship_count": 6
+        },
+        {
+            "test": "Test 7 - Indoor rooms only",
+            "status": "OPTIMAL",
+            "feasible": true,
+            "elapsed_seconds": 0.071,
+            "room_count": 7,
+            "relationship_count": 5
+        },
+        {
+            "test": "Test 8 - Dimensions and attachments only",
+            "status": "OPTIMAL",
+            "feasible": true,
+            "elapsed_seconds": 0.108,
+            "room_count": 9,
+            "relationship_count": 0
+        },
+        {
+            "test": "Test 9 - Flexible room dimensions",
+            "status": "INFEASIBLE",
+            "feasible": false,
+            "elapsed_seconds": 0.041,
+            "room_count": 9,
+            "relationship_count": 8
+        },
+        {
+            "test": "Test 10 - Without bathroom attachment",
+            "status": "INFEASIBLE",
+            "feasible": false,
+            "elapsed_seconds": 0.039,
+            "room_count": 9,
+            "relationship_count": 8
+        },
+        {
+            "test": "Individual removal 1: located_in living_1 north",
+            "status": "INFEASIBLE",
+            "feasible": false,
+            "elapsed_seconds": 0.041,
+            "room_count": 9,
+            "relationship_count": 7
+        },
+        {
+            "test": "Individual removal 2: located_in master_1 southwest",
+            "status": "INFEASIBLE",
+            "feasible": false,
+            "elapsed_seconds": 0.04,
+            "room_count": 9,
+            "relationship_count": 7
+        },
+        {
+            "test": "Individual removal 3: located_in bedroom_1 northwest",
+            "status": "INFEASIBLE",
+            "feasible": false,
+            "elapsed_seconds": 0.037,
+            "room_count": 9,
+            "relationship_count": 7
+        },
+        {
+            "test": "Individual removal 4: located_in kitchen_1 southeast",
+            "status": "OPTIMAL",
+            "feasible": true,
+            "elapsed_seconds": 0.075,
+            "room_count": 9,
+            "relationship_count": 7
+        },
+        {
+            "test": "Individual removal 6: located_in parking_1 northeast",
+            "status": "INFEASIBLE",
+            "feasible": false,
+            "elapsed_seconds": 0.039,
+            "room_count": 9,
+            "relationship_count": 7
+        },
+        {
+            "test": "Individual removal 7: located_in garden_1 north",
+            "status": "INFEASIBLE",
+            "feasible": false,
+            "elapsed_seconds": 0.039,
+            "room_count": 9,
+            "relationship_count": 7
+        },
+        {
+            "test": "Individual removal 8: left_of garden_1 parking_1",
+            "status": "INFEASIBLE",
+            "feasible": false,
+            "elapsed_seconds": 0.042,
+            "room_count": 9,
+            "relationship_count": 7
+        },
+        {
+            "test": "Plot sensitivity - 45 x 50 ft",
+            "status": "INFEASIBLE",
+            "feasible": false,
+            "elapsed_seconds": 0.042,
+            "room_count": 9,
+            "relationship_count": 8
+        },
+        {
+            "test": "Plot sensitivity - 50 x 50 ft",
+            "status": "INFEASIBLE",
+            "feasible": false,
+            "elapsed_seconds": 0.043,
+            "room_count": 9,
+            "relationship_count": 8
+        },
+        {
+            "test": "Plot sensitivity - 40 x 60 ft",
+            "status": "INFEASIBLE",
+            "feasible": false,
+            "elapsed_seconds": 0.049,
+            "room_count": 9,
+            "relationship_count": 8
+        },
+        {
+            "test": "Plot sensitivity - 50 x 60 ft",
+            "status": "INFEASIBLE",
+            "feasible": false,
+            "elapsed_seconds": 0.044,
+            "room_count": 9,
+            "relationship_count": 8
+        },
+        {
+            "test": "Plot sensitivity - 60 x 70 ft",
+            "status": "OPTIMAL",
+            "feasible": true,
+            "elapsed_seconds": 0.104,
+            "room_count": 9,
+            "relationship_count": 8
+        },
+        {
+            "test": "Flexible outdoor placement",
+            "status": "INFEASIBLE",
+            "feasible": false,
+            "elapsed_seconds": 0.039,
+            "room_count": 9,
+            "relationship_count": 5
+        },
+        {
+            "test": "Original requirements with 9 x 16 ft parking",
+            "status": "INFEASIBLE",
+            "feasible": false,
+            "elapsed_seconds": 0.045,
+            "room_count": 9,
+            "relationship_count": 8
+        }
+    ]
+}

@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "D:\Sushmitha\HousePlanAI\backend\utils\test_dynamic_houseplan_pipeline_v2.py", line 848, in run_dynamic_pipeline
+    require_success(
+    ~~~~~~~~~~~~~~~^
+        hybrid,
+        ^^^^^^^
+        "Hybrid spatial solver",
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Sushmitha\HousePlanAI\backend\utils\test_dynamic_houseplan_pipeline_v2.py", line 198, in require_success
+    raise RuntimeError(
+        f"{stage_name} unsuccessful: {reason}"
+    )
+RuntimeError: Hybrid spatial solver unsuccessful: INFEASIBLE

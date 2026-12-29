@@ -1,0 +1,68 @@
+{
+    "user_response": {
+        "status": "clarification_required",
+        "message": "Additional information is required before generating your house plan.",
+        "can_generate_plan": false,
+        "questions": [
+            "Which garden should receive the requested location?",
+            "Please clarify the relationship between storage room and kitchen.",
+            "You mentioned 'kitchen' 2 times. Are these separate rooms or references to the same room?",
+            "You mentioned 'garden' 2 times. Are these separate rooms or references to the same room?",
+            "The offline parser cannot yet reliably extract between. Please simplify or clarify this requirement.",
+            "Please specify which bedroom owns the attached bathroom."
+        ],
+        "unsupported_requirements": [],
+        "warnings": [],
+        "assumptions": [
+            "bathroom_1 is assumed to be attached to the master bedroom."
+        ],
+        "error": null
+    },
+    "parser_response": {
+        "parser_version": "2.0",
+        "status": "clarification_required",
+        "specification": null,
+        "questions": [
+            "Which garden should receive the requested location?",
+            "Please clarify the relationship between storage room and kitchen.",
+            "You mentioned 'kitchen' 2 times. Are these separate rooms or references to the same room?",
+            "You mentioned 'garden' 2 times. Are these separate rooms or references to the same room?",
+            "The offline parser cannot yet reliably extract between. Please simplify or clarify this requirement.",
+            "Please specify which bedroom owns the attached bathroom."
+        ],
+        "unsupported_requirements": [],
+        "warnings": [],
+        "assumptions": [
+            "bathroom_1 is assumed to be attached to the master bedroom."
+        ],
+        "error": null
+    },
+    "prepared_inputs": null,
+    "architectural_preferences": {
+        "main_entrance": {
+            "requested": true,
+            "direction": "front",
+            "opens_into": null
+        },
+        "preserve_bedroom_privacy": false,
+        "common_bathroom_public_access": false,
+        "attached_bathroom_exclusive_access": false,
+        "minimize_unused_space": false
+    },
+    "reliability": {
+        "parser": "offline",
+        "api_calls": 0,
+        "external_api_required": false
+    },
+    "router": {
+        "version": "2.0",
+        "parser_used": "offline",
+        "fallback_used": true,
+        "fallback_reason": "online_timeout",
+        "online_attempted": true,
+        "online_timeout_seconds": 25.0,
+        "online_elapsed_seconds": 25.034,
+        "total_elapsed_seconds": 25.038,
+        "requires_specification_review": false
+    }
+}

@@ -1,0 +1,3486 @@
+{
+    "version": "2.0",
+    "success": true,
+    "geometry_modified": false,
+    "geometry": {
+        "plot": {
+            "width": 360,
+            "length": 480,
+            "area": 172800,
+            "unit": "inch",
+            "width_ft": 30.0,
+            "length_ft": 40.0,
+            "area_sqft": 1200.0,
+            "facing": "south",
+            "coordinate_system": {
+                "origin": "top_left",
+                "x_direction": "right",
+                "y_direction": "down",
+                "rear": "top",
+                "front": "bottom",
+                "left": "left",
+                "right": "right"
+            }
+        },
+        "building_footprint": {
+            "x": 0,
+            "y": 96,
+            "width": 358,
+            "length": 361,
+            "x_end": 358,
+            "y_end": 457,
+            "center_x2": 358,
+            "center_y2": 553,
+            "area": 129238,
+            "x_ft": 0.0,
+            "y_ft": 8.0,
+            "width_ft": 29.833333333333332,
+            "length_ft": 30.083333333333332,
+            "area_sqft": 897.4861111111111,
+            "center_x_ft": 14.916666666666666,
+            "center_y_ft": 23.041666666666668,
+            "unit": "inch",
+            "area_unit": "square_inch"
+        },
+        "rooms": [
+            {
+                "room_id": "living_1",
+                "room_type": "LivingRoom",
+                "size": "medium",
+                "is_learned_room": true,
+                "is_architectural_space": false,
+                "is_outdoor_space": false,
+                "attached_to": null,
+                "geometry_inches": {
+                    "x": 144,
+                    "y": 216,
+                    "width": 214,
+                    "length": 241,
+                    "x_end": 358,
+                    "y_end": 457,
+                    "area": 51574
+                },
+                "geometry_feet": {
+                    "x": 12.0,
+                    "y": 18.0,
+                    "width": 17.833333333333332,
+                    "length": 20.083333333333332,
+                    "x_end": 29.833333333333332,
+                    "y_end": 38.083333333333336,
+                    "area_sqft": 358.15277777777777
+                },
+                "geometry_normalized": {
+                    "center_x": 0.6972222222222222,
+                    "center_y": 0.7010416666666667,
+                    "width": 0.5944444444444444,
+                    "length": 0.5020833333333333
+                }
+            },
+            {
+                "room_id": "master_1",
+                "room_type": "MasterRoom",
+                "size": "medium",
+                "is_learned_room": true,
+                "is_architectural_space": false,
+                "is_outdoor_space": false,
+                "attached_to": null,
+                "geometry_inches": {
+                    "x": 0,
+                    "y": 325,
+                    "width": 144,
+                    "length": 132,
+                    "x_end": 144,
+                    "y_end": 457,
+                    "area": 19008
+                },
+                "geometry_feet": {
+                    "x": 0.0,
+                    "y": 27.083333333333332,
+                    "width": 12.0,
+                    "length": 11.0,
+                    "x_end": 12.0,
+                    "y_end": 38.083333333333336,
+                    "area_sqft": 132.0
+                },
+                "geometry_normalized": {
+                    "center_x": 0.2,
+                    "center_y": 0.8145833333333333,
+                    "width": 0.4,
+                    "length": 0.275
+                }
+            },
+            {
+                "room_id": "bedroom_1",
+                "room_type": "CommonRoom",
+                "size": "medium",
+                "is_learned_room": true,
+                "is_architectural_space": false,
+                "is_outdoor_space": false,
+                "attached_to": null,
+                "geometry_inches": {
+                    "x": 144,
+                    "y": 96,
+                    "width": 214,
+                    "length": 120,
+                    "x_end": 358,
+                    "y_end": 216,
+                    "area": 25680
+                },
+                "geometry_feet": {
+                    "x": 12.0,
+                    "y": 8.0,
+                    "width": 17.833333333333332,
+                    "length": 10.0,
+                    "x_end": 29.833333333333332,
+                    "y_end": 18.0,
+                    "area_sqft": 178.33333333333334
+                },
+                "geometry_normalized": {
+                    "center_x": 0.6972222222222222,
+                    "center_y": 0.325,
+                    "width": 0.5944444444444444,
+                    "length": 0.25
+                }
+            },
+            {
+                "room_id": "bathroom_1",
+                "room_type": "Bathroom",
+                "size": "medium",
+                "is_learned_room": true,
+                "is_architectural_space": false,
+                "is_outdoor_space": false,
+                "attached_to": "master_1",
+                "geometry_inches": {
+                    "x": 0,
+                    "y": 228,
+                    "width": 48,
+                    "length": 97,
+                    "x_end": 48,
+                    "y_end": 325,
+                    "area": 4656
+                },
+                "geometry_feet": {
+                    "x": 0.0,
+                    "y": 19.0,
+                    "width": 4.0,
+                    "length": 8.083333333333334,
+                    "x_end": 4.0,
+                    "y_end": 27.083333333333332,
+                    "area_sqft": 32.333333333333336
+                },
+                "geometry_normalized": {
+                    "center_x": 0.06666666666666667,
+                    "center_y": 0.5760416666666667,
+                    "width": 0.13333333333333333,
+                    "length": 0.20208333333333334
+                }
+            },
+            {
+                "room_id": "bathroom_2",
+                "room_type": "Bathroom",
+                "size": "medium",
+                "is_learned_room": true,
+                "is_architectural_space": false,
+                "is_outdoor_space": false,
+                "attached_to": null,
+                "geometry_inches": {
+                    "x": 0,
+                    "y": 96,
+                    "width": 48,
+                    "length": 132,
+                    "x_end": 48,
+                    "y_end": 228,
+                    "area": 6336
+                },
+                "geometry_feet": {
+                    "x": 0.0,
+                    "y": 8.0,
+                    "width": 4.0,
+                    "length": 11.0,
+                    "x_end": 4.0,
+                    "y_end": 19.0,
+                    "area_sqft": 44.0
+                },
+                "geometry_normalized": {
+                    "center_x": 0.06666666666666667,
+                    "center_y": 0.3375,
+                    "width": 0.13333333333333333,
+                    "length": 0.275
+                }
+            },
+            {
+                "room_id": "kitchen_1",
+                "room_type": "Kitchen",
+                "size": "medium",
+                "is_learned_room": true,
+                "is_architectural_space": false,
+                "is_outdoor_space": false,
+                "attached_to": null,
+                "geometry_inches": {
+                    "x": 48,
+                    "y": 96,
+                    "width": 96,
+                    "length": 96,
+                    "x_end": 144,
+                    "y_end": 192,
+                    "area": 9216
+                },
+                "geometry_feet": {
+                    "x": 4.0,
+                    "y": 8.0,
+                    "width": 8.0,
+                    "length": 8.0,
+                    "x_end": 12.0,
+                    "y_end": 16.0,
+                    "area_sqft": 64.0
+                },
+                "geometry_normalized": {
+                    "center_x": 0.26666666666666666,
+                    "center_y": 0.3,
+                    "width": 0.26666666666666666,
+                    "length": 0.2
+                }
+            },
+            {
+                "room_id": "dining_1",
+                "room_type": "DiningRoom",
+                "size": "medium",
+                "is_learned_room": true,
+                "is_architectural_space": false,
+                "is_outdoor_space": false,
+                "attached_to": null,
+                "geometry_inches": {
+                    "x": 48,
+                    "y": 192,
+                    "width": 96,
+                    "length": 133,
+                    "x_end": 144,
+                    "y_end": 325,
+                    "area": 12768
+                },
+                "geometry_feet": {
+                    "x": 4.0,
+                    "y": 16.0,
+                    "width": 8.0,
+                    "length": 11.083333333333334,
+                    "x_end": 12.0,
+                    "y_end": 27.083333333333332,
+                    "area_sqft": 88.66666666666667
+                },
+                "geometry_normalized": {
+                    "center_x": 0.26666666666666666,
+                    "center_y": 0.5385416666666667,
+                    "width": 0.26666666666666666,
+                    "length": 0.27708333333333335
+                }
+            }
+        ],
+        "coordinate_system": {
+            "origin": "top_left",
+            "x_direction": "right",
+            "y_direction": "down",
+            "rear": "top",
+            "front": "bottom",
+            "left": "left",
+            "right": "right"
+        },
+        "area_summary": {
+            "plot_area_sqft": 1200.0,
+            "indoor_room_area_sqft": 897.4861111111111,
+            "outdoor_room_area_sqft": 0.0,
+            "total_room_area_sqft": 897.4861111111111,
+            "building_footprint_area_sqft": 897.4861111111111,
+            "unallocated_building_area_sqft": 0.0,
+            "unallocated_plot_area_sqft": 302.5138888888889,
+            "room_utilization_percentage": 74.79050925925925
+        },
+        "unit": "inch",
+        "area_unit": "square_inch"
+    },
+    "door_plan": {
+        "version": "2.0",
+        "success": true,
+        "status": "DOOR_OPENINGS_PLANNED",
+        "internal_doors": [
+            {
+                "door_id": "door_1",
+                "door_type": "internal",
+                "room_a": "bathroom_1",
+                "room_b": "master_1",
+                "orientation": "horizontal",
+                "coordinate": 325,
+                "opening_start": 9,
+                "opening_end": 39,
+                "start_point": {
+                    "x": 9,
+                    "y": 325
+                },
+                "end_point": {
+                    "x": 39,
+                    "y": 325
+                },
+                "width_inches": 30,
+                "width_ft": 2.5,
+                "wall_start": 0,
+                "wall_end": 48,
+                "swing_clearance_verified": false,
+                "unit": "inch"
+            },
+            {
+                "door_id": "door_2",
+                "door_type": "internal",
+                "room_a": "bathroom_2",
+                "room_b": "dining_1",
+                "orientation": "vertical",
+                "coordinate": 48,
+                "opening_start": 195,
+                "opening_end": 225,
+                "start_point": {
+                    "x": 48,
+                    "y": 195
+                },
+                "end_point": {
+                    "x": 48,
+                    "y": 225
+                },
+                "width_inches": 30,
+                "width_ft": 2.5,
+                "wall_start": 192,
+                "wall_end": 228,
+                "swing_clearance_verified": false,
+                "unit": "inch"
+            },
+            {
+                "door_id": "door_3",
+                "door_type": "internal",
+                "room_a": "bedroom_1",
+                "room_b": "living_1",
+                "orientation": "horizontal",
+                "coordinate": 216,
+                "opening_start": 235,
+                "opening_end": 267,
+                "start_point": {
+                    "x": 235,
+                    "y": 216
+                },
+                "end_point": {
+                    "x": 267,
+                    "y": 216
+                },
+                "width_inches": 32,
+                "width_ft": 2.6666666666666665,
+                "wall_start": 144,
+                "wall_end": 358,
+                "swing_clearance_verified": false,
+                "unit": "inch"
+            },
+            {
+                "door_id": "door_4",
+                "door_type": "internal",
+                "room_a": "dining_1",
+                "room_b": "kitchen_1",
+                "orientation": "horizontal",
+                "coordinate": 192,
+                "opening_start": 80,
+                "opening_end": 112,
+                "start_point": {
+                    "x": 80,
+                    "y": 192
+                },
+                "end_point": {
+                    "x": 112,
+                    "y": 192
+                },
+                "width_inches": 32,
+                "width_ft": 2.6666666666666665,
+                "wall_start": 48,
+                "wall_end": 144,
+                "swing_clearance_verified": false,
+                "unit": "inch"
+            },
+            {
+                "door_id": "door_5",
+                "door_type": "internal",
+                "room_a": "dining_1",
+                "room_b": "living_1",
+                "orientation": "vertical",
+                "coordinate": 144,
+                "opening_start": 254,
+                "opening_end": 286,
+                "start_point": {
+                    "x": 144,
+                    "y": 254
+                },
+                "end_point": {
+                    "x": 144,
+                    "y": 286
+                },
+                "width_inches": 32,
+                "width_ft": 2.6666666666666665,
+                "wall_start": 216,
+                "wall_end": 325,
+                "swing_clearance_verified": false,
+                "unit": "inch"
+            },
+            {
+                "door_id": "door_6",
+                "door_type": "internal",
+                "room_a": "living_1",
+                "room_b": "master_1",
+                "orientation": "vertical",
+                "coordinate": 144,
+                "opening_start": 375,
+                "opening_end": 407,
+                "start_point": {
+                    "x": 144,
+                    "y": 375
+                },
+                "end_point": {
+                    "x": 144,
+                    "y": 407
+                },
+                "width_inches": 32,
+                "width_ft": 2.6666666666666665,
+                "wall_start": 325,
+                "wall_end": 457,
+                "swing_clearance_verified": false,
+                "unit": "inch"
+            }
+        ],
+        "main_entrance": {
+            "door_id": "main_entrance",
+            "door_type": "main_entrance",
+            "room_a": "EXTERIOR",
+            "room_b": "living_1",
+            "orientation": "horizontal",
+            "coordinate": 457,
+            "opening_start": 233,
+            "opening_end": 269,
+            "start_point": {
+                "x": 233,
+                "y": 457
+            },
+            "end_point": {
+                "x": 269,
+                "y": 457
+            },
+            "width_inches": 36,
+            "width_ft": 3.0,
+            "wall_start": 144,
+            "wall_end": 358,
+            "swing_clearance_verified": false,
+            "unit": "inch",
+            "side": "front",
+            "outdoor_access_verified": false
+        },
+        "internal_door_count": 6,
+        "total_door_count": 7,
+        "verification": {
+            "success": true,
+            "errors": [],
+            "main_entrance_verified": true,
+            "door_connectivity_graph": {
+                "living_1": [
+                    "bedroom_1",
+                    "dining_1",
+                    "master_1"
+                ],
+                "master_1": [
+                    "bathroom_1",
+                    "living_1"
+                ],
+                "bedroom_1": [
+                    "living_1"
+                ],
+                "bathroom_1": [
+                    "master_1"
+                ],
+                "bathroom_2": [
+                    "dining_1"
+                ],
+                "kitchen_1": [
+                    "dining_1"
+                ],
+                "dining_1": [
+                    "bathroom_2",
+                    "kitchen_1",
+                    "living_1"
+                ]
+            },
+            "privacy_aware_door_paths": {
+                "living_1": [
+                    "living_1"
+                ],
+                "dining_1": [
+                    "living_1",
+                    "dining_1"
+                ],
+                "master_1": [
+                    "living_1",
+                    "master_1"
+                ],
+                "bedroom_1": [
+                    "living_1",
+                    "bedroom_1"
+                ],
+                "bathroom_2": [
+                    "living_1",
+                    "dining_1",
+                    "bathroom_2"
+                ],
+                "kitchen_1": [
+                    "living_1",
+                    "dining_1",
+                    "kitchen_1"
+                ],
+                "bathroom_1": [
+                    "living_1",
+                    "master_1",
+                    "bathroom_1"
+                ]
+            },
+            "unreachable_rooms": [],
+            "all_rooms_connected_by_planned_doors": true,
+            "door_accessibility_percentage": 100.0,
+            "swing_clearance_verified": false,
+            "outdoor_access_verified": false,
+            "architectural_usability_verified": false
+        },
+        "geometry_modified": false,
+        "doors_implemented": true,
+        "walls_rendered": false,
+        "circulation_verified": false,
+        "architectural_usability_verified": false
+    },
+    "architectural_walls": {
+        "version": "2.0",
+        "success": true,
+        "unit": "inch",
+        "geometry_modified": false,
+        "walls": [
+            {
+                "wall_id": "wall_1",
+                "wall_type": "exterior",
+                "orientation": "horizontal",
+                "coordinate": 96,
+                "start": 0,
+                "end": 48,
+                "length_inches": 48,
+                "owners": [
+                    "EXTERIOR",
+                    "bathroom_2"
+                ],
+                "thickness_inches": 9.0
+            },
+            {
+                "wall_id": "wall_2",
+                "wall_type": "exterior",
+                "orientation": "horizontal",
+                "coordinate": 96,
+                "start": 48,
+                "end": 144,
+                "length_inches": 96,
+                "owners": [
+                    "EXTERIOR",
+                    "kitchen_1"
+                ],
+                "thickness_inches": 9.0
+            },
+            {
+                "wall_id": "wall_3",
+                "wall_type": "exterior",
+                "orientation": "horizontal",
+                "coordinate": 96,
+                "start": 144,
+                "end": 358,
+                "length_inches": 214,
+                "owners": [
+                    "EXTERIOR",
+                    "bedroom_1"
+                ],
+                "thickness_inches": 9.0
+            },
+            {
+                "wall_id": "wall_4",
+                "wall_type": "interior",
+                "orientation": "horizontal",
+                "coordinate": 192,
+                "start": 48,
+                "end": 144,
+                "length_inches": 96,
+                "owners": [
+                    "dining_1",
+                    "kitchen_1"
+                ],
+                "thickness_inches": 4.5
+            },
+            {
+                "wall_id": "wall_5",
+                "wall_type": "interior",
+                "orientation": "horizontal",
+                "coordinate": 216,
+                "start": 144,
+                "end": 358,
+                "length_inches": 214,
+                "owners": [
+                    "bedroom_1",
+                    "living_1"
+                ],
+                "thickness_inches": 4.5
+            },
+            {
+                "wall_id": "wall_6",
+                "wall_type": "interior",
+                "orientation": "horizontal",
+                "coordinate": 228,
+                "start": 0,
+                "end": 48,
+                "length_inches": 48,
+                "owners": [
+                    "bathroom_1",
+                    "bathroom_2"
+                ],
+                "thickness_inches": 4.5
+            },
+            {
+                "wall_id": "wall_7",
+                "wall_type": "interior",
+                "orientation": "horizontal",
+                "coordinate": 325,
+                "start": 0,
+                "end": 48,
+                "length_inches": 48,
+                "owners": [
+                    "bathroom_1",
+                    "master_1"
+                ],
+                "thickness_inches": 4.5
+            },
+            {
+                "wall_id": "wall_8",
+                "wall_type": "interior",
+                "orientation": "horizontal",
+                "coordinate": 325,
+                "start": 48,
+                "end": 144,
+                "length_inches": 96,
+                "owners": [
+                    "dining_1",
+                    "master_1"
+                ],
+                "thickness_inches": 4.5
+            },
+            {
+                "wall_id": "wall_9",
+                "wall_type": "exterior",
+                "orientation": "horizontal",
+                "coordinate": 457,
+                "start": 0,
+                "end": 144,
+                "length_inches": 144,
+                "owners": [
+                    "EXTERIOR",
+                    "master_1"
+                ],
+                "thickness_inches": 9.0
+            },
+            {
+                "wall_id": "wall_10",
+                "wall_type": "exterior",
+                "orientation": "horizontal",
+                "coordinate": 457,
+                "start": 144,
+                "end": 358,
+                "length_inches": 214,
+                "owners": [
+                    "EXTERIOR",
+                    "living_1"
+                ],
+                "thickness_inches": 9.0
+            },
+            {
+                "wall_id": "wall_11",
+                "wall_type": "exterior",
+                "orientation": "vertical",
+                "coordinate": 0,
+                "start": 96,
+                "end": 228,
+                "length_inches": 132,
+                "owners": [
+                    "EXTERIOR",
+                    "bathroom_2"
+                ],
+                "thickness_inches": 9.0
+            },
+            {
+                "wall_id": "wall_12",
+                "wall_type": "exterior",
+                "orientation": "vertical",
+                "coordinate": 0,
+                "start": 228,
+                "end": 325,
+                "length_inches": 97,
+                "owners": [
+                    "EXTERIOR",
+                    "bathroom_1"
+                ],
+                "thickness_inches": 9.0
+            },
+            {
+                "wall_id": "wall_13",
+                "wall_type": "exterior",
+                "orientation": "vertical",
+                "coordinate": 0,
+                "start": 325,
+                "end": 457,
+                "length_inches": 132,
+                "owners": [
+                    "EXTERIOR",
+                    "master_1"
+                ],
+                "thickness_inches": 9.0
+            },
+            {
+                "wall_id": "wall_14",
+                "wall_type": "interior",
+                "orientation": "vertical",
+                "coordinate": 48,
+                "start": 96,
+                "end": 192,
+                "length_inches": 96,
+                "owners": [
+                    "bathroom_2",
+                    "kitchen_1"
+                ],
+                "thickness_inches": 4.5
+            },
+            {
+                "wall_id": "wall_15",
+                "wall_type": "interior",
+                "orientation": "vertical",
+                "coordinate": 48,
+                "start": 192,
+                "end": 228,
+                "length_inches": 36,
+                "owners": [
+                    "bathroom_2",
+                    "dining_1"
+                ],
+                "thickness_inches": 4.5
+            },
+            {
+                "wall_id": "wall_16",
+                "wall_type": "interior",
+                "orientation": "vertical",
+                "coordinate": 48,
+                "start": 228,
+                "end": 325,
+                "length_inches": 97,
+                "owners": [
+                    "bathroom_1",
+                    "dining_1"
+                ],
+                "thickness_inches": 4.5
+            },
+            {
+                "wall_id": "wall_17",
+                "wall_type": "interior",
+                "orientation": "vertical",
+                "coordinate": 144,
+                "start": 96,
+                "end": 192,
+                "length_inches": 96,
+                "owners": [
+                    "bedroom_1",
+                    "kitchen_1"
+                ],
+                "thickness_inches": 4.5
+            },
+            {
+                "wall_id": "wall_18",
+                "wall_type": "interior",
+                "orientation": "vertical",
+                "coordinate": 144,
+                "start": 192,
+                "end": 216,
+                "length_inches": 24,
+                "owners": [
+                    "bedroom_1",
+                    "dining_1"
+                ],
+                "thickness_inches": 4.5
+            },
+            {
+                "wall_id": "wall_19",
+                "wall_type": "interior",
+                "orientation": "vertical",
+                "coordinate": 144,
+                "start": 216,
+                "end": 325,
+                "length_inches": 109,
+                "owners": [
+                    "dining_1",
+                    "living_1"
+                ],
+                "thickness_inches": 4.5
+            },
+            {
+                "wall_id": "wall_20",
+                "wall_type": "interior",
+                "orientation": "vertical",
+                "coordinate": 144,
+                "start": 325,
+                "end": 457,
+                "length_inches": 132,
+                "owners": [
+                    "living_1",
+                    "master_1"
+                ],
+                "thickness_inches": 4.5
+            },
+            {
+                "wall_id": "wall_21",
+                "wall_type": "exterior",
+                "orientation": "vertical",
+                "coordinate": 358,
+                "start": 96,
+                "end": 216,
+                "length_inches": 120,
+                "owners": [
+                    "EXTERIOR",
+                    "bedroom_1"
+                ],
+                "thickness_inches": 9.0
+            },
+            {
+                "wall_id": "wall_22",
+                "wall_type": "exterior",
+                "orientation": "vertical",
+                "coordinate": 358,
+                "start": 216,
+                "end": 457,
+                "length_inches": 241,
+                "owners": [
+                    "EXTERIOR",
+                    "living_1"
+                ],
+                "thickness_inches": 9.0
+            }
+        ],
+        "wall_segments": [
+            {
+                "wall_id": "wall_1",
+                "wall_type": "exterior",
+                "orientation": "horizontal",
+                "coordinate": 96,
+                "start": 0,
+                "end": 48,
+                "length_inches": 48,
+                "owners": [
+                    "EXTERIOR",
+                    "bathroom_2"
+                ],
+                "thickness_inches": 9.0,
+                "segment_id": "wall_1_segment_1"
+            },
+            {
+                "wall_id": "wall_2",
+                "wall_type": "exterior",
+                "orientation": "horizontal",
+                "coordinate": 96,
+                "start": 48,
+                "end": 78,
+                "length_inches": 30,
+                "owners": [
+                    "EXTERIOR",
+                    "kitchen_1"
+                ],
+                "thickness_inches": 9.0,
+                "segment_id": "wall_2_segment_1"
+            },
+            {
+                "wall_id": "wall_2",
+                "wall_type": "exterior",
+                "orientation": "horizontal",
+                "coordinate": 96,
+                "start": 114,
+                "end": 144,
+                "length_inches": 30,
+                "owners": [
+                    "EXTERIOR",
+                    "kitchen_1"
+                ],
+                "thickness_inches": 9.0,
+                "segment_id": "wall_2_segment_2"
+            },
+            {
+                "wall_id": "wall_3",
+                "wall_type": "exterior",
+                "orientation": "horizontal",
+                "coordinate": 96,
+                "start": 144,
+                "end": 227,
+                "length_inches": 83,
+                "owners": [
+                    "EXTERIOR",
+                    "bedroom_1"
+                ],
+                "thickness_inches": 9.0,
+                "segment_id": "wall_3_segment_1"
+            },
+            {
+                "wall_id": "wall_3",
+                "wall_type": "exterior",
+                "orientation": "horizontal",
+                "coordinate": 96,
+                "start": 275,
+                "end": 358,
+                "length_inches": 83,
+                "owners": [
+                    "EXTERIOR",
+                    "bedroom_1"
+                ],
+                "thickness_inches": 9.0,
+                "segment_id": "wall_3_segment_2"
+            },
+            {
+                "wall_id": "wall_4",
+                "wall_type": "interior",
+                "orientation": "horizontal",
+                "coordinate": 192,
+                "start": 48,
+                "end": 80,
+                "length_inches": 32,
+                "owners": [
+                    "dining_1",
+                    "kitchen_1"
+                ],
+                "thickness_inches": 4.5,
+                "segment_id": "wall_4_segment_1"
+            },
+            {
+                "wall_id": "wall_4",
+                "wall_type": "interior",
+                "orientation": "horizontal",
+                "coordinate": 192,
+                "start": 112,
+                "end": 144,
+                "length_inches": 32,
+                "owners": [
+                    "dining_1",
+                    "kitchen_1"
+                ],
+                "thickness_inches": 4.5,
+                "segment_id": "wall_4_segment_2"
+            },
+            {
+                "wall_id": "wall_5",
+                "wall_type": "interior",
+                "orientation": "horizontal",
+                "coordinate": 216,
+                "start": 144,
+                "end": 235,
+                "length_inches": 91,
+                "owners": [
+                    "bedroom_1",
+                    "living_1"
+                ],
+                "thickness_inches": 4.5,
+                "segment_id": "wall_5_segment_1"
+            },
+            {
+                "wall_id": "wall_5",
+                "wall_type": "interior",
+                "orientation": "horizontal",
+                "coordinate": 216,
+                "start": 267,
+                "end": 358,
+                "length_inches": 91,
+                "owners": [
+                    "bedroom_1",
+                    "living_1"
+                ],
+                "thickness_inches": 4.5,
+                "segment_id": "wall_5_segment_2"
+            },
+            {
+                "wall_id": "wall_6",
+                "wall_type": "interior",
+                "orientation": "horizontal",
+                "coordinate": 228,
+                "start": 0,
+                "end": 48,
+                "length_inches": 48,
+                "owners": [
+                    "bathroom_1",
+                    "bathroom_2"
+                ],
+                "thickness_inches": 4.5,
+                "segment_id": "wall_6_segment_1"
+            },
+            {
+                "wall_id": "wall_7",
+                "wall_type": "interior",
+                "orientation": "horizontal",
+                "coordinate": 325,
+                "start": 0,
+                "end": 9,
+                "length_inches": 9,
+                "owners": [
+                    "bathroom_1",
+                    "master_1"
+                ],
+                "thickness_inches": 4.5,
+                "segment_id": "wall_7_segment_1"
+            },
+            {
+                "wall_id": "wall_7",
+                "wall_type": "interior",
+                "orientation": "horizontal",
+                "coordinate": 325,
+                "start": 39,
+                "end": 48,
+                "length_inches": 9,
+                "owners": [
+                    "bathroom_1",
+                    "master_1"
+                ],
+                "thickness_inches": 4.5,
+                "segment_id": "wall_7_segment_2"
+            },
+            {
+                "wall_id": "wall_8",
+                "wall_type": "interior",
+                "orientation": "horizontal",
+                "coordinate": 325,
+                "start": 48,
+                "end": 144,
+                "length_inches": 96,
+                "owners": [
+                    "dining_1",
+                    "master_1"
+                ],
+                "thickness_inches": 4.5,
+                "segment_id": "wall_8_segment_1"
+            },
+            {
+                "wall_id": "wall_9",
+                "wall_type": "exterior",
+                "orientation": "horizontal",
+                "coordinate": 457,
+                "start": 0,
+                "end": 48,
+                "length_inches": 48,
+                "owners": [
+                    "EXTERIOR",
+                    "master_1"
+                ],
+                "thickness_inches": 9.0,
+                "segment_id": "wall_9_segment_1"
+            },
+            {
+                "wall_id": "wall_9",
+                "wall_type": "exterior",
+                "orientation": "horizontal",
+                "coordinate": 457,
+                "start": 96,
+                "end": 144,
+                "length_inches": 48,
+                "owners": [
+                    "EXTERIOR",
+                    "master_1"
+                ],
+                "thickness_inches": 9.0,
+                "segment_id": "wall_9_segment_2"
+            },
+            {
+                "wall_id": "wall_10",
+                "wall_type": "exterior",
+                "orientation": "horizontal",
+                "coordinate": 457,
+                "start": 144,
+                "end": 233,
+                "length_inches": 89,
+                "owners": [
+                    "EXTERIOR",
+                    "living_1"
+                ],
+                "thickness_inches": 9.0,
+                "segment_id": "wall_10_segment_1"
+            },
+            {
+                "wall_id": "wall_10",
+                "wall_type": "exterior",
+                "orientation": "horizontal",
+                "coordinate": 457,
+                "start": 269,
+                "end": 358,
+                "length_inches": 89,
+                "owners": [
+                    "EXTERIOR",
+                    "living_1"
+                ],
+                "thickness_inches": 9.0,
+                "segment_id": "wall_10_segment_2"
+            },
+            {
+                "wall_id": "wall_11",
+                "wall_type": "exterior",
+                "orientation": "vertical",
+                "coordinate": 0,
+                "start": 96,
+                "end": 150,
+                "length_inches": 54,
+                "owners": [
+                    "EXTERIOR",
+                    "bathroom_2"
+                ],
+                "thickness_inches": 9.0,
+                "segment_id": "wall_11_segment_1"
+            },
+            {
+                "wall_id": "wall_11",
+                "wall_type": "exterior",
+                "orientation": "vertical",
+                "coordinate": 0,
+                "start": 174,
+                "end": 228,
+                "length_inches": 54,
+                "owners": [
+                    "EXTERIOR",
+                    "bathroom_2"
+                ],
+                "thickness_inches": 9.0,
+                "segment_id": "wall_11_segment_2"
+            },
+            {
+                "wall_id": "wall_12",
+                "wall_type": "exterior",
+                "orientation": "vertical",
+                "coordinate": 0,
+                "start": 228,
+                "end": 264,
+                "length_inches": 36,
+                "owners": [
+                    "EXTERIOR",
+                    "bathroom_1"
+                ],
+                "thickness_inches": 9.0,
+                "segment_id": "wall_12_segment_1"
+            },
+            {
+                "wall_id": "wall_12",
+                "wall_type": "exterior",
+                "orientation": "vertical",
+                "coordinate": 0,
+                "start": 288,
+                "end": 325,
+                "length_inches": 37,
+                "owners": [
+                    "EXTERIOR",
+                    "bathroom_1"
+                ],
+                "thickness_inches": 9.0,
+                "segment_id": "wall_12_segment_2"
+            },
+            {
+                "wall_id": "wall_13",
+                "wall_type": "exterior",
+                "orientation": "vertical",
+                "coordinate": 0,
+                "start": 325,
+                "end": 457,
+                "length_inches": 132,
+                "owners": [
+                    "EXTERIOR",
+                    "master_1"
+                ],
+                "thickness_inches": 9.0,
+                "segment_id": "wall_13_segment_1"
+            },
+            {
+                "wall_id": "wall_14",
+                "wall_type": "interior",
+                "orientation": "vertical",
+                "coordinate": 48,
+                "start": 96,
+                "end": 192,
+                "length_inches": 96,
+                "owners": [
+                    "bathroom_2",
+                    "kitchen_1"
+                ],
+                "thickness_inches": 4.5,
+                "segment_id": "wall_14_segment_1"
+            },
+            {
+                "wall_id": "wall_15",
+                "wall_type": "interior",
+                "orientation": "vertical",
+                "coordinate": 48,
+                "start": 192,
+                "end": 195,
+                "length_inches": 3,
+                "owners": [
+                    "bathroom_2",
+                    "dining_1"
+                ],
+                "thickness_inches": 4.5,
+                "segment_id": "wall_15_segment_1"
+            },
+            {
+                "wall_id": "wall_15",
+                "wall_type": "interior",
+                "orientation": "vertical",
+                "coordinate": 48,
+                "start": 225,
+                "end": 228,
+                "length_inches": 3,
+                "owners": [
+                    "bathroom_2",
+                    "dining_1"
+                ],
+                "thickness_inches": 4.5,
+                "segment_id": "wall_15_segment_2"
+            },
+            {
+                "wall_id": "wall_16",
+                "wall_type": "interior",
+                "orientation": "vertical",
+                "coordinate": 48,
+                "start": 228,
+                "end": 325,
+                "length_inches": 97,
+                "owners": [
+                    "bathroom_1",
+                    "dining_1"
+                ],
+                "thickness_inches": 4.5,
+                "segment_id": "wall_16_segment_1"
+            },
+            {
+                "wall_id": "wall_17",
+                "wall_type": "interior",
+                "orientation": "vertical",
+                "coordinate": 144,
+                "start": 96,
+                "end": 192,
+                "length_inches": 96,
+                "owners": [
+                    "bedroom_1",
+                    "kitchen_1"
+                ],
+                "thickness_inches": 4.5,
+                "segment_id": "wall_17_segment_1"
+            },
+            {
+                "wall_id": "wall_18",
+                "wall_type": "interior",
+                "orientation": "vertical",
+                "coordinate": 144,
+                "start": 192,
+                "end": 216,
+                "length_inches": 24,
+                "owners": [
+                    "bedroom_1",
+                    "dining_1"
+                ],
+                "thickness_inches": 4.5,
+                "segment_id": "wall_18_segment_1"
+            },
+            {
+                "wall_id": "wall_19",
+                "wall_type": "interior",
+                "orientation": "vertical",
+                "coordinate": 144,
+                "start": 216,
+                "end": 254,
+                "length_inches": 38,
+                "owners": [
+                    "dining_1",
+                    "living_1"
+                ],
+                "thickness_inches": 4.5,
+                "segment_id": "wall_19_segment_1"
+            },
+            {
+                "wall_id": "wall_19",
+                "wall_type": "interior",
+                "orientation": "vertical",
+                "coordinate": 144,
+                "start": 286,
+                "end": 325,
+                "length_inches": 39,
+                "owners": [
+                    "dining_1",
+                    "living_1"
+                ],
+                "thickness_inches": 4.5,
+                "segment_id": "wall_19_segment_2"
+            },
+            {
+                "wall_id": "wall_20",
+                "wall_type": "interior",
+                "orientation": "vertical",
+                "coordinate": 144,
+                "start": 325,
+                "end": 375,
+                "length_inches": 50,
+                "owners": [
+                    "living_1",
+                    "master_1"
+                ],
+                "thickness_inches": 4.5,
+                "segment_id": "wall_20_segment_1"
+            },
+            {
+                "wall_id": "wall_20",
+                "wall_type": "interior",
+                "orientation": "vertical",
+                "coordinate": 144,
+                "start": 407,
+                "end": 457,
+                "length_inches": 50,
+                "owners": [
+                    "living_1",
+                    "master_1"
+                ],
+                "thickness_inches": 4.5,
+                "segment_id": "wall_20_segment_2"
+            },
+            {
+                "wall_id": "wall_21",
+                "wall_type": "exterior",
+                "orientation": "vertical",
+                "coordinate": 358,
+                "start": 96,
+                "end": 216,
+                "length_inches": 120,
+                "owners": [
+                    "EXTERIOR",
+                    "bedroom_1"
+                ],
+                "thickness_inches": 9.0,
+                "segment_id": "wall_21_segment_1"
+            },
+            {
+                "wall_id": "wall_22",
+                "wall_type": "exterior",
+                "orientation": "vertical",
+                "coordinate": 358,
+                "start": 216,
+                "end": 312,
+                "length_inches": 96,
+                "owners": [
+                    "EXTERIOR",
+                    "living_1"
+                ],
+                "thickness_inches": 9.0,
+                "segment_id": "wall_22_segment_1"
+            },
+            {
+                "wall_id": "wall_22",
+                "wall_type": "exterior",
+                "orientation": "vertical",
+                "coordinate": 358,
+                "start": 360,
+                "end": 457,
+                "length_inches": 97,
+                "owners": [
+                    "EXTERIOR",
+                    "living_1"
+                ],
+                "thickness_inches": 9.0,
+                "segment_id": "wall_22_segment_2"
+            }
+        ],
+        "doors": [
+            {
+                "door_id": "door_1",
+                "door_type": "internal",
+                "room_a": "bathroom_1",
+                "room_b": "master_1",
+                "orientation": "horizontal",
+                "coordinate": 325,
+                "opening_start": 9,
+                "opening_end": 39,
+                "start_point": {
+                    "x": 9,
+                    "y": 325
+                },
+                "end_point": {
+                    "x": 39,
+                    "y": 325
+                },
+                "width_inches": 30,
+                "width_ft": 2.5,
+                "wall_start": 0,
+                "wall_end": 48,
+                "swing_clearance_verified": false,
+                "unit": "inch"
+            },
+            {
+                "door_id": "door_2",
+                "door_type": "internal",
+                "room_a": "bathroom_2",
+                "room_b": "dining_1",
+                "orientation": "vertical",
+                "coordinate": 48,
+                "opening_start": 195,
+                "opening_end": 225,
+                "start_point": {
+                    "x": 48,
+                    "y": 195
+                },
+                "end_point": {
+                    "x": 48,
+                    "y": 225
+                },
+                "width_inches": 30,
+                "width_ft": 2.5,
+                "wall_start": 192,
+                "wall_end": 228,
+                "swing_clearance_verified": false,
+                "unit": "inch"
+            },
+            {
+                "door_id": "door_3",
+                "door_type": "internal",
+                "room_a": "bedroom_1",
+                "room_b": "living_1",
+                "orientation": "horizontal",
+                "coordinate": 216,
+                "opening_start": 235,
+                "opening_end": 267,
+                "start_point": {
+                    "x": 235,
+                    "y": 216
+                },
+                "end_point": {
+                    "x": 267,
+                    "y": 216
+                },
+                "width_inches": 32,
+                "width_ft": 2.6666666666666665,
+                "wall_start": 144,
+                "wall_end": 358,
+                "swing_clearance_verified": false,
+                "unit": "inch"
+            },
+            {
+                "door_id": "door_4",
+                "door_type": "internal",
+                "room_a": "dining_1",
+                "room_b": "kitchen_1",
+                "orientation": "horizontal",
+                "coordinate": 192,
+                "opening_start": 80,
+                "opening_end": 112,
+                "start_point": {
+                    "x": 80,
+                    "y": 192
+                },
+                "end_point": {
+                    "x": 112,
+                    "y": 192
+                },
+                "width_inches": 32,
+                "width_ft": 2.6666666666666665,
+                "wall_start": 48,
+                "wall_end": 144,
+                "swing_clearance_verified": false,
+                "unit": "inch"
+            },
+            {
+                "door_id": "door_5",
+                "door_type": "internal",
+                "room_a": "dining_1",
+                "room_b": "living_1",
+                "orientation": "vertical",
+                "coordinate": 144,
+                "opening_start": 254,
+                "opening_end": 286,
+                "start_point": {
+                    "x": 144,
+                    "y": 254
+                },
+                "end_point": {
+                    "x": 144,
+                    "y": 286
+                },
+                "width_inches": 32,
+                "width_ft": 2.6666666666666665,
+                "wall_start": 216,
+                "wall_end": 325,
+                "swing_clearance_verified": false,
+                "unit": "inch"
+            },
+            {
+                "door_id": "door_6",
+                "door_type": "internal",
+                "room_a": "living_1",
+                "room_b": "master_1",
+                "orientation": "vertical",
+                "coordinate": 144,
+                "opening_start": 375,
+                "opening_end": 407,
+                "start_point": {
+                    "x": 144,
+                    "y": 375
+                },
+                "end_point": {
+                    "x": 144,
+                    "y": 407
+                },
+                "width_inches": 32,
+                "width_ft": 2.6666666666666665,
+                "wall_start": 325,
+                "wall_end": 457,
+                "swing_clearance_verified": false,
+                "unit": "inch"
+            },
+            {
+                "door_id": "main_entrance",
+                "door_type": "main_entrance",
+                "room_a": "EXTERIOR",
+                "room_b": "living_1",
+                "orientation": "horizontal",
+                "coordinate": 457,
+                "opening_start": 233,
+                "opening_end": 269,
+                "start_point": {
+                    "x": 233,
+                    "y": 457
+                },
+                "end_point": {
+                    "x": 269,
+                    "y": 457
+                },
+                "width_inches": 36,
+                "width_ft": 3.0,
+                "wall_start": 144,
+                "wall_end": 358,
+                "swing_clearance_verified": false,
+                "unit": "inch",
+                "side": "front",
+                "outdoor_access_verified": false
+            }
+        ],
+        "windows": [
+            {
+                "window_id": "window_1",
+                "wall_id": "wall_22",
+                "room_id": "living_1",
+                "orientation": "vertical",
+                "coordinate": 358,
+                "opening_start": 312,
+                "opening_end": 360,
+                "width_inches": 48,
+                "candidate_only": true,
+                "ventilation_verified": false
+            },
+            {
+                "window_id": "window_2",
+                "wall_id": "wall_3",
+                "room_id": "bedroom_1",
+                "orientation": "horizontal",
+                "coordinate": 96,
+                "opening_start": 227,
+                "opening_end": 275,
+                "width_inches": 48,
+                "candidate_only": true,
+                "ventilation_verified": false
+            },
+            {
+                "window_id": "window_3",
+                "wall_id": "wall_9",
+                "room_id": "master_1",
+                "orientation": "horizontal",
+                "coordinate": 457,
+                "opening_start": 48,
+                "opening_end": 96,
+                "width_inches": 48,
+                "candidate_only": true,
+                "ventilation_verified": false
+            },
+            {
+                "window_id": "window_4",
+                "wall_id": "wall_11",
+                "room_id": "bathroom_2",
+                "orientation": "vertical",
+                "coordinate": 0,
+                "opening_start": 150,
+                "opening_end": 174,
+                "width_inches": 24,
+                "candidate_only": true,
+                "ventilation_verified": false
+            },
+            {
+                "window_id": "window_5",
+                "wall_id": "wall_12",
+                "room_id": "bathroom_1",
+                "orientation": "vertical",
+                "coordinate": 0,
+                "opening_start": 264,
+                "opening_end": 288,
+                "width_inches": 24,
+                "candidate_only": true,
+                "ventilation_verified": false
+            },
+            {
+                "window_id": "window_6",
+                "wall_id": "wall_2",
+                "room_id": "kitchen_1",
+                "orientation": "horizontal",
+                "coordinate": 96,
+                "opening_start": 78,
+                "opening_end": 114,
+                "width_inches": 36,
+                "candidate_only": true,
+                "ventilation_verified": false
+            }
+        ],
+        "openings_by_wall": {
+            "wall_7": [
+                {
+                    "opening_id": "door_1",
+                    "opening_type": "door",
+                    "start": 9,
+                    "end": 39
+                }
+            ],
+            "wall_15": [
+                {
+                    "opening_id": "door_2",
+                    "opening_type": "door",
+                    "start": 195,
+                    "end": 225
+                }
+            ],
+            "wall_5": [
+                {
+                    "opening_id": "door_3",
+                    "opening_type": "door",
+                    "start": 235,
+                    "end": 267
+                }
+            ],
+            "wall_4": [
+                {
+                    "opening_id": "door_4",
+                    "opening_type": "door",
+                    "start": 80,
+                    "end": 112
+                }
+            ],
+            "wall_19": [
+                {
+                    "opening_id": "door_5",
+                    "opening_type": "door",
+                    "start": 254,
+                    "end": 286
+                }
+            ],
+            "wall_20": [
+                {
+                    "opening_id": "door_6",
+                    "opening_type": "door",
+                    "start": 375,
+                    "end": 407
+                }
+            ],
+            "wall_10": [
+                {
+                    "opening_id": "main_entrance",
+                    "opening_type": "door",
+                    "start": 233,
+                    "end": 269
+                }
+            ],
+            "wall_22": [
+                {
+                    "opening_id": "window_1",
+                    "opening_type": "window",
+                    "start": 312,
+                    "end": 360
+                }
+            ],
+            "wall_3": [
+                {
+                    "opening_id": "window_2",
+                    "opening_type": "window",
+                    "start": 227,
+                    "end": 275
+                }
+            ],
+            "wall_9": [
+                {
+                    "opening_id": "window_3",
+                    "opening_type": "window",
+                    "start": 48,
+                    "end": 96
+                }
+            ],
+            "wall_11": [
+                {
+                    "opening_id": "window_4",
+                    "opening_type": "window",
+                    "start": 150,
+                    "end": 174
+                }
+            ],
+            "wall_12": [
+                {
+                    "opening_id": "window_5",
+                    "opening_type": "window",
+                    "start": 264,
+                    "end": 288
+                }
+            ],
+            "wall_2": [
+                {
+                    "opening_id": "window_6",
+                    "opening_type": "window",
+                    "start": 78,
+                    "end": 114
+                }
+            ]
+        },
+        "summary": {
+            "wall_count": 22,
+            "interior_wall_count": 12,
+            "exterior_wall_count": 10,
+            "wall_segment_count": 35,
+            "door_count": 7,
+            "window_candidate_count": 6
+        },
+        "verification": {
+            "success": true,
+            "errors": [],
+            "wall_coverage_verified": true,
+            "opening_consistency_verified": true,
+            "wall_thickness_clearance_verified": false,
+            "structural_safety_verified": false
+        },
+        "warnings": [
+            "door_2: only 3 inches of wall remains near a junction. Physical clearance requires review."
+        ],
+        "architectural_usability_verified": false
+    },
+    "verification": {
+        "version": "1.0",
+        "success": true,
+        "verification_performed": true,
+        "all_supported_hard_geometry_verified": true,
+        "total_verification_layers": 10,
+        "passed_verification_layers": 10,
+        "failed_verification_layers": [],
+        "layer_results": {
+            "original_requirements_preserved": true,
+            "fundamental_geometry": true,
+            "directional_geometry": true,
+            "mandatory_connectivity": true,
+            "connectivity_coverage": true,
+            "distance_geometry": true,
+            "near": true,
+            "far_from": true,
+            "between": true,
+            "ordered_sequence": true
+        },
+        "requirement_counts": {
+            "hard": {
+                "near": 0,
+                "far_from": 0,
+                "between": 0,
+                "ordered_sequence": 0
+            },
+            "soft": {
+                "near": 1,
+                "far_from": 0,
+                "between": 0,
+                "ordered_sequence": 0
+            },
+            "total_hard": 0,
+            "total_soft": 1,
+            "total_advanced": 1
+        },
+        "soft_optimization_implemented": false,
+        "doors_verified": false,
+        "circulation_verified": false,
+        "complete_architectural_usability_verified": false,
+        "reports": {
+            "connectivity": {
+                "version": "1.0",
+                "stage": "combined_connectivity_verification",
+                "success": true,
+                "verification_performed": true,
+                "solver_status": "OPTIMAL",
+                "total_rooms": 7,
+                "geometry_verified": true,
+                "fundamental_verified": true,
+                "directional_verified": true,
+                "mandatory_connectivity_verified": true,
+                "constraint_coverage_verified": true,
+                "soft_connectivity_evaluated": true,
+                "implemented_mandatory_requirements_verified": true,
+                "all_hard_spatial_relationships_verified": true,
+                "all_mandatory_requirements_verified": false,
+                "mandatory_connectivity_satisfaction": 100.0,
+                "soft_connectivity_satisfaction": 100.0,
+                "weighted_soft_connectivity_satisfaction": 100.0,
+                "all_soft_connectivity_preferences_satisfied": true,
+                "unique_mandatory_contacts": 1,
+                "verified_unique_mandatory_contacts": 1,
+                "direct_access_geometry_ready": 1,
+                "door_requirements_pending": 1,
+                "doors_verified": false,
+                "circulation_verified": false,
+                "mathematical_encoding_independently_verified": false,
+                "layer_summary": {
+                    "success": true,
+                    "mandatory_requirements_satisfied": true,
+                    "total_mandatory_layers": 4,
+                    "passed_mandatory_layers": [
+                        "fundamental_geometry",
+                        "directional_geometry",
+                        "mandatory_connectivity",
+                        "constraint_coverage"
+                    ],
+                    "failed_mandatory_layers": [],
+                    "failed_optional_evaluations": [],
+                    "mandatory_layer_satisfaction_percentage": 100.0,
+                    "layers": {
+                        "fundamental_geometry": {
+                            "mandatory": true,
+                            "success": true
+                        },
+                        "directional_geometry": {
+                            "mandatory": true,
+                            "success": true
+                        },
+                        "mandatory_connectivity": {
+                            "mandatory": true,
+                            "success": true
+                        },
+                        "constraint_coverage": {
+                            "mandatory": true,
+                            "success": true
+                        },
+                        "soft_connectivity": {
+                            "mandatory": false,
+                            "success": true,
+                            "all_preferences_satisfied": true,
+                            "weighted_satisfaction_percentage": 100.0
+                        }
+                    }
+                },
+                "pending_requirements": {
+                    "deferred_hard_advanced_relationships": 0,
+                    "deferred_soft_advanced_relationships": 1,
+                    "deferred_hard_details": [],
+                    "deferred_soft_details": [
+                        {
+                            "type": "near",
+                            "source": "dining_1",
+                            "target": "kitchen_1",
+                            "priority": "soft",
+                            "weight": 5
+                        }
+                    ],
+                    "pending_semantic_door_requirements": 1,
+                    "soft_connectivity_preferences": 0,
+                    "soft_optimization_pending": true,
+                    "door_planning_implemented": false,
+                    "circulation_verification_implemented": false,
+                    "advanced_spatial_constraints_implemented": false
+                },
+                "fundamental_report": {
+                    "version": "1.0",
+                    "success": true,
+                    "geometry_valid": true,
+                    "constraint_coverage_valid": true,
+                    "total_geometry_checks": 5,
+                    "passed_geometry_checks": 5,
+                    "failed_geometry_checks": [],
+                    "total_coverage_checks": 8,
+                    "passed_coverage_checks": 8,
+                    "failed_checks": [],
+                    "check_results": {
+                        "plot_containment": true,
+                        "mandatory_areas": true,
+                        "practical_dimensions": true,
+                        "global_non_overlap": true,
+                        "spatial_separation": true
+                    },
+                    "violation_count": 0,
+                    "violations": [],
+                    "coverage": {
+                        "success": true,
+                        "total_checks": 8,
+                        "passed_checks": 8,
+                        "failed_checks": [],
+                        "checks": {
+                            "plot_boundaries": true,
+                            "mandatory_areas": true,
+                            "practical_dimensions": true,
+                            "global_non_overlap": true,
+                            "spatial_zones": true,
+                            "building_footprint": true,
+                            "indoor_containment": true,
+                            "outdoor_exclusion": true
+                        }
+                    },
+                    "reports": {
+                        "plot_containment": {
+                            "success": true,
+                            "checked_rooms": 7,
+                            "violation_count": 0,
+                            "violations": [],
+                            "unit": "inch"
+                        },
+                        "mandatory_areas": {
+                            "success": true,
+                            "checked_rooms": 7,
+                            "violation_count": 0,
+                            "violations": [],
+                            "rooms": [
+                                {
+                                    "room_id": "living_1",
+                                    "width_ft": 17.833333333333332,
+                                    "length_ft": 20.083333333333332,
+                                    "area_sqft": 358.15277777777777
+                                },
+                                {
+                                    "room_id": "master_1",
+                                    "width_ft": 12.0,
+                                    "length_ft": 11.0,
+                                    "area_sqft": 132.0
+                                },
+                                {
+                                    "room_id": "bedroom_1",
+                                    "width_ft": 17.833333333333332,
+                                    "length_ft": 10.0,
+                                    "area_sqft": 178.33333333333334
+                                },
+                                {
+                                    "room_id": "bathroom_1",
+                                    "width_ft": 4.0,
+                                    "length_ft": 8.083333333333334,
+                                    "area_sqft": 32.333333333333336
+                                },
+                                {
+                                    "room_id": "bathroom_2",
+                                    "width_ft": 4.0,
+                                    "length_ft": 11.0,
+                                    "area_sqft": 44.0
+                                },
+                                {
+                                    "room_id": "kitchen_1",
+                                    "width_ft": 8.0,
+                                    "length_ft": 8.0,
+                                    "area_sqft": 64.0
+                                },
+                                {
+                                    "room_id": "dining_1",
+                                    "width_ft": 8.0,
+                                    "length_ft": 11.083333333333334,
+                                    "area_sqft": 88.66666666666667
+                                }
+                            ]
+                        },
+                        "practical_dimensions": {
+                            "success": true,
+                            "checked_rooms": 7,
+                            "violation_count": 0,
+                            "violations": [],
+                            "rooms": [
+                                {
+                                    "room_id": "living_1",
+                                    "room_type": "LivingRoom",
+                                    "width_ft": 17.833333333333332,
+                                    "length_ft": 20.083333333333332,
+                                    "area_sqft": 358.15277777777777,
+                                    "min_width_ft": 10.0,
+                                    "max_width_ft": 24.0,
+                                    "min_length_ft": 12.0,
+                                    "max_length_ft": 28.0,
+                                    "overridden_axes": [],
+                                    "constraints_applied": true,
+                                    "success": true
+                                },
+                                {
+                                    "room_id": "master_1",
+                                    "room_type": "MasterRoom",
+                                    "width_ft": 12.0,
+                                    "length_ft": 11.0,
+                                    "area_sqft": 132.0,
+                                    "min_width_ft": 10.0,
+                                    "max_width_ft": 20.0,
+                                    "min_length_ft": 11.0,
+                                    "max_length_ft": 22.0,
+                                    "overridden_axes": [],
+                                    "constraints_applied": true,
+                                    "success": true
+                                },
+                                {
+                                    "room_id": "bedroom_1",
+                                    "room_type": "CommonRoom",
+                                    "width_ft": 17.833333333333332,
+                                    "length_ft": 10.0,
+                                    "area_sqft": 178.33333333333334,
+                                    "min_width_ft": 9.0,
+                                    "max_width_ft": 18.0,
+                                    "min_length_ft": 10.0,
+                                    "max_length_ft": 20.0,
+                                    "overridden_axes": [],
+                                    "constraints_applied": true,
+                                    "success": true
+                                },
+                                {
+                                    "room_id": "bathroom_1",
+                                    "room_type": "Bathroom",
+                                    "width_ft": 4.0,
+                                    "length_ft": 8.083333333333334,
+                                    "area_sqft": 32.333333333333336,
+                                    "min_width_ft": 4.0,
+                                    "max_width_ft": 10.0,
+                                    "min_length_ft": 5.0,
+                                    "max_length_ft": 12.0,
+                                    "overridden_axes": [],
+                                    "constraints_applied": true,
+                                    "success": true
+                                },
+                                {
+                                    "room_id": "bathroom_2",
+                                    "room_type": "Bathroom",
+                                    "width_ft": 4.0,
+                                    "length_ft": 11.0,
+                                    "area_sqft": 44.0,
+                                    "min_width_ft": 4.0,
+                                    "max_width_ft": 10.0,
+                                    "min_length_ft": 5.0,
+                                    "max_length_ft": 12.0,
+                                    "overridden_axes": [],
+                                    "constraints_applied": true,
+                                    "success": true
+                                },
+                                {
+                                    "room_id": "kitchen_1",
+                                    "room_type": "Kitchen",
+                                    "width_ft": 8.0,
+                                    "length_ft": 8.0,
+                                    "area_sqft": 64.0,
+                                    "min_width_ft": 7.0,
+                                    "max_width_ft": 16.0,
+                                    "min_length_ft": 8.0,
+                                    "max_length_ft": 18.0,
+                                    "overridden_axes": [],
+                                    "constraints_applied": true,
+                                    "success": true
+                                },
+                                {
+                                    "room_id": "dining_1",
+                                    "room_type": "DiningRoom",
+                                    "width_ft": 8.0,
+                                    "length_ft": 11.083333333333334,
+                                    "area_sqft": 88.66666666666667,
+                                    "min_width_ft": 8.0,
+                                    "max_width_ft": 18.0,
+                                    "min_length_ft": 9.0,
+                                    "max_length_ft": 20.0,
+                                    "overridden_axes": [],
+                                    "constraints_applied": true,
+                                    "success": true
+                                }
+                            ],
+                            "unit": "inch"
+                        },
+                        "global_non_overlap": {
+                            "success": true,
+                            "geometry_non_overlapping": true,
+                            "constraint_applied": true,
+                            "checked_rooms": 7,
+                            "checked_pairs": 21,
+                            "violation_count": 0,
+                            "violations": [],
+                            "total_pairwise_overlap_area": 0,
+                            "total_pairwise_overlap_area_sqft": 0.0,
+                            "rectangles": [
+                                {
+                                    "room_id": "living_1",
+                                    "room_type": "LivingRoom",
+                                    "is_outdoor_space": false,
+                                    "x": 144,
+                                    "y": 216,
+                                    "width": 214,
+                                    "length": 241,
+                                    "x_end": 358,
+                                    "y_end": 457,
+                                    "area": 51574,
+                                    "unit": "inch"
+                                },
+                                {
+                                    "room_id": "master_1",
+                                    "room_type": "MasterRoom",
+                                    "is_outdoor_space": false,
+                                    "x": 0,
+                                    "y": 325,
+                                    "width": 144,
+                                    "length": 132,
+                                    "x_end": 144,
+                                    "y_end": 457,
+                                    "area": 19008,
+                                    "unit": "inch"
+                                },
+                                {
+                                    "room_id": "bedroom_1",
+                                    "room_type": "CommonRoom",
+                                    "is_outdoor_space": false,
+                                    "x": 144,
+                                    "y": 96,
+                                    "width": 214,
+                                    "length": 120,
+                                    "x_end": 358,
+                                    "y_end": 216,
+                                    "area": 25680,
+                                    "unit": "inch"
+                                },
+                                {
+                                    "room_id": "bathroom_1",
+                                    "room_type": "Bathroom",
+                                    "is_outdoor_space": false,
+                                    "x": 0,
+                                    "y": 228,
+                                    "width": 48,
+                                    "length": 97,
+                                    "x_end": 48,
+                                    "y_end": 325,
+                                    "area": 4656,
+                                    "unit": "inch"
+                                },
+                                {
+                                    "room_id": "bathroom_2",
+                                    "room_type": "Bathroom",
+                                    "is_outdoor_space": false,
+                                    "x": 0,
+                                    "y": 96,
+                                    "width": 48,
+                                    "length": 132,
+                                    "x_end": 48,
+                                    "y_end": 228,
+                                    "area": 6336,
+                                    "unit": "inch"
+                                },
+                                {
+                                    "room_id": "kitchen_1",
+                                    "room_type": "Kitchen",
+                                    "is_outdoor_space": false,
+                                    "x": 48,
+                                    "y": 96,
+                                    "width": 96,
+                                    "length": 96,
+                                    "x_end": 144,
+                                    "y_end": 192,
+                                    "area": 9216,
+                                    "unit": "inch"
+                                },
+                                {
+                                    "room_id": "dining_1",
+                                    "room_type": "DiningRoom",
+                                    "is_outdoor_space": false,
+                                    "x": 48,
+                                    "y": 192,
+                                    "width": 96,
+                                    "length": 133,
+                                    "x_end": 144,
+                                    "y_end": 325,
+                                    "area": 12768,
+                                    "unit": "inch"
+                                }
+                            ],
+                            "unit": "inch"
+                        },
+                        "spatial_separation": {
+                            "success": true,
+                            "geometry_valid": true,
+                            "building_valid": true,
+                            "checked_indoor_rooms": 7,
+                            "checked_outdoor_rooms": 0,
+                            "checked_rooms": 7,
+                            "indoor_constraint_coverage": true,
+                            "outdoor_constraint_coverage": true,
+                            "violation_count": 0,
+                            "violations": [],
+                            "indoor_results": [
+                                {
+                                    "room_id": "living_1",
+                                    "contained": true,
+                                    "area_sqft": 358.15277777777777,
+                                    "violations": []
+                                },
+                                {
+                                    "room_id": "master_1",
+                                    "contained": true,
+                                    "area_sqft": 132.0,
+                                    "violations": []
+                                },
+                                {
+                                    "room_id": "bedroom_1",
+                                    "contained": true,
+                                    "area_sqft": 178.33333333333334,
+                                    "violations": []
+                                },
+                                {
+                                    "room_id": "bathroom_1",
+                                    "contained": true,
+                                    "area_sqft": 32.333333333333336,
+                                    "violations": []
+                                },
+                                {
+                                    "room_id": "bathroom_2",
+                                    "contained": true,
+                                    "area_sqft": 44.0,
+                                    "violations": []
+                                },
+                                {
+                                    "room_id": "kitchen_1",
+                                    "contained": true,
+                                    "area_sqft": 64.0,
+                                    "violations": []
+                                },
+                                {
+                                    "room_id": "dining_1",
+                                    "contained": true,
+                                    "area_sqft": 88.66666666666667,
+                                    "violations": []
+                                }
+                            ],
+                            "outdoor_results": [],
+                            "building_area_sqft": 897.4861111111111,
+                            "indoor_area_sqft": 897.4861111111111,
+                            "outdoor_area_sqft": 0.0,
+                            "unallocated_building_area_sqft": 0.0,
+                            "total_outdoor_overlap_area_sqft": 0.0,
+                            "plot_area_sqft": 1200.0,
+                            "unallocated_plot_area_sqft": 302.5138888888889
+                        }
+                    },
+                    "solver_status": "OPTIMAL",
+                    "model_stage": "fundamental_geometry",
+                    "total_rooms": 7,
+                    "indoor_rooms": 7,
+                    "outdoor_rooms": 0,
+                    "area_summary": {
+                        "plot_area_sqft": 1200.0,
+                        "building_area_sqft": 897.4861111111111,
+                        "indoor_area_sqft": 897.4861111111111,
+                        "outdoor_area_sqft": 0.0,
+                        "allocated_plot_area_sqft": 897.4861111111111,
+                        "unallocated_building_area_sqft": 0.0,
+                        "unallocated_plot_area_sqft": 302.5138888888889,
+                        "building_utilization_percent": 100.0,
+                        "plot_utilization_percent": 74.79050925925925,
+                        "outdoor_overlap_area_sqft": 0.0,
+                        "unit": "sqft"
+                    },
+                    "area_summary_verified": true,
+                    "warnings": [
+                        "dining_1: DiningRoom has only 62 dataset instances."
+                    ]
+                },
+                "directional_report": {
+                    "version": "1.0",
+                    "success": true,
+                    "scope": "directional_relationships",
+                    "total_rooms": 7,
+                    "total_evaluated_relationships": 4,
+                    "total_deferred_relationships": 1,
+                    "total_input_relationships": 5,
+                    "all_hard_directional_satisfied": true,
+                    "all_soft_directional_satisfied": true,
+                    "all_relationships_evaluated": false,
+                    "hard_violation_count": 0,
+                    "soft_violation_count": 0,
+                    "hard_summary": {
+                        "total": 4,
+                        "satisfied": 4,
+                        "violated": 0,
+                        "all_satisfied": true,
+                        "satisfaction_percentage": 100.0,
+                        "total_violation_distance": 0,
+                        "total_violation_distance_ft": 0.0,
+                        "maximum_violation_distance": 0,
+                        "unit": "inch"
+                    },
+                    "soft_summary": {
+                        "total": 0,
+                        "satisfied": 0,
+                        "violated": 0,
+                        "all_satisfied": true,
+                        "satisfaction_percentage": 100.0,
+                        "total_violation_distance": 0,
+                        "total_violation_distance_ft": 0.0,
+                        "maximum_violation_distance": 0,
+                        "unit": "inch"
+                    },
+                    "weighted_soft_summary": {
+                        "total_weight": 0,
+                        "satisfied_weight": 0,
+                        "violated_weight": 0,
+                        "weighted_satisfaction_percentage": 100.0,
+                        "weighted_violation_distance": 0.0,
+                        "weighted_violation_distance_ft": 0.0,
+                        "unit": "inch"
+                    },
+                    "category_reports": {
+                        "horizontal": {
+                            "hard": {
+                                "total": 0,
+                                "satisfied": 0,
+                                "violated": 0,
+                                "all_satisfied": true,
+                                "satisfaction_percentage": 100.0,
+                                "total_violation_distance": 0,
+                                "total_violation_distance_ft": 0.0,
+                                "maximum_violation_distance": 0,
+                                "unit": "inch"
+                            },
+                            "soft": {
+                                "total": 0,
+                                "satisfied": 0,
+                                "violated": 0,
+                                "all_satisfied": true,
+                                "satisfaction_percentage": 100.0,
+                                "total_violation_distance": 0,
+                                "total_violation_distance_ft": 0.0,
+                                "maximum_violation_distance": 0,
+                                "unit": "inch"
+                            }
+                        },
+                        "vertical": {
+                            "hard": {
+                                "total": 0,
+                                "satisfied": 0,
+                                "violated": 0,
+                                "all_satisfied": true,
+                                "satisfaction_percentage": 100.0,
+                                "total_violation_distance": 0,
+                                "total_violation_distance_ft": 0.0,
+                                "maximum_violation_distance": 0,
+                                "unit": "inch"
+                            },
+                            "soft": {
+                                "total": 0,
+                                "satisfied": 0,
+                                "violated": 0,
+                                "all_satisfied": true,
+                                "satisfaction_percentage": 100.0,
+                                "total_violation_distance": 0,
+                                "total_violation_distance_ft": 0.0,
+                                "maximum_violation_distance": 0,
+                                "unit": "inch"
+                            }
+                        },
+                        "regional": {
+                            "hard": {
+                                "total": 4,
+                                "satisfied": 4,
+                                "violated": 0,
+                                "all_satisfied": true,
+                                "satisfaction_percentage": 100.0,
+                                "total_violation_distance": 0,
+                                "total_violation_distance_ft": 0.0,
+                                "maximum_violation_distance": 0,
+                                "unit": "inch"
+                            },
+                            "soft": {
+                                "total": 0,
+                                "satisfied": 0,
+                                "violated": 0,
+                                "all_satisfied": true,
+                                "satisfaction_percentage": 100.0,
+                                "total_violation_distance": 0,
+                                "total_violation_distance_ft": 0.0,
+                                "maximum_violation_distance": 0,
+                                "unit": "inch"
+                            }
+                        },
+                        "central": {
+                            "hard": {
+                                "total": 0,
+                                "satisfied": 0,
+                                "violated": 0,
+                                "all_satisfied": true,
+                                "satisfaction_percentage": 100.0,
+                                "total_violation_distance": 0,
+                                "total_violation_distance_ft": 0.0,
+                                "maximum_violation_distance": 0,
+                                "unit": "inch"
+                            },
+                            "soft": {
+                                "total": 0,
+                                "satisfied": 0,
+                                "violated": 0,
+                                "all_satisfied": true,
+                                "satisfaction_percentage": 100.0,
+                                "total_violation_distance": 0,
+                                "total_violation_distance_ft": 0.0,
+                                "maximum_violation_distance": 0,
+                                "unit": "inch"
+                            }
+                        }
+                    },
+                    "hard_violations": [],
+                    "soft_violations": [],
+                    "evaluations": {
+                        "hard": [
+                            {
+                                "category": "regional",
+                                "type": "located_in",
+                                "source": "living_1",
+                                "target": null,
+                                "location": "front",
+                                "priority": "hard",
+                                "weight": null,
+                                "satisfied": true,
+                                "violation_distance": 0.0,
+                                "violation_distance_ft": 0.0,
+                                "relationship": {
+                                    "type": "located_in",
+                                    "source": "living_1",
+                                    "location": "front",
+                                    "priority": "hard",
+                                    "weight": null
+                                },
+                                "evaluation": {
+                                    "type": "located_in",
+                                    "location": "front",
+                                    "satisfied": true,
+                                    "reference_frame": "plot",
+                                    "placement_mode": "room_center",
+                                    "horizontal": {
+                                        "region": null,
+                                        "satisfied": true,
+                                        "violation_scaled6": 0,
+                                        "violation_distance": 0.0,
+                                        "unit": "inch"
+                                    },
+                                    "vertical": {
+                                        "region": "front",
+                                        "satisfied": true,
+                                        "center": 336.5,
+                                        "allowed_minimum": 320.0,
+                                        "allowed_maximum": 480.0,
+                                        "violation_scaled6": 0,
+                                        "violation_distance": 0.0,
+                                        "unit": "inch"
+                                    },
+                                    "violation_distance": 0.0,
+                                    "violation_distance_ft": 0.0,
+                                    "room_geometry": {
+                                        "x": 144,
+                                        "y": 216,
+                                        "width": 214,
+                                        "length": 241,
+                                        "x_end": 358,
+                                        "y_end": 457,
+                                        "center_x2": 502,
+                                        "center_y2": 673,
+                                        "unit": "inch"
+                                    },
+                                    "unit": "inch"
+                                },
+                                "unit": "inch"
+                            },
+                            {
+                                "category": "regional",
+                                "type": "located_in",
+                                "source": "master_1",
+                                "target": null,
+                                "location": "left",
+                                "priority": "hard",
+                                "weight": null,
+                                "satisfied": true,
+                                "violation_distance": 0.0,
+                                "violation_distance_ft": 0.0,
+                                "relationship": {
+                                    "type": "located_in",
+                                    "source": "master_1",
+                                    "location": "left",
+                                    "priority": "hard",
+                                    "weight": null
+                                },
+                                "evaluation": {
+                                    "type": "located_in",
+                                    "location": "left",
+                                    "satisfied": true,
+                                    "reference_frame": "plot",
+                                    "placement_mode": "room_center",
+                                    "horizontal": {
+                                        "region": "left",
+                                        "satisfied": true,
+                                        "center": 72.0,
+                                        "allowed_minimum": 0.0,
+                                        "allowed_maximum": 120.0,
+                                        "violation_scaled6": 0,
+                                        "violation_distance": 0.0,
+                                        "unit": "inch"
+                                    },
+                                    "vertical": {
+                                        "region": null,
+                                        "satisfied": true,
+                                        "violation_scaled6": 0,
+                                        "violation_distance": 0.0,
+                                        "unit": "inch"
+                                    },
+                                    "violation_distance": 0.0,
+                                    "violation_distance_ft": 0.0,
+                                    "room_geometry": {
+                                        "x": 0,
+                                        "y": 325,
+                                        "width": 144,
+                                        "length": 132,
+                                        "x_end": 144,
+                                        "y_end": 457,
+                                        "center_x2": 144,
+                                        "center_y2": 782,
+                                        "unit": "inch"
+                                    },
+                                    "unit": "inch"
+                                },
+                                "unit": "inch"
+                            },
+                            {
+                                "category": "regional",
+                                "type": "located_in",
+                                "source": "bedroom_1",
+                                "target": null,
+                                "location": "right",
+                                "priority": "hard",
+                                "weight": null,
+                                "satisfied": true,
+                                "violation_distance": 0.0,
+                                "violation_distance_ft": 0.0,
+                                "relationship": {
+                                    "type": "located_in",
+                                    "source": "bedroom_1",
+                                    "location": "right",
+                                    "priority": "hard",
+                                    "weight": null
+                                },
+                                "evaluation": {
+                                    "type": "located_in",
+                                    "location": "right",
+                                    "satisfied": true,
+                                    "reference_frame": "plot",
+                                    "placement_mode": "room_center",
+                                    "horizontal": {
+                                        "region": "right",
+                                        "satisfied": true,
+                                        "center": 251.0,
+                                        "allowed_minimum": 240.0,
+                                        "allowed_maximum": 360.0,
+                                        "violation_scaled6": 0,
+                                        "violation_distance": 0.0,
+                                        "unit": "inch"
+                                    },
+                                    "vertical": {
+                                        "region": null,
+                                        "satisfied": true,
+                                        "violation_scaled6": 0,
+                                        "violation_distance": 0.0,
+                                        "unit": "inch"
+                                    },
+                                    "violation_distance": 0.0,
+                                    "violation_distance_ft": 0.0,
+                                    "room_geometry": {
+                                        "x": 144,
+                                        "y": 96,
+                                        "width": 214,
+                                        "length": 120,
+                                        "x_end": 358,
+                                        "y_end": 216,
+                                        "center_x2": 502,
+                                        "center_y2": 312,
+                                        "unit": "inch"
+                                    },
+                                    "unit": "inch"
+                                },
+                                "unit": "inch"
+                            },
+                            {
+                                "category": "regional",
+                                "type": "located_in",
+                                "source": "kitchen_1",
+                                "target": null,
+                                "location": "rear",
+                                "priority": "hard",
+                                "weight": null,
+                                "satisfied": true,
+                                "violation_distance": 0.0,
+                                "violation_distance_ft": 0.0,
+                                "relationship": {
+                                    "type": "located_in",
+                                    "source": "kitchen_1",
+                                    "location": "rear",
+                                    "priority": "hard",
+                                    "weight": null
+                                },
+                                "evaluation": {
+                                    "type": "located_in",
+                                    "location": "rear",
+                                    "satisfied": true,
+                                    "reference_frame": "plot",
+                                    "placement_mode": "room_center",
+                                    "horizontal": {
+                                        "region": null,
+                                        "satisfied": true,
+                                        "violation_scaled6": 0,
+                                        "violation_distance": 0.0,
+                                        "unit": "inch"
+                                    },
+                                    "vertical": {
+                                        "region": "rear",
+                                        "satisfied": true,
+                                        "center": 144.0,
+                                        "allowed_minimum": 0.0,
+                                        "allowed_maximum": 160.0,
+                                        "violation_scaled6": 0,
+                                        "violation_distance": 0.0,
+                                        "unit": "inch"
+                                    },
+                                    "violation_distance": 0.0,
+                                    "violation_distance_ft": 0.0,
+                                    "room_geometry": {
+                                        "x": 48,
+                                        "y": 96,
+                                        "width": 96,
+                                        "length": 96,
+                                        "x_end": 144,
+                                        "y_end": 192,
+                                        "center_x2": 192,
+                                        "center_y2": 288,
+                                        "unit": "inch"
+                                    },
+                                    "unit": "inch"
+                                },
+                                "unit": "inch"
+                            }
+                        ],
+                        "soft": []
+                    },
+                    "deferred_relationships": {
+                        "hard": [],
+                        "soft": [
+                            {
+                                "type": "near",
+                                "source": "dining_1",
+                                "target": "kitchen_1",
+                                "priority": "soft",
+                                "weight": 5
+                            }
+                        ]
+                    },
+                    "unit": "inch",
+                    "solver_status": "OPTIMAL",
+                    "geometry_source": "cp_sat_solution",
+                    "solution_available": true,
+                    "solved_geometry": {
+                        "version": "1.0",
+                        "solver_status": "OPTIMAL",
+                        "total_rooms": 7,
+                        "plot": {
+                            "width": 360,
+                            "length": 480
+                        },
+                        "rectangles": {
+                            "living_1": {
+                                "x": 144,
+                                "y": 216,
+                                "width": 214,
+                                "length": 241
+                            },
+                            "master_1": {
+                                "x": 0,
+                                "y": 325,
+                                "width": 144,
+                                "length": 132
+                            },
+                            "bedroom_1": {
+                                "x": 144,
+                                "y": 96,
+                                "width": 214,
+                                "length": 120
+                            },
+                            "bathroom_1": {
+                                "x": 0,
+                                "y": 228,
+                                "width": 48,
+                                "length": 97
+                            },
+                            "bathroom_2": {
+                                "x": 0,
+                                "y": 96,
+                                "width": 48,
+                                "length": 132
+                            },
+                            "kitchen_1": {
+                                "x": 48,
+                                "y": 96,
+                                "width": 96,
+                                "length": 96
+                            },
+                            "dining_1": {
+                                "x": 48,
+                                "y": 192,
+                                "width": 96,
+                                "length": 133
+                            }
+                        },
+                        "building": {
+                            "x": 0,
+                            "y": 96,
+                            "width": 358,
+                            "length": 361
+                        },
+                        "unit": "inch"
+                    }
+                },
+                "mandatory_connectivity_report": {
+                    "version": "1.0",
+                    "success": true,
+                    "verification_performed": true,
+                    "mandatory_geometry_satisfied": true,
+                    "total_mandatory_requirements": 1,
+                    "passed_mandatory_requirements": 1,
+                    "failed_mandatory_requirements": 0,
+                    "mandatory_satisfaction_percentage": 100.0,
+                    "unique_geometric_contacts": 1,
+                    "verified_unique_contacts": 1,
+                    "failed_unique_contacts": 0,
+                    "category_summary": {
+                        "adjacency": {
+                            "total": 0,
+                            "passed": 0,
+                            "failed": 0,
+                            "satisfaction_percentage": 100.0
+                        },
+                        "connection": {
+                            "total": 0,
+                            "passed": 0,
+                            "failed": 0,
+                            "satisfaction_percentage": 100.0
+                        },
+                        "access": {
+                            "total": 0,
+                            "passed": 0,
+                            "failed": 0,
+                            "satisfaction_percentage": 100.0
+                        },
+                        "attachment": {
+                            "total": 1,
+                            "passed": 1,
+                            "failed": 0,
+                            "satisfaction_percentage": 100.0
+                        }
+                    },
+                    "spatial_counts": {
+                        "indoor_indoor": 1,
+                        "indoor_outdoor": 0,
+                        "outdoor_outdoor": 0
+                    },
+                    "direct_access_requirements": 1,
+                    "direct_access_geometry_ready": 1,
+                    "direct_access_geometry_not_ready": 0,
+                    "door_requirements_pending": 1,
+                    "constraint_coverage_verified": false,
+                    "doors_verified": false,
+                    "violation_count": 0,
+                    "violations": [],
+                    "reports": [
+                        {
+                            "version": "1.0",
+                            "success": true,
+                            "geometry_satisfied": true,
+                            "source": "bathroom_1",
+                            "target": "master_1",
+                            "relationship_type": "attachment",
+                            "priority": "hard",
+                            "contact_id": null,
+                            "connectivity_type": "indoor_indoor",
+                            "source_zone": "indoor",
+                            "target_zone": "indoor",
+                            "minimum_required": 36,
+                            "allowed_sides": [
+                                "left",
+                                "right",
+                                "front",
+                                "rear"
+                            ],
+                            "requires_shared_boundary": true,
+                            "shared_boundary_satisfied": true,
+                            "matching_boundary_count": 1,
+                            "matching_boundaries": [
+                                {
+                                    "source_side": "front",
+                                    "target_side": "rear",
+                                    "orientation": "horizontal",
+                                    "coordinate": 325,
+                                    "start_point": {
+                                        "x": 0,
+                                        "y": 325
+                                    },
+                                    "end_point": {
+                                        "x": 48,
+                                        "y": 325
+                                    },
+                                    "shared_length": 48,
+                                    "shared_length_ft": 4.0,
+                                    "minimum_required": 36,
+                                    "meets_minimum": true,
+                                    "unit": "inch"
+                                }
+                            ],
+                            "requires_perimeter_contact": false,
+                            "perimeter_contact_satisfied": null,
+                            "requires_direct_access": true,
+                            "direct_access_geometry_ready": true,
+                            "door_planning_pending": true,
+                            "doors_verified": false,
+                            "violation_count": 0,
+                            "violations": [],
+                            "contact_report": {
+                                "success": true,
+                                "satisfied": true,
+                                "source_room_id": null,
+                                "target_room_id": null,
+                                "minimum_required": 36,
+                                "allowed_sides": [
+                                    "left",
+                                    "right",
+                                    "front",
+                                    "rear"
+                                ],
+                                "matching_boundary_count": 1,
+                                "matching_boundaries": [
+                                    {
+                                        "source_side": "front",
+                                        "target_side": "rear",
+                                        "orientation": "horizontal",
+                                        "coordinate": 325,
+                                        "start_point": {
+                                            "x": 0,
+                                            "y": 325
+                                        },
+                                        "end_point": {
+                                            "x": 48,
+                                            "y": 325
+                                        },
+                                        "shared_length": 48,
+                                        "shared_length_ft": 4.0,
+                                        "minimum_required": 36,
+                                        "meets_minimum": true,
+                                        "unit": "inch"
+                                    }
+                                ],
+                                "geometry": {
+                                    "version": "1.0",
+                                    "source_room_id": null,
+                                    "target_room_id": null,
+                                    "contact_type": "usable_boundary",
+                                    "has_interior_overlap": false,
+                                    "has_corner_contact": false,
+                                    "has_shared_boundary": true,
+                                    "has_usable_boundary": true,
+                                    "boundary_count": 1,
+                                    "valid_boundary_count": 1,
+                                    "maximum_shared_length": 48,
+                                    "maximum_shared_length_ft": 4.0,
+                                    "minimum_required": 36,
+                                    "boundaries": [
+                                        {
+                                            "source_side": "front",
+                                            "target_side": "rear",
+                                            "orientation": "horizontal",
+                                            "coordinate": 325,
+                                            "start_point": {
+                                                "x": 0,
+                                                "y": 325
+                                            },
+                                            "end_point": {
+                                                "x": 48,
+                                                "y": 325
+                                            },
+                                            "shared_length": 48,
+                                            "shared_length_ft": 4.0,
+                                            "minimum_required": 36,
+                                            "meets_minimum": true,
+                                            "unit": "inch"
+                                        }
+                                    ],
+                                    "valid_boundaries": [
+                                        {
+                                            "source_side": "front",
+                                            "target_side": "rear",
+                                            "orientation": "horizontal",
+                                            "coordinate": 325,
+                                            "start_point": {
+                                                "x": 0,
+                                                "y": 325
+                                            },
+                                            "end_point": {
+                                                "x": 48,
+                                                "y": 325
+                                            },
+                                            "shared_length": 48,
+                                            "shared_length_ft": 4.0,
+                                            "minimum_required": 36,
+                                            "meets_minimum": true,
+                                            "unit": "inch"
+                                        }
+                                    ],
+                                    "unit": "inch"
+                                },
+                                "unit": "inch"
+                            },
+                            "perimeter_report": null,
+                            "unit": "inch"
+                        }
+                    ],
+                    "unit": "inch",
+                    "solver_status": "OPTIMAL",
+                    "geometry_source": "cp_sat_solution"
+                },
+                "constraint_coverage_report": {
+                    "version": "1.0",
+                    "success": true,
+                    "verification_performed": true,
+                    "constraint_coverage_verified": true,
+                    "expected_mandatory_requirements": 1,
+                    "applied_mandatory_requirements": 1,
+                    "expected_unique_contacts": 1,
+                    "registered_geometric_contacts": 10,
+                    "all_layers_initialized": true,
+                    "missing_initialization_flags": [],
+                    "semantic_coverage_verified": true,
+                    "contact_references_verified": true,
+                    "mandatory_activation_coverage_verified": true,
+                    "invalid_applied_record_count": 0,
+                    "invalid_applied_records": [],
+                    "requirement_coverage": {
+                        "success": true,
+                        "expected_requirements": 1,
+                        "applied_requirements": 1,
+                        "missing_count": 0,
+                        "duplicate_count": 0,
+                        "unexpected_count": 0,
+                        "missing_requirements": [],
+                        "duplicate_requirements": [],
+                        "unexpected_requirements": []
+                    },
+                    "activation_coverage": {
+                        "success": true,
+                        "required_contacts": 1,
+                        "registered_activations": 1,
+                        "missing_activation_ids": [],
+                        "duplicate_activation_ids": [],
+                        "unexpected_activation_ids": [],
+                        "unreferenced_mandatory_contact_ids": []
+                    },
+                    "model_valid": true,
+                    "model_validation_error": "",
+                    "mathematical_encoding_independently_verified": false,
+                    "geometry_verified": false,
+                    "doors_verified": false,
+                    "record_reports": [
+                        {
+                            "success": true,
+                            "source": "bathroom_1",
+                            "target": "master_1",
+                            "relationship_type": "attachment",
+                            "contact_id": 1,
+                            "violation_count": 0,
+                            "violations": []
+                        }
+                    ]
+                },
+                "soft_connectivity_report": {
+                    "version": "1.0",
+                    "success": true,
+                    "evaluation_performed": true,
+                    "all_preferences_satisfied": true,
+                    "total_soft_requirements": 0,
+                    "satisfied_soft_requirements": 0,
+                    "unsatisfied_soft_requirements": 0,
+                    "satisfaction_percentage": 100.0,
+                    "total_weight": 0,
+                    "satisfied_weight": 0,
+                    "unsatisfied_weight": 0,
+                    "weighted_satisfaction_percentage": 100.0,
+                    "unique_geometric_contacts": 0,
+                    "satisfied_unique_contacts": 0,
+                    "unsatisfied_unique_contacts": 0,
+                    "category_summary": {
+                        "adjacency": {
+                            "total": 0,
+                            "satisfied": 0,
+                            "unsatisfied": 0,
+                            "total_weight": 0,
+                            "satisfied_weight": 0,
+                            "unsatisfied_weight": 0,
+                            "satisfaction_percentage": 100.0,
+                            "weighted_satisfaction_percentage": 100.0
+                        },
+                        "connection": {
+                            "total": 0,
+                            "satisfied": 0,
+                            "unsatisfied": 0,
+                            "total_weight": 0,
+                            "satisfied_weight": 0,
+                            "unsatisfied_weight": 0,
+                            "satisfaction_percentage": 100.0,
+                            "weighted_satisfaction_percentage": 100.0
+                        },
+                        "access": {
+                            "total": 0,
+                            "satisfied": 0,
+                            "unsatisfied": 0,
+                            "total_weight": 0,
+                            "satisfied_weight": 0,
+                            "unsatisfied_weight": 0,
+                            "satisfaction_percentage": 100.0,
+                            "weighted_satisfaction_percentage": 100.0
+                        }
+                    },
+                    "unsatisfied_preferences": [],
+                    "affects_mandatory_validity": false,
+                    "soft_optimization_implemented": false,
+                    "doors_verified": false,
+                    "reports": [],
+                    "unit": "inch",
+                    "solver_status": "OPTIMAL",
+                    "geometry_source": "cp_sat_solution"
+                },
+                "unit": "inch",
+                "geometry_source": "cp_sat_solution"
+            },
+            "distance": {
+                "success": true,
+                "verification_performed": true,
+                "total_pairs": 1,
+                "verified_pairs": 1,
+                "failed_pairs": 0,
+                "verification_percentage": 100.0,
+                "maximum_absolute_difference": 0,
+                "total_violations": 0,
+                "distance_metric": "manhattan_boundary",
+                "unit": "inch",
+                "reports": [
+                    {
+                        "success": true,
+                        "source_room_id": "dining_1",
+                        "target_room_id": "kitchen_1",
+                        "distance_metric": "manhattan_boundary",
+                        "all_values_match": true,
+                        "distance_identity_valid": true,
+                        "geometry_valid": true,
+                        "horizontal_gap_matches": true,
+                        "vertical_gap_matches": true,
+                        "distance_matches": true,
+                        "maximum_absolute_difference": 0,
+                        "comparisons": {
+                            "horizontal_gap": {
+                                "solver_value": 0,
+                                "independent_value": 0,
+                                "difference": 0,
+                                "absolute_difference": 0,
+                                "matches": true
+                            },
+                            "vertical_gap": {
+                                "solver_value": 0,
+                                "independent_value": 0,
+                                "difference": 0,
+                                "absolute_difference": 0,
+                                "matches": true
+                            },
+                            "distance": {
+                                "solver_value": 0,
+                                "independent_value": 0,
+                                "difference": 0,
+                                "absolute_difference": 0,
+                                "matches": true
+                            }
+                        },
+                        "violation_count": 0,
+                        "violations": [],
+                        "independent_geometry": {
+                            "source_room_id": "dining_1",
+                            "target_room_id": "kitchen_1",
+                            "distance_metric": "manhattan_boundary",
+                            "horizontal_gap": 0,
+                            "vertical_gap": 0,
+                            "distance": 0,
+                            "horizontal_gap_ft": 0.0,
+                            "vertical_gap_ft": 0.0,
+                            "distance_ft": 0.0,
+                            "horizontal_overlap": 96,
+                            "vertical_overlap": 0,
+                            "overlap_area": 0,
+                            "has_interior_overlap": false,
+                            "has_zero_distance": true,
+                            "unit": "inch",
+                            "area_unit": "square_inch"
+                        },
+                        "unit": "inch",
+                        "distance_id": "distance_pair_1",
+                        "solver_values": {
+                            "distance_id": "distance_pair_1",
+                            "source": "dining_1",
+                            "target": "kitchen_1",
+                            "horizontal_gap": 0,
+                            "vertical_gap": 0,
+                            "distance": 0,
+                            "distance_metric": "manhattan_boundary",
+                            "unit": "inch"
+                        }
+                    }
+                ],
+                "version": "1.0",
+                "solver_status": "OPTIMAL",
+                "all_registered_pairs_checked": true,
+                "proximity_thresholds_verified": false,
+                "soft_optimization_implemented": false
+            },
+            "near": {
+                "version": "1.0",
+                "success": true,
+                "verification_performed": true,
+                "solver_status": "OPTIMAL",
+                "near_geometry_verified": true,
+                "registry_coverage_verified": true,
+                "distance_consistency_verified": true,
+                "total_requirements": 0,
+                "satisfied_requirements": 0,
+                "unsatisfied_requirements": 0,
+                "satisfaction_percentage": 100.0,
+                "maximum_violation_distance": 0,
+                "independent_near_verification_implemented": true,
+                "soft_optimization_implemented": false,
+                "geometry_report": {
+                    "version": "1.0",
+                    "success": true,
+                    "verification_performed": true,
+                    "total_requirements": 0,
+                    "satisfied_requirements": 0,
+                    "unsatisfied_requirements": 0,
+                    "total_unique_pairs": 0,
+                    "invalid_geometry_requirements": 0,
+                    "satisfaction_percentage": 100.0,
+                    "maximum_violation_distance": 0,
+                    "maximum_violation_distance_ft": 0.0,
+                    "total_violation_distance": 0,
+                    "unknown_distance_requirements": 0,
+                    "independent_geometry_calculation": true,
+                    "solver_distance_variables_used": false,
+                    "evaluations": [],
+                    "violations": [],
+                    "unit": "inch"
+                },
+                "coverage_report": {
+                    "success": true,
+                    "expected_requirements": 0,
+                    "registered_requirements": 0,
+                    "verified_requirements": 0,
+                    "expected_unique_pairs": 0,
+                    "registered_thresholds": 0,
+                    "verified_unique_pairs": 0,
+                    "registry_coverage_verified": true,
+                    "mathematical_encoding_independently_verified": false,
+                    "violation_count": 0,
+                    "violations": [],
+                    "unit": "inch"
+                },
+                "distance_report": {
+                    "success": true,
+                    "verification_performed": true,
+                    "total_pairs": 1,
+                    "verified_pairs": 1,
+                    "failed_pairs": 0,
+                    "verification_percentage": 100.0,
+                    "maximum_absolute_difference": 0,
+                    "total_violations": 0,
+                    "distance_metric": "manhattan_boundary",
+                    "unit": "inch",
+                    "reports": [
+                        {
+                            "success": true,
+                            "source_room_id": "dining_1",
+                            "target_room_id": "kitchen_1",
+                            "distance_metric": "manhattan_boundary",
+                            "all_values_match": true,
+                            "distance_identity_valid": true,
+                            "geometry_valid": true,
+                            "horizontal_gap_matches": true,
+                            "vertical_gap_matches": true,
+                            "distance_matches": true,
+                            "maximum_absolute_difference": 0,
+                            "comparisons": {
+                                "horizontal_gap": {
+                                    "solver_value": 0,
+                                    "independent_value": 0,
+                                    "difference": 0,
+                                    "absolute_difference": 0,
+                                    "matches": true
+                                },
+                                "vertical_gap": {
+                                    "solver_value": 0,
+                                    "independent_value": 0,
+                                    "difference": 0,
+                                    "absolute_difference": 0,
+                                    "matches": true
+                                },
+                                "distance": {
+                                    "solver_value": 0,
+                                    "independent_value": 0,
+                                    "difference": 0,
+                                    "absolute_difference": 0,
+                                    "matches": true
+                                }
+                            },
+                            "violation_count": 0,
+                            "violations": [],
+                            "independent_geometry": {
+                                "source_room_id": "dining_1",
+                                "target_room_id": "kitchen_1",
+                                "distance_metric": "manhattan_boundary",
+                                "horizontal_gap": 0,
+                                "vertical_gap": 0,
+                                "distance": 0,
+                                "horizontal_gap_ft": 0.0,
+                                "vertical_gap_ft": 0.0,
+                                "distance_ft": 0.0,
+                                "horizontal_overlap": 96,
+                                "vertical_overlap": 0,
+                                "overlap_area": 0,
+                                "has_interior_overlap": false,
+                                "has_zero_distance": true,
+                                "unit": "inch",
+                                "area_unit": "square_inch"
+                            },
+                            "unit": "inch",
+                            "distance_id": "distance_pair_1",
+                            "solver_values": {
+                                "distance_id": "distance_pair_1",
+                                "source": "dining_1",
+                                "target": "kitchen_1",
+                                "horizontal_gap": 0,
+                                "vertical_gap": 0,
+                                "distance": 0,
+                                "distance_metric": "manhattan_boundary",
+                                "unit": "inch"
+                            }
+                        }
+                    ],
+                    "version": "1.0",
+                    "solver_status": "OPTIMAL",
+                    "all_registered_pairs_checked": true,
+                    "proximity_thresholds_verified": false,
+                    "soft_optimization_implemented": false
+                },
+                "unit": "inch"
+            },
+            "far_from": {
+                "success": true,
+                "original_requirements_match": true,
+                "constraint_coverage_verified": true,
+                "geometry_verified": true,
+                "distance_variables_verified": true,
+                "total_requirements": 0,
+                "satisfied_requirements": 0,
+                "violated_requirements": 0,
+                "satisfaction_percentage": 100.0,
+                "maximum_violation_distance": 0,
+                "geometry_report": {
+                    "success": true,
+                    "verification_performed": false,
+                    "total_requirements": 0,
+                    "satisfied_requirements": 0,
+                    "violated_requirements": 0,
+                    "satisfaction_percentage": 100.0,
+                    "maximum_violation_distance": 0,
+                    "evaluations": [],
+                    "unit": "inch"
+                },
+                "coverage_report": {
+                    "success": true,
+                    "expected_requirements": 0,
+                    "registered_requirements": 0,
+                    "violation_count": 0,
+                    "violations": []
+                },
+                "distance_report": {
+                    "success": true,
+                    "verification_performed": true,
+                    "total_pairs": 1,
+                    "verified_pairs": 1,
+                    "failed_pairs": 0,
+                    "verification_percentage": 100.0,
+                    "maximum_absolute_difference": 0,
+                    "total_violations": 0,
+                    "distance_metric": "manhattan_boundary",
+                    "unit": "inch",
+                    "reports": [
+                        {
+                            "success": true,
+                            "source_room_id": "dining_1",
+                            "target_room_id": "kitchen_1",
+                            "distance_metric": "manhattan_boundary",
+                            "all_values_match": true,
+                            "distance_identity_valid": true,
+                            "geometry_valid": true,
+                            "horizontal_gap_matches": true,
+                            "vertical_gap_matches": true,
+                            "distance_matches": true,
+                            "maximum_absolute_difference": 0,
+                            "comparisons": {
+                                "horizontal_gap": {
+                                    "solver_value": 0,
+                                    "independent_value": 0,
+                                    "difference": 0,
+                                    "absolute_difference": 0,
+                                    "matches": true
+                                },
+                                "vertical_gap": {
+                                    "solver_value": 0,
+                                    "independent_value": 0,
+                                    "difference": 0,
+                                    "absolute_difference": 0,
+                                    "matches": true
+                                },
+                                "distance": {
+                                    "solver_value": 0,
+                                    "independent_value": 0,
+                                    "difference": 0,
+                                    "absolute_difference": 0,
+                                    "matches": true
+                                }
+                            },
+                            "violation_count": 0,
+                            "violations": [],
+                            "independent_geometry": {
+                                "source_room_id": "dining_1",
+                                "target_room_id": "kitchen_1",
+                                "distance_metric": "manhattan_boundary",
+                                "horizontal_gap": 0,
+                                "vertical_gap": 0,
+                                "distance": 0,
+                                "horizontal_gap_ft": 0.0,
+                                "vertical_gap_ft": 0.0,
+                                "distance_ft": 0.0,
+                                "horizontal_overlap": 96,
+                                "vertical_overlap": 0,
+                                "overlap_area": 0,
+                                "has_interior_overlap": false,
+                                "has_zero_distance": true,
+                                "unit": "inch",
+                                "area_unit": "square_inch"
+                            },
+                            "unit": "inch",
+                            "distance_id": "distance_pair_1",
+                            "solver_values": {
+                                "distance_id": "distance_pair_1",
+                                "source": "dining_1",
+                                "target": "kitchen_1",
+                                "horizontal_gap": 0,
+                                "vertical_gap": 0,
+                                "distance": 0,
+                                "distance_metric": "manhattan_boundary",
+                                "unit": "inch"
+                            }
+                        }
+                    ],
+                    "version": "1.0",
+                    "solver_status": "OPTIMAL",
+                    "all_registered_pairs_checked": true,
+                    "proximity_thresholds_verified": false,
+                    "soft_optimization_implemented": false
+                },
+                "unit": "inch"
+            },
+            "between": {
+                "success": true,
+                "original_requirements_match": true,
+                "constraint_coverage_verified": true,
+                "geometry_verified": true,
+                "selected_alternatives_verified": true,
+                "total_requirements": 0,
+                "satisfied_requirements": 0,
+                "violated_requirements": 0,
+                "satisfaction_percentage": 100.0,
+                "geometry_report": {
+                    "success": true,
+                    "verification_performed": false,
+                    "total_requirements": 0,
+                    "satisfied_requirements": 0,
+                    "violated_requirements": 0,
+                    "satisfaction_percentage": 100.0,
+                    "evaluations": [],
+                    "unit": "inch"
+                },
+                "coverage_report": {
+                    "success": true,
+                    "expected_requirements": 0,
+                    "registered_requirements": 0,
+                    "violation_count": 0,
+                    "violations": []
+                },
+                "selections": [],
+                "selection_violations": [],
+                "unit": "inch"
+            },
+            "ordered_sequence": {
+                "success": true,
+                "original_requirements_match": true,
+                "constraint_coverage_verified": true,
+                "geometry_verified": true,
+                "total_requirements": 0,
+                "satisfied_requirements": 0,
+                "violated_requirements": 0,
+                "satisfaction_percentage": null,
+                "geometry_report": {
+                    "success": true,
+                    "verification_performed": false,
+                    "total_requirements": 0,
+                    "satisfied_requirements": 0,
+                    "violated_requirements": 0,
+                    "satisfaction_percentage": null,
+                    "evaluations": [],
+                    "unit": "inch"
+                },
+                "coverage_report": {
+                    "success": true,
+                    "expected_requirements": 0,
+                    "registered_requirements": 0,
+                    "violation_count": 0,
+                    "violations": []
+                },
+                "unit": "inch"
+            }
+        },
+        "unit": "inch"
+    },
+    "walls_rendered": true,
+    "doors_rendered": true,
+    "window_candidates_rendered": true,
+    "swing_clearance_verified": false,
+    "outdoor_access_verified": false,
+    "architectural_usability_verified": false,
+    "files": {
+        "png": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\diverse_prompt_tests_v2\\test_20261202_213544_320299\\architectural_floorplan.png",
+        "svg": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\diverse_prompt_tests_v2\\test_20261202_213544_320299\\architectural_floorplan.svg",
+        "json": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\diverse_prompt_tests_v2\\test_20261202_213544_320299\\architectural_floorplan.json"
+    },
+    "warnings": [
+        "door_2: only 3 inches of wall remains near a junction. Physical clearance requires review."
+    ]
+}

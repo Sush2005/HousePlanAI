@@ -1,0 +1,119 @@
+{
+    "plot": {
+        "width": 40.0,
+        "length": 50.0,
+        "unit": "ft",
+        "facing": "north"
+    },
+    "building": {
+        "total_floors": 1,
+        "floor_level": 0
+    },
+    "house_type": "2BHK",
+    "rooms": [
+        {
+            "id": "living_1",
+            "type": "LivingRoom",
+            "dimensions": {
+                "width": 15.0,
+                "length": 16.0,
+                "unit": "ft",
+                "mode": "exact"
+            }
+        },
+        {
+            "id": "master_1",
+            "type": "MasterRoom",
+            "dimensions": {
+                "width": 12.0,
+                "length": 14.0,
+                "unit": "ft",
+                "mode": "exact"
+            }
+        },
+        {
+            "id": "bedroom_1",
+            "type": "CommonRoom",
+            "dimensions": {
+                "width": 11.0,
+                "length": 12.0,
+                "unit": "ft",
+                "mode": "exact"
+            }
+        },
+        {
+            "id": "bathroom_1",
+            "type": "Bathroom",
+            "dimensions": {
+                "width": 5.0,
+                "length": 8.0,
+                "unit": "ft",
+                "mode": "exact"
+            },
+            "attached_to": "master_1"
+        },
+        {
+            "id": "bathroom_2",
+            "type": "Bathroom",
+            "dimensions": {
+                "width": 5.0,
+                "length": 7.0,
+                "unit": "ft",
+                "mode": "exact"
+            }
+        },
+        {
+            "id": "kitchen_1",
+            "type": "Kitchen",
+            "dimensions": {
+                "width": 10.0,
+                "length": 10.0,
+                "unit": "ft",
+                "mode": "exact"
+            }
+        },
+        {
+            "id": "dining_1",
+            "type": "DiningRoom",
+            "dimensions": {
+                "width": 10.0,
+                "length": 12.0,
+                "unit": "ft",
+                "mode": "preferred"
+            }
+        }
+    ],
+    "relationships": [
+        {
+            "type": "located_in",
+            "source": "living_1",
+            "location": "north",
+            "priority": "hard"
+        },
+        {
+            "type": "located_in",
+            "source": "master_1",
+            "location": "southwest",
+            "priority": "hard"
+        },
+        {
+            "type": "located_in",
+            "source": "bedroom_1",
+            "location": "northwest",
+            "priority": "hard"
+        },
+        {
+            "type": "located_in",
+            "source": "kitchen_1",
+            "location": "southeast",
+            "priority": "hard"
+        },
+        {
+            "type": "near",
+            "source": "dining_1",
+            "target": "kitchen_1",
+            "priority": "soft",
+            "weight": 5
+        }
+    ]
+}

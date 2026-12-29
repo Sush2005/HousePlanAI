@@ -1,0 +1,29 @@
+{
+    "pipeline_version": "2.0",
+    "success": false,
+    "status": "RUNNING",
+    "prompt": "Design a single-storey 2BHK house on a 30 by 40 feet plot. Include a medium living room in the front region, a master bedroom in the left region, a common bedroom in the right region, an attached master bathroom, a common bathroom, a kitchen in the rear region and a dining room near the kitchen. Preserve bedroom privacy and minimize unused indoor space.",
+    "mode": "existing_json",
+    "parser_used": "existing_json",
+    "router": null,
+    "architectural_preferences": null,
+    "specification_review": {
+        "required": false,
+        "approved": null
+    },
+    "output_directory": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\diverse_prompt_tests_v2\\test_20261202_194558_634223",
+    "stages": {
+        "1. INTELLIGENT PARSING": {
+            "skipped": true,
+            "reason": "Existing JSON specification"
+        },
+        "2. SPECIFICATION VALIDATION": {
+            "execution_success": true,
+            "elapsed_seconds": 0.0
+        }
+    },
+    "evaluation": null,
+    "failure_stage": null,
+    "error": null,
+    "total_execution_seconds": 2.221
+}

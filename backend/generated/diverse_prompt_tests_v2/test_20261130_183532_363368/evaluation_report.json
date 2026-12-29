@@ -1,0 +1,55 @@
+{
+    "pipeline_version": "2.0",
+    "success": false,
+    "status": "FAILED",
+    "prompt": "Design a single-storey north-facing 2BHK house on a 40 by 50 feet plot. Include a living room measuring exactly 15 by 16 feet in the northern region, a master bedroom measuring exactly 12 by 14 feet in the southwest region, and a common bedroom measuring exactly 11 by 12 feet in the northwest region. Provide an attached bathroom measuring 5 by 8 feet for the master bedroom and a common bathroom measuring 5 by 7 feet. Place a kitchen measuring exactly 10 by 10 feet in the southeast region. Include a dining room measuring approximately 10 by 12 feet near the kitchen. The common bathroom must be accessible without passing through either bedroom. The attached bathroom must be accessible exclusively from the master bedroom. The main entrance should be on the northern side of the building and open directly into the living room. Preserve bedroom privacy and minimize unused indoor space. Do not include parking, garden or balcony.",
+    "mode": "natural_language",
+    "output_directory": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\diverse_prompt_tests_v2\\test_20261130_183532_363368",
+    "stages": {
+        "1. INTELLIGENT PARSING": {
+            "execution_success": true,
+            "elapsed_seconds": 0.007
+        }
+    },
+    "evaluation": null,
+    "failure_stage": "1. INTELLIGENT PARSING",
+    "error": "'specification_review'",
+    "router": {
+        "version": "2.0",
+        "parser_used": "offline",
+        "fallback_used": false,
+        "fallback_reason": "forced_offline",
+        "online_attempted": false,
+        "online_timeout_seconds": 25.0,
+        "online_elapsed_seconds": 0.0,
+        "total_elapsed_seconds": 0.006,
+        "requires_specification_review": true
+    },
+    "parser_used": "offline",
+    "architectural_preferences": {
+        "main_entrance": {
+            "requested": true,
+            "direction": "north",
+            "opens_into": "LivingRoom"
+        },
+        "preserve_bedroom_privacy": true,
+        "common_bathroom_public_access": true,
+        "attached_bathroom_exclusive_access": true,
+        "minimize_unused_space": true
+    },
+    "parser_response": {
+        "status": "success",
+        "message": "Architectural requirements processed successfully.",
+        "can_generate_plan": true,
+        "questions": [],
+        "unsupported_requirements": [],
+        "warnings": [
+            "Requirements were extracted using the local rule-based parser.",
+            "Review the extracted specification before generating the floor plan.",
+            "Entrance requirements were captured but their requested direction is not yet strictly enforced by the solver."
+        ],
+        "assumptions": [],
+        "error": null
+    },
+    "total_execution_seconds": 0.011
+}

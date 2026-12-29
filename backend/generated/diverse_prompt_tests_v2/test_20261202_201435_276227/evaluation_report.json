@@ -1,0 +1,128 @@
+{
+    "pipeline_version": "2.0",
+    "success": true,
+    "status": "SUCCESS",
+    "prompt": "Design a single-storey 2BHK house on a 30 by 40 feet plot. Include a medium living room in the front region, a master bedroom in the left region, a common bedroom in the right region, an attached master bathroom, a common bathroom, a kitchen in the rear region and a dining room near the kitchen. Preserve bedroom privacy and minimize unused indoor space.",
+    "mode": "existing_json",
+    "parser_used": "existing_json",
+    "router": null,
+    "architectural_preferences": null,
+    "specification_review": {
+        "required": false,
+        "approved": null
+    },
+    "output_directory": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\diverse_prompt_tests_v2\\test_20261202_201435_276227",
+    "stages": {
+        "1. INTELLIGENT PARSING": {
+            "skipped": true,
+            "reason": "Existing JSON specification"
+        },
+        "2. SPECIFICATION VALIDATION": {
+            "execution_success": true,
+            "elapsed_seconds": 0.0
+        },
+        "3. HOUSETUNE INFERENCE": {
+            "execution_success": true,
+            "elapsed_seconds": 0.176
+        },
+        "4. HYBRID SPATIAL SOLVER": {
+            "execution_success": true,
+            "elapsed_seconds": 60.307
+        },
+        "5. COMPACTNESS REFINEMENT": {
+            "execution_success": true,
+            "elapsed_seconds": 120.122
+        },
+        "6. ACCESSIBILITY REPAIR": {
+            "execution_success": true,
+            "elapsed_seconds": 61.163
+        },
+        "7. DOOR PLANNING": {
+            "execution_success": true,
+            "elapsed_seconds": 0.0
+        },
+        "8. ARCHITECTURAL RENDERING": {
+            "execution_success": true,
+            "elapsed_seconds": 0.441
+        },
+        "9. FINAL EVALUATION": {
+            "execution_success": true,
+            "elapsed_seconds": 0.001
+        }
+    },
+    "evaluation": {
+        "success": true,
+        "geometry_and_rendering_passed": true,
+        "checks": {
+            "room_preservation": true,
+            "mandatory_geometry": true,
+            "geometry_verification": true,
+            "area_conservation": true,
+            "door_verification": true,
+            "full_indoor_door_accessibility": true,
+            "main_entrance": true,
+            "wall_coverage": true,
+            "opening_consistency": true,
+            "rendering_success": true,
+            "exported_files_exist": true
+        },
+        "checks_passed": 11,
+        "total_checks": 11,
+        "check_pass_percentage": 100.0,
+        "room_preservation": {
+            "success": true,
+            "expected_room_count": 7,
+            "actual_room_count": 7,
+            "missing_rooms": [],
+            "unexpected_rooms": [],
+            "incorrect_room_types": [],
+            "duplicate_room_ids": false
+        },
+        "requested_door_connections": {
+            "all_evaluated_connections_have_direct_doors": true,
+            "satisfied": [],
+            "unsatisfied": [],
+            "outdoor_connections_not_evaluated": []
+        },
+        "area_summary": {
+            "building_area_sqft": 736.5486111111111,
+            "occupied_area_sqft": 736.5486111111111,
+            "unallocated_area_sqft": 0.0,
+            "building_utilization_percentage": 100.0,
+            "unallocated_percentage": 0.0,
+            "area_conservation_verified": true
+        },
+        "gap_free_geometry": true,
+        "door_accessibility_percentage": 100.0,
+        "internal_door_count": 6,
+        "total_door_count": 7,
+        "wall_summary": {
+            "wall_count": 22,
+            "interior_wall_count": 12,
+            "exterior_wall_count": 10,
+            "wall_segment_count": 35,
+            "door_count": 7,
+            "window_candidate_count": 6
+        },
+        "warnings": [],
+        "natural_language_fidelity_verified": false,
+        "soft_preference_satisfaction_verified": false,
+        "swing_clearance_verified": false,
+        "outdoor_access_verified": false,
+        "structural_safety_verified": false,
+        "construction_ready": false
+    },
+    "failure_stage": null,
+    "error": null,
+    "vastu_preferences": {
+        "enabled": true,
+        "plot_facing": "south",
+        "mode": "balanced"
+    },
+    "files": {
+        "png": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\diverse_prompt_tests_v2\\test_20261202_201435_276227\\architectural_floorplan.png",
+        "svg": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\diverse_prompt_tests_v2\\test_20261202_201435_276227\\architectural_floorplan.svg",
+        "json": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\diverse_prompt_tests_v2\\test_20261202_201435_276227\\architectural_floorplan.json"
+    },
+    "total_execution_seconds": 242.252
+}

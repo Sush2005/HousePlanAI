@@ -1,0 +1,53 @@
+{
+    "pipeline_version": "2.0",
+    "success": false,
+    "status": "FAILED",
+    "prompt": "Design a single-storey east-facing 2BHK house on a 50 by 60 feet plot. Include a large living room, a master bedroom measuring 14 by 15 feet, a common bedroom measuring 12 by 12 feet, an attached master bathroom, a common bathroom, a kitchen, a dining room near the kitchen and a small pooja room near the living room. Provide car parking in the front right region and a garden in the front left region. Preserve bedroom privacy and minimize unused indoor space.",
+    "mode": "automatic",
+    "parser_used": "gemini",
+    "router": {
+        "version": "2.0",
+        "parser_used": "gemini",
+        "fallback_used": false,
+        "fallback_reason": null,
+        "online_attempted": true,
+        "online_timeout_seconds": 25.0,
+        "online_elapsed_seconds": 24.85,
+        "total_elapsed_seconds": 24.85,
+        "requires_specification_review": false
+    },
+    "architectural_preferences": null,
+    "specification_review": {
+        "required": false,
+        "approved": null
+    },
+    "output_directory": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\diverse_prompt_tests_v2\\test_20261228_173321_633044",
+    "stages": {
+        "1. INTELLIGENT PARSING": {
+            "execution_success": true,
+            "elapsed_seconds": 24.85
+        }
+    },
+    "evaluation": null,
+    "failure_stage": "1C. VASTU SPECIFICATION",
+    "error": "Vastu facing conflicts with the architectural plot facing.",
+    "vastu_preferences": {
+        "enabled": true,
+        "plot_facing": "south",
+        "mode": "balanced"
+    },
+    "parser_response": {
+        "status": "success",
+        "message": "Architectural requirements processed successfully.",
+        "can_generate_plan": true,
+        "questions": [],
+        "unsupported_requirements": [],
+        "warnings": [],
+        "assumptions": [
+            "Assumed width is 50 ft and length is 60 ft based on specified dimension order.",
+            "Single-storey building assumed as specified."
+        ],
+        "error": null
+    },
+    "total_execution_seconds": 24.862
+}

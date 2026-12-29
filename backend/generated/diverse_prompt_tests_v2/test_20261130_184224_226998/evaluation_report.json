@@ -1,0 +1,156 @@
+{
+    "pipeline_version": "2.0",
+    "success": true,
+    "status": "SUCCESS",
+    "prompt": "Design a 1BHK house on a 20 by 30 feet plot with a living room, one bedroom, a kitchen and one common bathroom.",
+    "mode": "forced_offline",
+    "parser_used": "offline",
+    "router": {
+        "version": "2.0",
+        "parser_used": "offline",
+        "fallback_used": false,
+        "fallback_reason": "forced_offline",
+        "online_attempted": false,
+        "online_timeout_seconds": 25.0,
+        "online_elapsed_seconds": 0.0,
+        "total_elapsed_seconds": 0.004,
+        "requires_specification_review": true
+    },
+    "architectural_preferences": {
+        "main_entrance": {
+            "requested": false,
+            "direction": null,
+            "opens_into": null
+        },
+        "preserve_bedroom_privacy": false,
+        "common_bathroom_public_access": false,
+        "attached_bathroom_exclusive_access": false,
+        "minimize_unused_space": false
+    },
+    "specification_review": {
+        "required": true,
+        "approved": true
+    },
+    "output_directory": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\diverse_prompt_tests_v2\\test_20261130_184224_226998",
+    "stages": {
+        "1. INTELLIGENT PARSING": {
+            "execution_success": true,
+            "elapsed_seconds": 0.005
+        },
+        "2. SPECIFICATION VALIDATION": {
+            "execution_success": true,
+            "elapsed_seconds": 0.0
+        },
+        "3. HOUSETUNE INFERENCE": {
+            "execution_success": true,
+            "elapsed_seconds": 0.077
+        },
+        "4. HYBRID SPATIAL SOLVER": {
+            "execution_success": true,
+            "elapsed_seconds": 4.394
+        },
+        "5. COMPACTNESS REFINEMENT": {
+            "execution_success": true,
+            "elapsed_seconds": 0.553
+        },
+        "6. ACCESSIBILITY REPAIR": {
+            "execution_success": true,
+            "elapsed_seconds": 4.536
+        },
+        "7. DOOR PLANNING": {
+            "execution_success": true,
+            "elapsed_seconds": 0.0
+        },
+        "8. ARCHITECTURAL RENDERING": {
+            "execution_success": true,
+            "elapsed_seconds": 0.291
+        },
+        "9. FINAL EVALUATION": {
+            "execution_success": true,
+            "elapsed_seconds": 0.0
+        }
+    },
+    "evaluation": {
+        "success": true,
+        "geometry_and_rendering_passed": true,
+        "checks": {
+            "room_preservation": true,
+            "mandatory_geometry": true,
+            "geometry_verification": true,
+            "area_conservation": true,
+            "door_verification": true,
+            "full_indoor_door_accessibility": true,
+            "main_entrance": true,
+            "wall_coverage": true,
+            "opening_consistency": true,
+            "rendering_success": true,
+            "exported_files_exist": true
+        },
+        "checks_passed": 11,
+        "total_checks": 11,
+        "check_pass_percentage": 100.0,
+        "room_preservation": {
+            "success": true,
+            "expected_room_count": 4,
+            "actual_room_count": 4,
+            "missing_rooms": [],
+            "unexpected_rooms": [],
+            "incorrect_room_types": [],
+            "duplicate_room_ids": false
+        },
+        "requested_door_connections": {
+            "all_evaluated_connections_have_direct_doors": true,
+            "satisfied": [],
+            "unsatisfied": [],
+            "outdoor_connections_not_evaluated": []
+        },
+        "area_summary": {
+            "building_area_sqft": 330.0,
+            "occupied_area_sqft": 330.0,
+            "unallocated_area_sqft": 0.0,
+            "building_utilization_percentage": 100.0,
+            "unallocated_percentage": 0.0,
+            "area_conservation_verified": true
+        },
+        "gap_free_geometry": true,
+        "door_accessibility_percentage": 100.0,
+        "internal_door_count": 3,
+        "total_door_count": 4,
+        "wall_summary": {
+            "wall_count": 13,
+            "interior_wall_count": 4,
+            "exterior_wall_count": 9,
+            "wall_segment_count": 21,
+            "door_count": 4,
+            "window_candidate_count": 4
+        },
+        "warnings": [],
+        "natural_language_fidelity_verified": false,
+        "soft_preference_satisfaction_verified": false,
+        "swing_clearance_verified": false,
+        "outdoor_access_verified": false,
+        "structural_safety_verified": false,
+        "construction_ready": false
+    },
+    "failure_stage": null,
+    "error": null,
+    "parser_response": {
+        "status": "success",
+        "message": "Architectural requirements processed successfully.",
+        "can_generate_plan": true,
+        "questions": [],
+        "unsupported_requirements": [],
+        "warnings": [
+            "Requirements were extracted using the local rule-based parser.",
+            "Review the extracted specification before generating the floor plan."
+        ],
+        "assumptions": [],
+        "error": null
+    },
+    "files": {
+        "png": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\diverse_prompt_tests_v2\\test_20261130_184224_226998\\architectural_floorplan.png",
+        "svg": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\diverse_prompt_tests_v2\\test_20261130_184224_226998\\architectural_floorplan.svg",
+        "json": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\diverse_prompt_tests_v2\\test_20261130_184224_226998\\architectural_floorplan.json"
+    },
+    "total_execution_seconds": 12.464
+}

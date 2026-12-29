@@ -1,0 +1,77 @@
+{
+    "plot": {
+        "width": 30.0,
+        "length": 40.0,
+        "unit": "ft"
+    },
+    "building": {
+        "total_floors": 1,
+        "floor_level": 0
+    },
+    "house_type": "2BHK",
+    "rooms": [
+        {
+            "id": "living_1",
+            "type": "LivingRoom",
+            "size": "medium"
+        },
+        {
+            "id": "master_1",
+            "type": "MasterRoom"
+        },
+        {
+            "id": "bedroom_1",
+            "type": "CommonRoom"
+        },
+        {
+            "id": "bathroom_1",
+            "type": "Bathroom",
+            "attached_to": "master_1"
+        },
+        {
+            "id": "bathroom_2",
+            "type": "Bathroom"
+        },
+        {
+            "id": "kitchen_1",
+            "type": "Kitchen"
+        },
+        {
+            "id": "dining_1",
+            "type": "DiningRoom"
+        }
+    ],
+    "relationships": [
+        {
+            "type": "located_in",
+            "source": "living_1",
+            "location": "front",
+            "priority": "hard"
+        },
+        {
+            "type": "located_in",
+            "source": "master_1",
+            "location": "left",
+            "priority": "hard"
+        },
+        {
+            "type": "located_in",
+            "source": "bedroom_1",
+            "location": "right",
+            "priority": "hard"
+        },
+        {
+            "type": "located_in",
+            "source": "kitchen_1",
+            "location": "rear",
+            "priority": "hard"
+        },
+        {
+            "type": "near",
+            "source": "dining_1",
+            "target": "kitchen_1",
+            "priority": "soft",
+            "weight": 5
+        }
+    ]
+}

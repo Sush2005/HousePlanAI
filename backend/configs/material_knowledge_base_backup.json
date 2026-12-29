@@ -1,0 +1,237 @@
+
+{
+  "version": "1.0",
+  "materials": [
+    {
+      "id": "wall_aac_001",
+      "name": "AAC Blocks",
+      "category": "wall",
+      "description": "Lightweight autoclaved aerated concrete masonry blocks with thermal insulation properties.",
+      "suitable_rooms": ["Building"],
+      "budget_levels": ["standard", "premium"],
+      "suitable_climates": ["hot_humid", "hot_dry", "moderate"],
+      "styles": ["modern", "traditional", "minimalist", "contemporary"],
+      "durability": 4,
+      "maintenance": "low",
+      "eco_friendly": true,
+      "advantages": [
+        "Lightweight",
+        "Good thermal insulation",
+        "Easy to cut and install"
+      ],
+      "limitations": [
+        "Requires suitable mortar and installation practices",
+        "Requires appropriate moisture protection",
+        "Structural suitability requires professional verification"
+      ]
+    },
+    {
+      "id": "floor_vitrified_001",
+      "name": "Vitrified Tiles",
+      "category": "flooring",
+      "description": "Dense flooring tiles with low water absorption and easy maintenance.",
+      "suitable_rooms": [
+        "LivingRoom",
+        "MasterRoom",
+        "CommonRoom",
+        "DiningRoom",
+        "PoojaRoom",
+        "Storage"
+      ],
+      "budget_levels": ["standard", "premium"],
+      "suitable_climates": ["all"],
+      "styles": ["modern", "minimalist", "contemporary"],
+      "durability": 4,
+      "maintenance": "low",
+      "eco_friendly": false,
+      "advantages": [
+        "Easy to clean",
+        "Low water absorption",
+        "Available in various finishes"
+      ],
+      "limitations": [
+        "Polished finishes may become slippery when wet",
+        "Requires proper installation"
+      ]
+    },
+    {
+      "id": "roof_clay_001",
+      "name": "Clay Roof Tiles",
+      "category": "roofing",
+      "description": "Traditional roofing tiles suitable for appropriately designed sloping roof systems.",
+      "suitable_rooms": ["Building"],
+      "budget_levels": ["standard", "premium"],
+      "suitable_climates": ["hot_humid", "hot_dry", "moderate", "heavy_rainfall"],
+      "styles": ["traditional", "contemporary"],
+      "durability": 4,
+      "maintenance": "medium",
+      "eco_friendly": true,
+      "advantages": [
+        "Traditional appearance",
+        "Potential thermal comfort benefits",
+        "Individual tiles can be replaced"
+      ],
+      "limitations": [
+        "Requires a suitable supporting roof structure",
+        "Requires appropriate roof slope and drainage"
+      ]
+    },
+    {
+      "id": "door_wpc_001",
+      "name": "WPC Doors",
+      "category": "door",
+      "description": "Wood plastic composite doors offering moisture resistance and low maintenance.",
+      "suitable_rooms": [
+        "Bathroom",
+        "Kitchen",
+        "MasterRoom",
+        "CommonRoom",
+        "Storage"
+      ],
+      "budget_levels": ["economy", "standard"],
+      "suitable_climates": ["all"],
+      "styles": ["modern", "minimalist", "contemporary"],
+      "durability": 4,
+      "maintenance": "low",
+      "eco_friendly": false,
+      "advantages": [
+        "Moisture resistant",
+        "Low maintenance",
+        "Resistant to termite damage"
+      ],
+      "limitations": [
+        "Performance depends on product quality",
+        "Not every product is suitable for exterior or security doors"
+      ]
+    },
+    {
+      "id": "window_upvc_001",
+      "name": "uPVC Windows",
+      "category": "window",
+      "description": "Low-maintenance window frames with good moisture and corrosion resistance.",
+      "suitable_rooms": [
+        "LivingRoom",
+        "MasterRoom",
+        "CommonRoom",
+        "Kitchen",
+        "DiningRoom",
+        "Bathroom"
+      ],
+      "budget_levels": ["standard", "premium"],
+      "suitable_climates": ["all"],
+      "styles": ["modern", "minimalist", "contemporary"],
+      "durability": 4,
+      "maintenance": "low",
+      "eco_friendly": false,
+      "advantages": [
+        "Low maintenance",
+        "Moisture resistant",
+        "Good sealing when properly installed"
+      ],
+      "limitations": [
+        "Quality varies by manufacturer",
+        "Requires suitable glazing and installation"
+      ]
+    },
+    {
+      "id": "finish_emulsion_001",
+      "name": "Water-Based Emulsion Paint",
+      "category": "wall_finish",
+      "description": "Water-based decorative paint suitable for properly prepared interior walls.",
+      "suitable_rooms": [
+        "LivingRoom",
+        "MasterRoom",
+        "CommonRoom",
+        "DiningRoom",
+        "PoojaRoom",
+        "Storage"
+      ],
+      "budget_levels": ["economy", "standard", "premium"],
+      "suitable_climates": ["all"],
+      "styles": ["all"],
+      "durability": 3,
+      "maintenance": "low",
+      "eco_friendly": false,
+      "advantages": [
+        "Available in many colours",
+        "Easy application",
+        "Washable variants are available"
+      ],
+      "limitations": [
+        "Requires proper surface preparation",
+        "May require periodic repainting"
+      ]
+    },
+    {
+      "id": "waterproof_cement_001",
+      "name": "Cementitious Waterproofing",
+      "category": "waterproofing",
+      "description": "Cement-based waterproofing coating for suitable concrete and masonry substrates.",
+      "suitable_rooms": [
+        "Bathroom",
+        "Kitchen"
+      ],
+      "budget_levels": ["economy", "standard"],
+      "suitable_climates": ["all"],
+      "styles": ["all"],
+      "durability": 4,
+      "maintenance": "low",
+      "eco_friendly": false,
+      "advantages": [
+        "Suitable for many wet-area applications",
+        "Compatible with cement-based substrates"
+      ],
+      "limitations": [
+        "Requires correct surface preparation",
+        "Movement joints and cracks need appropriate treatment"
+      ]
+    },
+    {
+      "id": "counter_granite_001",
+      "name": "Granite Countertop",
+      "category": "countertop",
+      "description": "Natural stone countertop suitable for residential kitchen work surfaces.",
+      "suitable_rooms": ["Kitchen"],
+      "budget_levels": ["standard", "premium"],
+      "suitable_climates": ["all"],
+      "styles": ["all"],
+      "durability": 5,
+      "maintenance": "medium",
+      "eco_friendly": false,
+      "advantages": [
+        "Durable",
+        "Good heat resistance",
+        "Natural appearance"
+      ],
+      "limitations": [
+        "Some varieties require periodic sealing",
+        "Requires adequate support"
+      ]
+    },
+    {
+      "id": "outdoor_paver_001",
+      "name": "Concrete Paver Blocks",
+      "category": "outdoor_surface",
+      "description": "Modular concrete paving blocks suitable for outdoor paths and appropriately designed parking surfaces.",
+      "suitable_rooms": [
+        "Garden",
+        "Parking"
+      ],
+      "budget_levels": ["economy", "standard"],
+      "suitable_climates": ["all"],
+      "styles": ["all"],
+      "durability": 4,
+      "maintenance": "medium",
+      "eco_friendly": false,
+      "advantages": [
+        "Individual blocks can be replaced",
+        "Suitable for outdoor applications",
+        "Available in various patterns"
+      ],
+      "limitations": [
+        "Requires proper base preparation",
+        "Vehicle loading and drainage must be considered"
+      ]
+    }
+  ]
+}

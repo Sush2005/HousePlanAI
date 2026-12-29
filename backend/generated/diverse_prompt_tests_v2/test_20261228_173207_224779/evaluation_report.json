@@ -1,0 +1,63 @@
+{
+    "pipeline_version": "2.0",
+    "success": false,
+    "status": "review_required",
+    "prompt": "Design a spacious single-storey east-facing 2BHK house on a 50 by 60 feet plot. Include a large living room measuring exactly 20 by 22 feet, a master bedroom measuring exactly 16 by 18 feet, a common bedroom measuring exactly 14 by 16 feet, an attached master bathroom measuring 8 by 10 feet, a common bathroom measuring 7 by 9 feet, a kitchen measuring 12 by 14 feet, a dining room measuring 14 by 16 feet near the kitchen and a pooja room measuring 5 by 6 feet near the living room. Provide car parking measuring 10 by 18 feet in the front right region and a garden measuring 12 by 15 feet in the front left region. Preserve bedroom privacy, maintain practical room proportions and minimize unused indoor space.",
+    "mode": "automatic",
+    "parser_used": "offline",
+    "router": {
+        "version": "2.0",
+        "parser_used": "offline",
+        "fallback_used": true,
+        "fallback_reason": "online_timeout",
+        "online_attempted": true,
+        "online_timeout_seconds": 25.0,
+        "online_elapsed_seconds": 25.036,
+        "total_elapsed_seconds": 25.048,
+        "requires_specification_review": true
+    },
+    "architectural_preferences": {
+        "main_entrance": {
+            "requested": false,
+            "direction": null,
+            "opens_into": null
+        },
+        "preserve_bedroom_privacy": true,
+        "common_bathroom_public_access": false,
+        "attached_bathroom_exclusive_access": false,
+        "minimize_unused_space": true
+    },
+    "specification_review": {
+        "required": true,
+        "approved": null
+    },
+    "output_directory": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\diverse_prompt_tests_v2\\test_20261228_173207_224779",
+    "stages": {
+        "1. INTELLIGENT PARSING": {
+            "execution_success": true,
+            "elapsed_seconds": 25.051
+        }
+    },
+    "evaluation": null,
+    "failure_stage": "1B. SPECIFICATION REVIEW",
+    "error": null,
+    "vastu_preferences": {
+        "enabled": true,
+        "plot_facing": "south",
+        "mode": "balanced"
+    },
+    "parser_response": {
+        "status": "success",
+        "message": "Architectural requirements processed successfully.",
+        "can_generate_plan": true,
+        "questions": [],
+        "unsupported_requirements": [],
+        "warnings": [
+            "Requirements were extracted using the local rule-based parser.",
+            "Review the extracted specification before generating the floor plan."
+        ],
+        "assumptions": [],
+        "error": null
+    },
+    "total_execution_seconds": 25.059
+}

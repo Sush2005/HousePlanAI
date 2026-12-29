@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "D:\Sushmitha\HousePlanAI\backend\utils\test_dynamic_houseplan_pipeline_v2.py", line 1057, in run_dynamic_pipeline
+    raw_spec, _ = prepare_vastu_specification(
+                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        raw_spec,
+        ^^^^^^^^^
+        vastu_preferences,
+        ^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Sushmitha\HousePlanAI\backend\utils\vastu_spatial_optimizer_v1.py", line 73, in prepare_vastu_specification
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: Vastu facing conflicts with the architectural plot facing.

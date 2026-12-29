@@ -1,0 +1,49 @@
+{
+    "plot": {
+        "width": 30.0,
+        "length": 40.0,
+        "unit": "ft"
+    },
+    "building": {
+        "total_floors": 1,
+        "floor_level": 0
+    },
+    "house_type": "2BHK",
+    "rooms": [
+        {
+            "id": "living_1",
+            "type": "LivingRoom",
+            "size": "medium"
+        },
+        {
+            "id": "master_1",
+            "type": "MasterRoom"
+        },
+        {
+            "id": "bedroom_1",
+            "type": "CommonRoom"
+        },
+        {
+            "id": "kitchen_1",
+            "type": "Kitchen"
+        },
+        {
+            "id": "bathroom_1",
+            "type": "Bathroom"
+        }
+    ],
+    "relationships": [
+        {
+            "type": "located_in",
+            "source": "living_1",
+            "location": "front",
+            "priority": "hard"
+        },
+        {
+            "type": "located_in",
+            "source": "master_1",
+            "location": "left",
+            "priority": "hard"
+        }
+    ]
+}

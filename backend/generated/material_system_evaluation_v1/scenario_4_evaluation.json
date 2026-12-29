@@ -1,0 +1,106 @@
+{
+    "passed": true,
+    "total_requirements": 40,
+    "successful_requirements": 40,
+    "unresolved_requirements": 0,
+    "coverage_percentage": 100.0,
+    "evaluated_materials": 92,
+    "metrics": {
+        "unique_requirements": {
+            "passed": 1,
+            "total": 1,
+            "percentage": 100.0
+        },
+        "selection_consistency": {
+            "passed": 40,
+            "total": 40,
+            "percentage": 100.0
+        },
+        "primary_exists": {
+            "passed": 40,
+            "total": 40,
+            "percentage": 100.0
+        },
+        "ranking_consistency": {
+            "passed": 40,
+            "total": 40,
+            "percentage": 100.0
+        },
+        "score_order": {
+            "passed": 40,
+            "total": 40,
+            "percentage": 100.0
+        },
+        "catalogue_membership": {
+            "passed": 92,
+            "total": 92,
+            "percentage": 100.0
+        },
+        "category_compatibility": {
+            "passed": 92,
+            "total": 92,
+            "percentage": 100.0
+        },
+        "room_compatibility": {
+            "passed": 92,
+            "total": 92,
+            "percentage": 100.0
+        },
+        "budget_compatibility": {
+            "passed": 92,
+            "total": 92,
+            "percentage": 100.0
+        },
+        "climate_compatibility": {
+            "passed": 92,
+            "total": 92,
+            "percentage": 100.0
+        },
+        "application_safety": {
+            "passed": 92,
+            "total": 92,
+            "percentage": 100.0
+        },
+        "score_range": {
+            "passed": 92,
+            "total": 92,
+            "percentage": 100.0
+        },
+        "limitations_preserved": {
+            "passed": 92,
+            "total": 92,
+            "percentage": 100.0
+        },
+        "retrieval_grounding": {
+            "passed": 92,
+            "total": 92,
+            "percentage": 100.0
+        },
+        "coverage_consistency": {
+            "passed": 1,
+            "total": 1,
+            "percentage": 100.0
+        },
+        "engineering_disclaimer": {
+            "passed": 1,
+            "total": 1,
+            "percentage": 100.0
+        }
+    },
+    "violations": [],
+    "unresolved_details": [],
+    "scenario": "Garden and heavy rainfall",
+    "floorplan": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\diverse_prompt_tests_v2\\test_20261130_192020_363392\\architectural_floorplan.json",
+    "preferences": {
+        "location": "Kochi",
+        "budget": "standard",
+        "climate": "heavy_rainfall",
+        "style": "traditional",
+        "maintenance": "medium",
+        "eco_friendly": true
+    },
+    "offline": false,
+    "execution_seconds": 0.466,
+    "semantic_retrieval_count": 40,
+    "rag_status": "deterministic_fallback"
+}

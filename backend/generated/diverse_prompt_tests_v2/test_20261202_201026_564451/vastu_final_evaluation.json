@@ -1,0 +1,1475 @@
+{
+    "version": "1.0",
+    "success": true,
+    "status": "success",
+    "plot_facing": "south",
+    "compass": {
+        "top": "N",
+        "right": "E",
+        "bottom": "S",
+        "left": "W"
+    },
+    "summary": {
+        "overall_score": 35.61,
+        "compliance_level": "low_match",
+        "obtained_weighted_points": 19.9418,
+        "maximum_weighted_points": 56,
+        "total_rooms": 7,
+        "evaluated_rooms": 7,
+        "unevaluated_rooms": 0,
+        "rooms_needing_improvement": 7,
+        "rooms_without_improvement_flags": 0,
+        "rooms_with_discouraged_coverage": 2,
+        "evaluation_coverage_percentage": 100.0
+    },
+    "room_evaluations": [
+        {
+            "room_id": "living_1",
+            "room_type": "LivingRoom",
+            "applicable": true,
+            "status": "evaluated",
+            "rule_id": "vastu_living_001",
+            "weight": 8,
+            "reference_type": "building_footprint",
+            "center_direction": "SW",
+            "dominant_direction": "SW",
+            "center_compatibility": "neutral",
+            "dominant_compatibility": "neutral",
+            "preferred_directions": [
+                "N",
+                "E",
+                "NE"
+            ],
+            "alternative_directions": [
+                "NW"
+            ],
+            "discouraged_directions": [],
+            "direction_coverage": {
+                "NW": 0.0,
+                "N": 0.0,
+                "NE": 0.0,
+                "W": 15.865461,
+                "C": 14.437569,
+                "E": 0.0,
+                "SW": 36.49056,
+                "S": 33.20641,
+                "SE": 0.0
+            },
+            "score": 40.0,
+            "weighted_points": 3.2,
+            "maximum_weighted_points": 8,
+            "coverage_breakdown": {
+                "preferred": 0.0,
+                "alternative": 0.0,
+                "neutral": 100.0,
+                "discouraged": 0.0
+            },
+            "direction_details": [
+                {
+                    "direction": "NW",
+                    "direction_label": "North-West",
+                    "coverage_percentage": 0.0,
+                    "compatibility_category": "alternative",
+                    "compatibility_factor": 0.7,
+                    "score_contribution": 0.0
+                },
+                {
+                    "direction": "N",
+                    "direction_label": "North",
+                    "coverage_percentage": 0.0,
+                    "compatibility_category": "preferred",
+                    "compatibility_factor": 1.0,
+                    "score_contribution": 0.0
+                },
+                {
+                    "direction": "NE",
+                    "direction_label": "North-East",
+                    "coverage_percentage": 0.0,
+                    "compatibility_category": "preferred",
+                    "compatibility_factor": 1.0,
+                    "score_contribution": 0.0
+                },
+                {
+                    "direction": "W",
+                    "direction_label": "West",
+                    "coverage_percentage": 15.865461,
+                    "compatibility_category": "neutral",
+                    "compatibility_factor": 0.4,
+                    "score_contribution": 6.346184
+                },
+                {
+                    "direction": "C",
+                    "direction_label": "Centre",
+                    "coverage_percentage": 14.437569,
+                    "compatibility_category": "neutral",
+                    "compatibility_factor": 0.4,
+                    "score_contribution": 5.775028
+                },
+                {
+                    "direction": "E",
+                    "direction_label": "East",
+                    "coverage_percentage": 0.0,
+                    "compatibility_category": "preferred",
+                    "compatibility_factor": 1.0,
+                    "score_contribution": 0.0
+                },
+                {
+                    "direction": "SW",
+                    "direction_label": "South-West",
+                    "coverage_percentage": 36.49056,
+                    "compatibility_category": "neutral",
+                    "compatibility_factor": 0.4,
+                    "score_contribution": 14.596224
+                },
+                {
+                    "direction": "S",
+                    "direction_label": "South",
+                    "coverage_percentage": 33.20641,
+                    "compatibility_category": "neutral",
+                    "compatibility_factor": 0.4,
+                    "score_contribution": 13.282564
+                },
+                {
+                    "direction": "SE",
+                    "direction_label": "South-East",
+                    "coverage_percentage": 0.0,
+                    "compatibility_category": "neutral",
+                    "compatibility_factor": 0.4,
+                    "score_contribution": 0.0
+                }
+            ],
+            "compliance_level": "low_match",
+            "needs_improvement": true,
+            "explanation": "The LivingRoom centre is in the South-West zone. Its dominant zone is South-West. The configured traditional Vastu rule prefers North, East, North-East. 0.00% of the room area lies in preferred zones.",
+            "suggestions": [
+                "Consider locating the living room toward the north, east or northeast."
+            ],
+            "sources": [],
+            "engineering_verified": false
+        },
+        {
+            "room_id": "master_1",
+            "room_type": "MasterRoom",
+            "applicable": true,
+            "status": "evaluated",
+            "rule_id": "vastu_master_001",
+            "weight": 10,
+            "reference_type": "building_footprint",
+            "center_direction": "NW",
+            "dominant_direction": "NW",
+            "center_compatibility": "neutral",
+            "dominant_compatibility": "neutral",
+            "preferred_directions": [
+                "SW"
+            ],
+            "alternative_directions": [
+                "S",
+                "W"
+            ],
+            "discouraged_directions": [
+                "NE"
+            ],
+            "direction_coverage": {
+                "NW": 53.240741,
+                "N": 10.648148,
+                "NE": 0.0,
+                "W": 30.092593,
+                "C": 6.018519,
+                "E": 0.0,
+                "SW": 0.0,
+                "S": 0.0,
+                "SE": 0.0
+            },
+            "score": 49.027778,
+            "weighted_points": 4.902778,
+            "maximum_weighted_points": 10,
+            "coverage_breakdown": {
+                "preferred": 0.0,
+                "alternative": 30.092593,
+                "neutral": 69.907407,
+                "discouraged": 0.0
+            },
+            "direction_details": [
+                {
+                    "direction": "NW",
+                    "direction_label": "North-West",
+                    "coverage_percentage": 53.24074,
+                    "compatibility_category": "neutral",
+                    "compatibility_factor": 0.4,
+                    "score_contribution": 21.296296
+                },
+                {
+                    "direction": "N",
+                    "direction_label": "North",
+                    "coverage_percentage": 10.648148,
+                    "compatibility_category": "neutral",
+                    "compatibility_factor": 0.4,
+                    "score_contribution": 4.259259
+                },
+                {
+                    "direction": "NE",
+                    "direction_label": "North-East",
+                    "coverage_percentage": 0.0,
+                    "compatibility_category": "discouraged",
+                    "compatibility_factor": 0.0,
+                    "score_contribution": 0.0
+                },
+                {
+                    "direction": "W",
+                    "direction_label": "West",
+                    "coverage_percentage": 30.092593,
+                    "compatibility_category": "alternative",
+                    "compatibility_factor": 0.7,
+                    "score_contribution": 21.064815
+                },
+                {
+                    "direction": "C",
+                    "direction_label": "Centre",
+                    "coverage_percentage": 6.018519,
+                    "compatibility_category": "neutral",
+                    "compatibility_factor": 0.4,
+                    "score_contribution": 2.407408
+                },
+                {
+                    "direction": "E",
+                    "direction_label": "East",
+                    "coverage_percentage": 0.0,
+                    "compatibility_category": "neutral",
+                    "compatibility_factor": 0.4,
+                    "score_contribution": 0.0
+                },
+                {
+                    "direction": "SW",
+                    "direction_label": "South-West",
+                    "coverage_percentage": 0.0,
+                    "compatibility_category": "preferred",
+                    "compatibility_factor": 1.0,
+                    "score_contribution": 0.0
+                },
+                {
+                    "direction": "S",
+                    "direction_label": "South",
+                    "coverage_percentage": 0.0,
+                    "compatibility_category": "alternative",
+                    "compatibility_factor": 0.7,
+                    "score_contribution": 0.0
+                },
+                {
+                    "direction": "SE",
+                    "direction_label": "South-East",
+                    "coverage_percentage": 0.0,
+                    "compatibility_category": "neutral",
+                    "compatibility_factor": 0.4,
+                    "score_contribution": 0.0
+                }
+            ],
+            "compliance_level": "low_match",
+            "needs_improvement": true,
+            "explanation": "The MasterRoom centre is in the North-West zone. Its dominant zone is North-West. The configured traditional Vastu rule prefers South-West. 0.00% of the room area lies in preferred zones. 30.09% lies in alternative zones.",
+            "suggestions": [
+                "Consider placing the master bedroom toward the southwest, subject to layout feasibility."
+            ],
+            "sources": [],
+            "engineering_verified": false
+        },
+        {
+            "room_id": "bedroom_1",
+            "room_type": "CommonRoom",
+            "applicable": true,
+            "status": "evaluated",
+            "rule_id": "vastu_bedroom_001",
+            "weight": 7,
+            "reference_type": "building_footprint",
+            "center_direction": "SE",
+            "dominant_direction": "SE",
+            "center_compatibility": "neutral",
+            "dominant_compatibility": "neutral",
+            "preferred_directions": [
+                "W",
+                "NW"
+            ],
+            "alternative_directions": [
+                "S"
+            ],
+            "discouraged_directions": [],
+            "direction_coverage": {
+                "NW": 0.0,
+                "N": 0.0,
+                "NE": 0.0,
+                "W": 0.0,
+                "C": 2.502085,
+                "E": 27.800945,
+                "SW": 0.0,
+                "S": 5.754796,
+                "SE": 63.942174
+            },
+            "score": 41.726439,
+            "weighted_points": 2.920851,
+            "maximum_weighted_points": 7,
+            "coverage_breakdown": {
+                "preferred": 0.0,
+                "alternative": 5.754796,
+                "neutral": 94.245204,
+                "discouraged": 0.0
+            },
+            "direction_details": [
+                {
+                    "direction": "NW",
+                    "direction_label": "North-West",
+                    "coverage_percentage": 0.0,
+                    "compatibility_category": "preferred",
+                    "compatibility_factor": 1.0,
+                    "score_contribution": 0.0
+                },
+                {
+                    "direction": "N",
+                    "direction_label": "North",
+                    "coverage_percentage": 0.0,
+                    "compatibility_category": "neutral",
+                    "compatibility_factor": 0.4,
+                    "score_contribution": 0.0
+                },
+                {
+                    "direction": "NE",
+                    "direction_label": "North-East",
+                    "coverage_percentage": 0.0,
+                    "compatibility_category": "neutral",
+                    "compatibility_factor": 0.4,
+                    "score_contribution": 0.0
+                },
+                {
+                    "direction": "W",
+                    "direction_label": "West",
+                    "coverage_percentage": 0.0,
+                    "compatibility_category": "preferred",
+                    "compatibility_factor": 1.0,
+                    "score_contribution": 0.0
+                },
+                {
+                    "direction": "C",
+                    "direction_label": "Centre",
+                    "coverage_percentage": 2.502085,
+                    "compatibility_category": "neutral",
+                    "compatibility_factor": 0.4,
+                    "score_contribution": 1.000834
+                },
+                {
+                    "direction": "E",
+                    "direction_label": "East",
+                    "coverage_percentage": 27.800945,
+                    "compatibility_category": "neutral",
+                    "compatibility_factor": 0.4,
+                    "score_contribution": 11.120378
+                },
+                {
+                    "direction": "SW",
+                    "direction_label": "South-West",
+                    "coverage_percentage": 0.0,
+                    "compatibility_category": "neutral",
+                    "compatibility_factor": 0.4,
+                    "score_contribution": 0.0
+                },
+                {
+                    "direction": "S",
+                    "direction_label": "South",
+                    "coverage_percentage": 5.754796,
+                    "compatibility_category": "alternative",
+                    "compatibility_factor": 0.7,
+                    "score_contribution": 4.028357
+                },
+                {
+                    "direction": "SE",
+                    "direction_label": "South-East",
+                    "coverage_percentage": 63.942174,
+                    "compatibility_category": "neutral",
+                    "compatibility_factor": 0.4,
+                    "score_contribution": 25.57687
+                }
+            ],
+            "compliance_level": "low_match",
+            "needs_improvement": true,
+            "explanation": "The CommonRoom centre is in the South-East zone. Its dominant zone is South-East. The configured traditional Vastu rule prefers West, North-West. 0.00% of the room area lies in preferred zones. 5.75% lies in alternative zones.",
+            "suggestions": [
+                "Consider west or northwest placement according to the bedroom's intended use."
+            ],
+            "sources": [],
+            "engineering_verified": false
+        },
+        {
+            "room_id": "bathroom_1",
+            "room_type": "Bathroom",
+            "applicable": true,
+            "status": "evaluated",
+            "rule_id": "vastu_bathroom_001",
+            "weight": 8,
+            "reference_type": "building_footprint",
+            "center_direction": "N",
+            "dominant_direction": "N",
+            "center_compatibility": "neutral",
+            "dominant_compatibility": "neutral",
+            "preferred_directions": [
+                "W",
+                "NW"
+            ],
+            "alternative_directions": [
+                "S"
+            ],
+            "discouraged_directions": [
+                "NE",
+                "C"
+            ],
+            "direction_coverage": {
+                "NW": 0.0,
+                "N": 100.0,
+                "NE": 0.0,
+                "W": 0.0,
+                "C": 0.0,
+                "E": 0.0,
+                "SW": 0.0,
+                "S": 0.0,
+                "SE": 0.0
+            },
+            "score": 40.0,
+            "weighted_points": 3.2,
+            "maximum_weighted_points": 8,
+            "coverage_breakdown": {
+                "preferred": 0.0,
+                "alternative": 0.0,
+                "neutral": 100.0,
+                "discouraged": 0.0
+            },
+            "direction_details": [
+                {
+                    "direction": "NW",
+                    "direction_label": "North-West",
+                    "coverage_percentage": 0.0,
+                    "compatibility_category": "preferred",
+                    "compatibility_factor": 1.0,
+                    "score_contribution": 0.0
+                },
+                {
+                    "direction": "N",
+                    "direction_label": "North",
+                    "coverage_percentage": 100.0,
+                    "compatibility_category": "neutral",
+                    "compatibility_factor": 0.4,
+                    "score_contribution": 40.0
+                },
+                {
+                    "direction": "NE",
+                    "direction_label": "North-East",
+                    "coverage_percentage": 0.0,
+                    "compatibility_category": "discouraged",
+                    "compatibility_factor": 0.0,
+                    "score_contribution": 0.0
+                },
+                {
+                    "direction": "W",
+                    "direction_label": "West",
+                    "coverage_percentage": 0.0,
+                    "compatibility_category": "preferred",
+                    "compatibility_factor": 1.0,
+                    "score_contribution": 0.0
+                },
+                {
+                    "direction": "C",
+                    "direction_label": "Centre",
+                    "coverage_percentage": 0.0,
+                    "compatibility_category": "discouraged",
+                    "compatibility_factor": 0.0,
+                    "score_contribution": 0.0
+                },
+                {
+                    "direction": "E",
+                    "direction_label": "East",
+                    "coverage_percentage": 0.0,
+                    "compatibility_category": "neutral",
+                    "compatibility_factor": 0.4,
+                    "score_contribution": 0.0
+                },
+                {
+                    "direction": "SW",
+                    "direction_label": "South-West",
+                    "coverage_percentage": 0.0,
+                    "compatibility_category": "neutral",
+                    "compatibility_factor": 0.4,
+                    "score_contribution": 0.0
+                },
+                {
+                    "direction": "S",
+                    "direction_label": "South",
+                    "coverage_percentage": 0.0,
+                    "compatibility_category": "alternative",
+                    "compatibility_factor": 0.7,
+                    "score_contribution": 0.0
+                },
+                {
+                    "direction": "SE",
+                    "direction_label": "South-East",
+                    "coverage_percentage": 0.0,
+                    "compatibility_category": "neutral",
+                    "compatibility_factor": 0.4,
+                    "score_contribution": 0.0
+                }
+            ],
+            "compliance_level": "low_match",
+            "needs_improvement": true,
+            "explanation": "The Bathroom centre is in the North zone. Its dominant zone is North. The configured traditional Vastu rule prefers West, North-West. 0.00% of the room area lies in preferred zones.",
+            "suggestions": [
+                "Consider west or northwest placement while preserving plumbing and bedroom accessibility."
+            ],
+            "sources": [],
+            "engineering_verified": false
+        },
+        {
+            "room_id": "bathroom_2",
+            "room_type": "Bathroom",
+            "applicable": true,
+            "status": "evaluated",
+            "rule_id": "vastu_bathroom_001",
+            "weight": 8,
+            "reference_type": "building_footprint",
+            "center_direction": "N",
+            "dominant_direction": "N",
+            "center_compatibility": "neutral",
+            "dominant_compatibility": "neutral",
+            "preferred_directions": [
+                "W",
+                "NW"
+            ],
+            "alternative_directions": [
+                "S"
+            ],
+            "discouraged_directions": [
+                "NE",
+                "C"
+            ],
+            "direction_coverage": {
+                "NW": 0.0,
+                "N": 66.666667,
+                "NE": 33.333333,
+                "W": 0.0,
+                "C": 0.0,
+                "E": 0.0,
+                "SW": 0.0,
+                "S": 0.0,
+                "SE": 0.0
+            },
+            "score": 26.666667,
+            "weighted_points": 2.133333,
+            "maximum_weighted_points": 8,
+            "coverage_breakdown": {
+                "preferred": 0.0,
+                "alternative": 0.0,
+                "neutral": 66.666667,
+                "discouraged": 33.333333
+            },
+            "direction_details": [
+                {
+                    "direction": "NW",
+                    "direction_label": "North-West",
+                    "coverage_percentage": 0.0,
+                    "compatibility_category": "preferred",
+                    "compatibility_factor": 1.0,
+                    "score_contribution": 0.0
+                },
+                {
+                    "direction": "N",
+                    "direction_label": "North",
+                    "coverage_percentage": 66.666667,
+                    "compatibility_category": "neutral",
+                    "compatibility_factor": 0.4,
+                    "score_contribution": 26.666667
+                },
+                {
+                    "direction": "NE",
+                    "direction_label": "North-East",
+                    "coverage_percentage": 33.333333,
+                    "compatibility_category": "discouraged",
+                    "compatibility_factor": 0.0,
+                    "score_contribution": 0.0
+                },
+                {
+                    "direction": "W",
+                    "direction_label": "West",
+                    "coverage_percentage": 0.0,
+                    "compatibility_category": "preferred",
+                    "compatibility_factor": 1.0,
+                    "score_contribution": 0.0
+                },
+                {
+                    "direction": "C",
+                    "direction_label": "Centre",
+                    "coverage_percentage": 0.0,
+                    "compatibility_category": "discouraged",
+                    "compatibility_factor": 0.0,
+                    "score_contribution": 0.0
+                },
+                {
+                    "direction": "E",
+                    "direction_label": "East",
+                    "coverage_percentage": 0.0,
+                    "compatibility_category": "neutral",
+                    "compatibility_factor": 0.4,
+                    "score_contribution": 0.0
+                },
+                {
+                    "direction": "SW",
+                    "direction_label": "South-West",
+                    "coverage_percentage": 0.0,
+                    "compatibility_category": "neutral",
+                    "compatibility_factor": 0.4,
+                    "score_contribution": 0.0
+                },
+                {
+                    "direction": "S",
+                    "direction_label": "South",
+                    "coverage_percentage": 0.0,
+                    "compatibility_category": "alternative",
+                    "compatibility_factor": 0.7,
+                    "score_contribution": 0.0
+                },
+                {
+                    "direction": "SE",
+                    "direction_label": "South-East",
+                    "coverage_percentage": 0.0,
+                    "compatibility_category": "neutral",
+                    "compatibility_factor": 0.4,
+                    "score_contribution": 0.0
+                }
+            ],
+            "compliance_level": "low_match",
+            "needs_improvement": true,
+            "explanation": "The Bathroom centre is in the North zone. Its dominant zone is North. The configured traditional Vastu rule prefers West, North-West. 0.00% of the room area lies in preferred zones. 33.33% lies in discouraged zones.",
+            "suggestions": [
+                "Consider west or northwest placement while preserving plumbing and bedroom accessibility.",
+                "Reduce room area within discouraged zones where architectural feasibility permits."
+            ],
+            "sources": [],
+            "engineering_verified": false
+        },
+        {
+            "room_id": "kitchen_1",
+            "room_type": "Kitchen",
+            "applicable": true,
+            "status": "evaluated",
+            "rule_id": "vastu_kitchen_001",
+            "weight": 10,
+            "reference_type": "building_footprint",
+            "center_direction": "NE",
+            "dominant_direction": "NE",
+            "center_compatibility": "discouraged",
+            "dominant_compatibility": "discouraged",
+            "preferred_directions": [
+                "SE"
+            ],
+            "alternative_directions": [
+                "NW"
+            ],
+            "discouraged_directions": [
+                "NE"
+            ],
+            "direction_coverage": {
+                "NW": 0.0,
+                "N": 0.0,
+                "NE": 63.888889,
+                "W": 0.0,
+                "C": 0.0,
+                "E": 36.111111,
+                "SW": 0.0,
+                "S": 0.0,
+                "SE": 0.0
+            },
+            "score": 14.444444,
+            "weighted_points": 1.444444,
+            "maximum_weighted_points": 10,
+            "coverage_breakdown": {
+                "preferred": 0.0,
+                "alternative": 0.0,
+                "neutral": 36.111111,
+                "discouraged": 63.888889
+            },
+            "direction_details": [
+                {
+                    "direction": "NW",
+                    "direction_label": "North-West",
+                    "coverage_percentage": 0.0,
+                    "compatibility_category": "alternative",
+                    "compatibility_factor": 0.7,
+                    "score_contribution": 0.0
+                },
+                {
+                    "direction": "N",
+                    "direction_label": "North",
+                    "coverage_percentage": 0.0,
+                    "compatibility_category": "neutral",
+                    "compatibility_factor": 0.4,
+                    "score_contribution": 0.0
+                },
+                {
+                    "direction": "NE",
+                    "direction_label": "North-East",
+                    "coverage_percentage": 63.888889,
+                    "compatibility_category": "discouraged",
+                    "compatibility_factor": 0.0,
+                    "score_contribution": 0.0
+                },
+                {
+                    "direction": "W",
+                    "direction_label": "West",
+                    "coverage_percentage": 0.0,
+                    "compatibility_category": "neutral",
+                    "compatibility_factor": 0.4,
+                    "score_contribution": 0.0
+                },
+                {
+                    "direction": "C",
+                    "direction_label": "Centre",
+                    "coverage_percentage": 0.0,
+                    "compatibility_category": "neutral",
+                    "compatibility_factor": 0.4,
+                    "score_contribution": 0.0
+                },
+                {
+                    "direction": "E",
+                    "direction_label": "East",
+                    "coverage_percentage": 36.111111,
+                    "compatibility_category": "neutral",
+                    "compatibility_factor": 0.4,
+                    "score_contribution": 14.444444
+                },
+                {
+                    "direction": "SW",
+                    "direction_label": "South-West",
+                    "coverage_percentage": 0.0,
+                    "compatibility_category": "neutral",
+                    "compatibility_factor": 0.4,
+                    "score_contribution": 0.0
+                },
+                {
+                    "direction": "S",
+                    "direction_label": "South",
+                    "coverage_percentage": 0.0,
+                    "compatibility_category": "neutral",
+                    "compatibility_factor": 0.4,
+                    "score_contribution": 0.0
+                },
+                {
+                    "direction": "SE",
+                    "direction_label": "South-East",
+                    "coverage_percentage": 0.0,
+                    "compatibility_category": "preferred",
+                    "compatibility_factor": 1.0,
+                    "score_contribution": 0.0
+                }
+            ],
+            "compliance_level": "low_match",
+            "needs_improvement": true,
+            "explanation": "The Kitchen centre is in the North-East zone. Its dominant zone is North-East. The configured traditional Vastu rule prefers South-East. 0.00% of the room area lies in preferred zones. 63.89% lies in discouraged zones.",
+            "suggestions": [
+                "Consider southeast placement or northwest as an alternative.",
+                "Reduce room area within discouraged zones where architectural feasibility permits."
+            ],
+            "sources": [],
+            "engineering_verified": false
+        },
+        {
+            "room_id": "dining_1",
+            "room_type": "DiningRoom",
+            "applicable": true,
+            "status": "evaluated",
+            "rule_id": "vastu_dining_001",
+            "weight": 5,
+            "reference_type": "building_footprint",
+            "center_direction": "C",
+            "dominant_direction": "C",
+            "center_compatibility": "neutral",
+            "dominant_compatibility": "neutral",
+            "preferred_directions": [
+                "W"
+            ],
+            "alternative_directions": [
+                "E",
+                "NW"
+            ],
+            "discouraged_directions": [],
+            "direction_coverage": {
+                "NW": 0.0,
+                "N": 36.522634,
+                "NE": 7.304527,
+                "W": 0.0,
+                "C": 46.8107,
+                "E": 9.36214,
+                "SW": 0.0,
+                "S": 0.0,
+                "SE": 0.0
+            },
+            "score": 42.808642,
+            "weighted_points": 2.140432,
+            "maximum_weighted_points": 5,
+            "coverage_breakdown": {
+                "preferred": 0.0,
+                "alternative": 9.36214,
+                "neutral": 90.63786,
+                "discouraged": 0.0
+            },
+            "direction_details": [
+                {
+                    "direction": "NW",
+                    "direction_label": "North-West",
+                    "coverage_percentage": 0.0,
+                    "compatibility_category": "alternative",
+                    "compatibility_factor": 0.7,
+                    "score_contribution": 0.0
+                },
+                {
+                    "direction": "N",
+                    "direction_label": "North",
+                    "coverage_percentage": 36.522634,
+                    "compatibility_category": "neutral",
+                    "compatibility_factor": 0.4,
+                    "score_contribution": 14.609053
+                },
+                {
+                    "direction": "NE",
+                    "direction_label": "North-East",
+                    "coverage_percentage": 7.304527,
+                    "compatibility_category": "neutral",
+                    "compatibility_factor": 0.4,
+                    "score_contribution": 2.921811
+                },
+                {
+                    "direction": "W",
+                    "direction_label": "West",
+                    "coverage_percentage": 0.0,
+                    "compatibility_category": "preferred",
+                    "compatibility_factor": 1.0,
+                    "score_contribution": 0.0
+                },
+                {
+                    "direction": "C",
+                    "direction_label": "Centre",
+                    "coverage_percentage": 46.8107,
+                    "compatibility_category": "neutral",
+                    "compatibility_factor": 0.4,
+                    "score_contribution": 18.72428
+                },
+                {
+                    "direction": "E",
+                    "direction_label": "East",
+                    "coverage_percentage": 9.36214,
+                    "compatibility_category": "alternative",
+                    "compatibility_factor": 0.7,
+                    "score_contribution": 6.553498
+                },
+                {
+                    "direction": "SW",
+                    "direction_label": "South-West",
+                    "coverage_percentage": 0.0,
+                    "compatibility_category": "neutral",
+                    "compatibility_factor": 0.4,
+                    "score_contribution": 0.0
+                },
+                {
+                    "direction": "S",
+                    "direction_label": "South",
+                    "coverage_percentage": 0.0,
+                    "compatibility_category": "neutral",
+                    "compatibility_factor": 0.4,
+                    "score_contribution": 0.0
+                },
+                {
+                    "direction": "SE",
+                    "direction_label": "South-East",
+                    "coverage_percentage": 0.0,
+                    "compatibility_category": "neutral",
+                    "compatibility_factor": 0.4,
+                    "score_contribution": 0.0
+                }
+            ],
+            "compliance_level": "low_match",
+            "needs_improvement": true,
+            "explanation": "The DiningRoom centre is in the Centre zone. Its dominant zone is Centre. The configured traditional Vastu rule prefers West. 0.00% of the room area lies in preferred zones. 9.36% lies in alternative zones.",
+            "suggestions": [
+                "Consider west placement while maintaining convenient access to the kitchen."
+            ],
+            "sources": [],
+            "engineering_verified": false
+        }
+    ],
+    "improvement_suggestions": [
+        {
+            "room_id": "kitchen_1",
+            "room_type": "Kitchen",
+            "current_direction": "NE",
+            "preferred_directions": [
+                "SE"
+            ],
+            "score": 14.444444,
+            "potential_weighted_point_gain": 8.5556,
+            "suggestions": [
+                "Consider southeast placement or northwest as an alternative.",
+                "Reduce room area within discouraged zones where architectural feasibility permits."
+            ],
+            "requires_geometry_revalidation": true
+        },
+        {
+            "room_id": "bathroom_2",
+            "room_type": "Bathroom",
+            "current_direction": "N",
+            "preferred_directions": [
+                "W",
+                "NW"
+            ],
+            "score": 26.666667,
+            "potential_weighted_point_gain": 5.8667,
+            "suggestions": [
+                "Consider west or northwest placement while preserving plumbing and bedroom accessibility.",
+                "Reduce room area within discouraged zones where architectural feasibility permits."
+            ],
+            "requires_geometry_revalidation": true
+        },
+        {
+            "room_id": "master_1",
+            "room_type": "MasterRoom",
+            "current_direction": "NW",
+            "preferred_directions": [
+                "SW"
+            ],
+            "score": 49.027778,
+            "potential_weighted_point_gain": 5.0972,
+            "suggestions": [
+                "Consider placing the master bedroom toward the southwest, subject to layout feasibility."
+            ],
+            "requires_geometry_revalidation": true
+        },
+        {
+            "room_id": "bathroom_1",
+            "room_type": "Bathroom",
+            "current_direction": "N",
+            "preferred_directions": [
+                "W",
+                "NW"
+            ],
+            "score": 40.0,
+            "potential_weighted_point_gain": 4.8,
+            "suggestions": [
+                "Consider west or northwest placement while preserving plumbing and bedroom accessibility."
+            ],
+            "requires_geometry_revalidation": true
+        },
+        {
+            "room_id": "living_1",
+            "room_type": "LivingRoom",
+            "current_direction": "SW",
+            "preferred_directions": [
+                "N",
+                "E",
+                "NE"
+            ],
+            "score": 40.0,
+            "potential_weighted_point_gain": 4.8,
+            "suggestions": [
+                "Consider locating the living room toward the north, east or northeast."
+            ],
+            "requires_geometry_revalidation": true
+        },
+        {
+            "room_id": "bedroom_1",
+            "room_type": "CommonRoom",
+            "current_direction": "SE",
+            "preferred_directions": [
+                "W",
+                "NW"
+            ],
+            "score": 41.726439,
+            "potential_weighted_point_gain": 4.0791,
+            "suggestions": [
+                "Consider west or northwest placement according to the bedroom's intended use."
+            ],
+            "requires_geometry_revalidation": true
+        },
+        {
+            "room_id": "dining_1",
+            "room_type": "DiningRoom",
+            "current_direction": "C",
+            "preferred_directions": [
+                "W"
+            ],
+            "score": 42.808642,
+            "potential_weighted_point_gain": 2.8596,
+            "suggestions": [
+                "Consider west placement while maintaining convenient access to the kitchen."
+            ],
+            "requires_geometry_revalidation": true
+        }
+    ],
+    "direction_mapping": {
+        "version": "1.0",
+        "success": true,
+        "plot_facing": "south",
+        "compass": {
+            "top": "N",
+            "right": "E",
+            "bottom": "S",
+            "left": "W"
+        },
+        "room_count": 7,
+        "rooms": [
+            {
+                "room_id": "living_1",
+                "room_type": "LivingRoom",
+                "reference_type": "building_footprint",
+                "center_inches": {
+                    "x": 113.5,
+                    "y": 320.0
+                },
+                "center_direction": "SW",
+                "center_direction_label": "South-West",
+                "dominant_direction": "SW",
+                "dominant_directions": [
+                    "SW"
+                ],
+                "dominant_coverage_percentage": 36.4906,
+                "direction_coverage": {
+                    "NW": 0.0,
+                    "N": 0.0,
+                    "NE": 0.0,
+                    "W": 15.865461,
+                    "C": 14.437569,
+                    "E": 0.0,
+                    "SW": 36.49056,
+                    "S": 33.20641,
+                    "SE": 0.0
+                },
+                "grid_row": 2,
+                "grid_column": 0,
+                "normalized_center": {
+                    "x": 0.318333,
+                    "y": 0.76087
+                },
+                "plot_facing": "south",
+                "mapping_method": "3x3_directional_zoning"
+            },
+            {
+                "room_id": "master_1",
+                "room_type": "MasterRoom",
+                "reference_type": "building_footprint",
+                "center_inches": {
+                    "x": 78.0,
+                    "y": 159.0
+                },
+                "center_direction": "NW",
+                "center_direction_label": "North-West",
+                "dominant_direction": "NW",
+                "dominant_directions": [
+                    "NW"
+                ],
+                "dominant_coverage_percentage": 53.2407,
+                "direction_coverage": {
+                    "NW": 53.240741,
+                    "N": 10.648148,
+                    "NE": 0.0,
+                    "W": 30.092593,
+                    "C": 6.018519,
+                    "E": 0.0,
+                    "SW": 0.0,
+                    "S": 0.0,
+                    "SE": 0.0
+                },
+                "grid_row": 0,
+                "grid_column": 0,
+                "normalized_center": {
+                    "x": 0.2,
+                    "y": 0.26087
+                },
+                "plot_facing": "south",
+                "mapping_method": "3x3_directional_zoning"
+            },
+            {
+                "room_id": "bedroom_1",
+                "room_type": "CommonRoom",
+                "reference_type": "building_footprint",
+                "center_inches": {
+                    "x": 263.5,
+                    "y": 320.0
+                },
+                "center_direction": "SE",
+                "center_direction_label": "South-East",
+                "dominant_direction": "SE",
+                "dominant_directions": [
+                    "SE"
+                ],
+                "dominant_coverage_percentage": 63.9422,
+                "direction_coverage": {
+                    "NW": 0.0,
+                    "N": 0.0,
+                    "NE": 0.0,
+                    "W": 0.0,
+                    "C": 2.502085,
+                    "E": 27.800945,
+                    "SW": 0.0,
+                    "S": 5.754796,
+                    "SE": 63.942174
+                },
+                "grid_row": 2,
+                "grid_column": 2,
+                "normalized_center": {
+                    "x": 0.818333,
+                    "y": 0.76087
+                },
+                "plot_facing": "south",
+                "mapping_method": "3x3_directional_zoning"
+            },
+            {
+                "room_id": "bathroom_1",
+                "room_type": "Bathroom",
+                "reference_type": "building_footprint",
+                "center_inches": {
+                    "x": 162.0,
+                    "y": 105.0
+                },
+                "center_direction": "N",
+                "center_direction_label": "North",
+                "dominant_direction": "N",
+                "dominant_directions": [
+                    "N"
+                ],
+                "dominant_coverage_percentage": 100.0,
+                "direction_coverage": {
+                    "NW": 0.0,
+                    "N": 100.0,
+                    "NE": 0.0,
+                    "W": 0.0,
+                    "C": 0.0,
+                    "E": 0.0,
+                    "SW": 0.0,
+                    "S": 0.0,
+                    "SE": 0.0
+                },
+                "grid_row": 0,
+                "grid_column": 1,
+                "normalized_center": {
+                    "x": 0.48,
+                    "y": 0.093168
+                },
+                "plot_facing": "south",
+                "mapping_method": "3x3_directional_zoning"
+            },
+            {
+                "room_id": "bathroom_2",
+                "room_type": "Bathroom",
+                "reference_type": "building_footprint",
+                "center_inches": {
+                    "x": 210.0,
+                    "y": 105.0
+                },
+                "center_direction": "N",
+                "center_direction_label": "North",
+                "dominant_direction": "N",
+                "dominant_directions": [
+                    "N"
+                ],
+                "dominant_coverage_percentage": 66.6667,
+                "direction_coverage": {
+                    "NW": 0.0,
+                    "N": 66.666667,
+                    "NE": 33.333333,
+                    "W": 0.0,
+                    "C": 0.0,
+                    "E": 0.0,
+                    "SW": 0.0,
+                    "S": 0.0,
+                    "SE": 0.0
+                },
+                "grid_row": 0,
+                "grid_column": 1,
+                "normalized_center": {
+                    "x": 0.64,
+                    "y": 0.093168
+                },
+                "plot_facing": "south",
+                "mapping_method": "3x3_directional_zoning"
+            },
+            {
+                "room_id": "kitchen_1",
+                "room_type": "Kitchen",
+                "reference_type": "building_footprint",
+                "center_inches": {
+                    "x": 276.0,
+                    "y": 159.0
+                },
+                "center_direction": "NE",
+                "center_direction_label": "North-East",
+                "dominant_direction": "NE",
+                "dominant_directions": [
+                    "NE"
+                ],
+                "dominant_coverage_percentage": 63.8889,
+                "direction_coverage": {
+                    "NW": 0.0,
+                    "N": 0.0,
+                    "NE": 63.888889,
+                    "W": 0.0,
+                    "C": 0.0,
+                    "E": 36.111111,
+                    "SW": 0.0,
+                    "S": 0.0,
+                    "SE": 0.0
+                },
+                "grid_row": 0,
+                "grid_column": 2,
+                "normalized_center": {
+                    "x": 0.86,
+                    "y": 0.26087
+                },
+                "plot_facing": "south",
+                "mapping_method": "3x3_directional_zoning"
+            },
+            {
+                "room_id": "dining_1",
+                "room_type": "DiningRoom",
+                "reference_type": "building_footprint",
+                "center_inches": {
+                    "x": 186.0,
+                    "y": 189.0
+                },
+                "center_direction": "C",
+                "center_direction_label": "Centre",
+                "dominant_direction": "C",
+                "dominant_directions": [
+                    "C"
+                ],
+                "dominant_coverage_percentage": 46.8107,
+                "direction_coverage": {
+                    "NW": 0.0,
+                    "N": 36.522634,
+                    "NE": 7.304527,
+                    "W": 0.0,
+                    "C": 46.8107,
+                    "E": 9.36214,
+                    "SW": 0.0,
+                    "S": 0.0,
+                    "SE": 0.0
+                },
+                "grid_row": 1,
+                "grid_column": 1,
+                "normalized_center": {
+                    "x": 0.56,
+                    "y": 0.354037
+                },
+                "plot_facing": "south",
+                "mapping_method": "3x3_directional_zoning"
+            }
+        ],
+        "plot_zones": [
+            {
+                "direction": "NW",
+                "direction_label": "North-West",
+                "grid_row": 0,
+                "grid_column": 0,
+                "x": 0.0,
+                "y": 0.0,
+                "width": 120.0,
+                "length": 160.0
+            },
+            {
+                "direction": "N",
+                "direction_label": "North",
+                "grid_row": 0,
+                "grid_column": 1,
+                "x": 120.0,
+                "y": 0.0,
+                "width": 120.0,
+                "length": 160.0
+            },
+            {
+                "direction": "NE",
+                "direction_label": "North-East",
+                "grid_row": 0,
+                "grid_column": 2,
+                "x": 240.0,
+                "y": 0.0,
+                "width": 120.0,
+                "length": 160.0
+            },
+            {
+                "direction": "W",
+                "direction_label": "West",
+                "grid_row": 1,
+                "grid_column": 0,
+                "x": 0.0,
+                "y": 160.0,
+                "width": 120.0,
+                "length": 160.0
+            },
+            {
+                "direction": "C",
+                "direction_label": "Centre",
+                "grid_row": 1,
+                "grid_column": 1,
+                "x": 120.0,
+                "y": 160.0,
+                "width": 120.0,
+                "length": 160.0
+            },
+            {
+                "direction": "E",
+                "direction_label": "East",
+                "grid_row": 1,
+                "grid_column": 2,
+                "x": 240.0,
+                "y": 160.0,
+                "width": 120.0,
+                "length": 160.0
+            },
+            {
+                "direction": "SW",
+                "direction_label": "South-West",
+                "grid_row": 2,
+                "grid_column": 0,
+                "x": 0.0,
+                "y": 320.0,
+                "width": 120.0,
+                "length": 160.0
+            },
+            {
+                "direction": "S",
+                "direction_label": "South",
+                "grid_row": 2,
+                "grid_column": 1,
+                "x": 120.0,
+                "y": 320.0,
+                "width": 120.0,
+                "length": 160.0
+            },
+            {
+                "direction": "SE",
+                "direction_label": "South-East",
+                "grid_row": 2,
+                "grid_column": 2,
+                "x": 240.0,
+                "y": 320.0,
+                "width": 120.0,
+                "length": 160.0
+            }
+        ],
+        "building_zones": [
+            {
+                "direction": "NW",
+                "direction_label": "North-West",
+                "grid_row": 0,
+                "grid_column": 0,
+                "x": 18.0,
+                "y": 75.0,
+                "width": 100.0,
+                "length": 107.33333333333333
+            },
+            {
+                "direction": "N",
+                "direction_label": "North",
+                "grid_row": 0,
+                "grid_column": 1,
+                "x": 118.0,
+                "y": 75.0,
+                "width": 100.0,
+                "length": 107.33333333333333
+            },
+            {
+                "direction": "NE",
+                "direction_label": "North-East",
+                "grid_row": 0,
+                "grid_column": 2,
+                "x": 218.0,
+                "y": 75.0,
+                "width": 100.0,
+                "length": 107.33333333333333
+            },
+            {
+                "direction": "W",
+                "direction_label": "West",
+                "grid_row": 1,
+                "grid_column": 0,
+                "x": 18.0,
+                "y": 182.33333333333331,
+                "width": 100.0,
+                "length": 107.33333333333333
+            },
+            {
+                "direction": "C",
+                "direction_label": "Centre",
+                "grid_row": 1,
+                "grid_column": 1,
+                "x": 118.0,
+                "y": 182.33333333333331,
+                "width": 100.0,
+                "length": 107.33333333333333
+            },
+            {
+                "direction": "E",
+                "direction_label": "East",
+                "grid_row": 1,
+                "grid_column": 2,
+                "x": 218.0,
+                "y": 182.33333333333331,
+                "width": 100.0,
+                "length": 107.33333333333333
+            },
+            {
+                "direction": "SW",
+                "direction_label": "South-West",
+                "grid_row": 2,
+                "grid_column": 0,
+                "x": 18.0,
+                "y": 289.66666666666663,
+                "width": 100.0,
+                "length": 107.33333333333333
+            },
+            {
+                "direction": "S",
+                "direction_label": "South",
+                "grid_row": 2,
+                "grid_column": 1,
+                "x": 118.0,
+                "y": 289.66666666666663,
+                "width": 100.0,
+                "length": 107.33333333333333
+            },
+            {
+                "direction": "SE",
+                "direction_label": "South-East",
+                "grid_row": 2,
+                "grid_column": 2,
+                "x": 218.0,
+                "y": 289.66666666666663,
+                "width": 100.0,
+                "length": 107.33333333333333
+            }
+        ],
+        "mapping_method": "3x3_directional_zoning",
+        "engineering_verified": false
+    },
+    "evaluation_method": "area_weighted_directional_rules",
+    "reference_frames": {
+        "indoor_rooms": "building_footprint",
+        "outdoor_spaces": "plot_boundary"
+    },
+    "knowledge_base_version": "1.0",
+    "traditional_guidelines": true,
+    "scientifically_validated": false,
+    "sources_verified": false,
+    "engineering_verified": false,
+    "construction_ready": false,
+    "entrance_evaluated": false,
+    "central_space_evaluated": false,
+    "warnings": [
+        "Vastu scores represent matching against configured traditional guidelines.",
+        "Rule weights and compatibility factors are application-defined heuristics.",
+        "Entrance placement and central open-space rules are not evaluated in this version.",
+        "Improvement suggestions do not guarantee that a feasible revised layout exists.",
+        "Structural safety, accessibility and building regulations take priority.",
+        "Knowledge base sources have not been independently verified."
+    ],
+    "house_type": null,
+    "orientation_source": "user_confirmed"
+}

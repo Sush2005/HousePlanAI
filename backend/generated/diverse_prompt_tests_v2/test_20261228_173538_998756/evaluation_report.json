@@ -1,0 +1,69 @@
+{
+    "pipeline_version": "2.0",
+    "success": false,
+    "status": "clarification_required",
+    "prompt": "Design a practical single-floor 2BHK residential house on a 40 ft × 50 ft rectangular plot.\n\nInclude:\n- One spacious living room near the main entrance.\n- One master bedroom with one attached bathroom.\n- One additional bedroom.\n- One common bathroom accessible from the living area.\n- One kitchen connected directly to the dining room.\n- One dining room positioned between the living room and kitchen.\n- One small storage room near the kitchen.\n- One garden in the front-left corner of the plot.\n- One single-car parking space in the front-right corner, close to the main entrance.\n\nKeep the garden and parking outside the building footprint but within the plot boundary. Place all indoor rooms inside the building footprint.\n\nEnsure that all rooms have practical dimensions, sufficient circulation space and no overlapping areas. Provide convenient access between connected rooms. Keep the building layout compact and suitable for an Indian family.\n\nGenerate a clear 2D architectural floor plan with room labels, dimensions, walls, doors and windows. Prioritize functional room arrangement and accessibility.",
+    "mode": "automatic",
+    "parser_used": "offline",
+    "router": {
+        "version": "2.0",
+        "parser_used": "offline",
+        "fallback_used": true,
+        "fallback_reason": "online_timeout",
+        "online_attempted": true,
+        "online_timeout_seconds": 25.0,
+        "online_elapsed_seconds": 25.034,
+        "total_elapsed_seconds": 25.038,
+        "requires_specification_review": false
+    },
+    "architectural_preferences": {
+        "main_entrance": {
+            "requested": true,
+            "direction": "front",
+            "opens_into": null
+        },
+        "preserve_bedroom_privacy": false,
+        "common_bathroom_public_access": false,
+        "attached_bathroom_exclusive_access": false,
+        "minimize_unused_space": false
+    },
+    "specification_review": {
+        "required": false,
+        "approved": null
+    },
+    "output_directory": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\diverse_prompt_tests_v2\\test_20261228_173538_998756",
+    "stages": {
+        "1. INTELLIGENT PARSING": {
+            "execution_success": true,
+            "elapsed_seconds": 25.038
+        }
+    },
+    "evaluation": null,
+    "failure_stage": "1. INTELLIGENT PARSING",
+    "error": null,
+    "vastu_preferences": {
+        "enabled": true,
+        "plot_facing": "south",
+        "mode": "balanced"
+    },
+    "parser_response": {
+        "status": "clarification_required",
+        "message": "Additional information is required before generating your house plan.",
+        "can_generate_plan": false,
+        "questions": [
+            "Which garden should receive the requested location?",
+            "Please clarify the relationship between storage room and kitchen.",
+            "You mentioned 'kitchen' 2 times. Are these separate rooms or references to the same room?",
+            "You mentioned 'garden' 2 times. Are these separate rooms or references to the same room?",
+            "The offline parser cannot yet reliably extract between. Please simplify or clarify this requirement.",
+            "Please specify which bedroom owns the attached bathroom."
+        ],
+        "unsupported_requirements": [],
+        "warnings": [],
+        "assumptions": [
+            "bathroom_1 is assumed to be attached to the master bedroom."
+        ],
+        "error": null
+    },
+    "total_execution_seconds": 25.042
+}

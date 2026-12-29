@@ -1,0 +1,1 @@
+Design a single-storey 2BHK house on a 30 by 40 feet plot. Include a medium living room in the front region, a master bedroom in the left region, a common bedroom in the right region, an attached master bathroom, a common bathroom, a kitchen in the rear region and a dining room near the kitchen. Preserve bedroom privacy and minimize unused indoor space.

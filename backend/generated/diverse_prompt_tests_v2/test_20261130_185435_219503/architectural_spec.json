@@ -1,0 +1,88 @@
+{
+    "schema_version": "2.0",
+    "plot": {
+        "width": 20.0,
+        "length": 30.0,
+        "unit": "ft",
+        "facing": null,
+        "area_sqft": 600.0,
+        "aspect_ratio": 0.6666666666666666,
+        "original_dimensions": {
+            "width": 20.0,
+            "length": 30.0,
+            "unit": "ft"
+        }
+    },
+    "building": {
+        "total_floors": 1,
+        "floor_level": 0
+    },
+    "house_type": "1BHK",
+    "rooms": [
+        {
+            "id": "living_1",
+            "type": "LivingRoom",
+            "size": null,
+            "dimensions": null,
+            "area": null,
+            "attached_to": null
+        },
+        {
+            "id": "bedroom_1",
+            "type": "CommonRoom",
+            "size": null,
+            "dimensions": null,
+            "area": null,
+            "attached_to": null
+        },
+        {
+            "id": "kitchen_1",
+            "type": "Kitchen",
+            "size": null,
+            "dimensions": null,
+            "area": null,
+            "attached_to": null
+        },
+        {
+            "id": "bathroom_1",
+            "type": "Bathroom",
+            "size": null,
+            "dimensions": null,
+            "area": null,
+            "attached_to": null
+        }
+    ],
+    "relationships": [],
+    "validation": {
+        "success": true,
+        "warnings": [],
+        "area_summary": {
+            "total_min_area_sqft": 0.0,
+            "plot_area_sqft": 600.0,
+            "remaining_area_upper_bound_sqft": 600.0,
+            "room_area_bounds": {
+                "living_1": {
+                    "min_area_sqft": 0.0,
+                    "max_area_sqft": 600.0
+                },
+                "bedroom_1": {
+                    "min_area_sqft": 0.0,
+                    "max_area_sqft": 600.0
+                },
+                "kitchen_1": {
+                    "min_area_sqft": 0.0,
+                    "max_area_sqft": 600.0
+                },
+                "bathroom_1": {
+                    "min_area_sqft": 0.0,
+                    "max_area_sqft": 600.0
+                }
+            }
+        },
+        "allowed_locations": {},
+        "allowed_plot_region_bounds": {},
+        "building_central_rooms": [],
+        "hard_relationship_count": 0,
+        "soft_relationship_count": 0
+    }
+}

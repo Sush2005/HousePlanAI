@@ -1,0 +1,1026 @@
+{
+    "version": "1.0",
+    "success": true,
+    "building_requirements": [
+        {
+            "requirement_id": "building_wall",
+            "scope": "building",
+            "room_type": "Building",
+            "category": "wall",
+            "context": {
+                "building_area_sqft": 580.0
+            }
+        },
+        {
+            "requirement_id": "building_roofing",
+            "scope": "building",
+            "room_type": "Building",
+            "category": "roofing",
+            "context": {
+                "building_area_sqft": 580.0
+            }
+        },
+        {
+            "requirement_id": "building_wall_finish",
+            "scope": "building",
+            "room_type": "Building",
+            "category": "wall_finish",
+            "context": {
+                "building_area_sqft": 580.0
+            }
+        },
+        {
+            "requirement_id": "building_waterproofing",
+            "scope": "building",
+            "room_type": "Building",
+            "category": "waterproofing",
+            "context": {
+                "building_area_sqft": 580.0,
+                "conditional": true,
+                "note": "Waterproofing system depends on the selected roof assembly and professional design."
+            }
+        }
+    ],
+    "room_requirements": [
+        {
+            "requirement_id": "living_1_flooring",
+            "scope": "room",
+            "room_type": "LivingRoom",
+            "category": "flooring",
+            "context": {
+                "room_id": "living_1",
+                "width_ft": 10.83,
+                "length_ft": 13.0,
+                "area_sqft": 140.83,
+                "attached_to": null
+            }
+        },
+        {
+            "requirement_id": "living_1_wall_finish",
+            "scope": "room",
+            "room_type": "LivingRoom",
+            "category": "wall_finish",
+            "context": {
+                "room_id": "living_1",
+                "width_ft": 10.83,
+                "length_ft": 13.0,
+                "area_sqft": 140.83,
+                "attached_to": null
+            }
+        },
+        {
+            "requirement_id": "living_1_window",
+            "scope": "room",
+            "room_type": "LivingRoom",
+            "category": "window",
+            "context": {
+                "room_id": "living_1",
+                "width_ft": 10.83,
+                "length_ft": 13.0,
+                "area_sqft": 140.83,
+                "attached_to": null,
+                "window_ids": [
+                    "window_1"
+                ],
+                "conditional": true,
+                "note": "Material option for preliminary window candidates only."
+            }
+        },
+        {
+            "requirement_id": "master_1_flooring",
+            "scope": "room",
+            "room_type": "MasterRoom",
+            "category": "flooring",
+            "context": {
+                "room_id": "master_1",
+                "width_ft": 10.83,
+                "length_ft": 11.0,
+                "area_sqft": 119.17,
+                "attached_to": null
+            }
+        },
+        {
+            "requirement_id": "master_1_wall_finish",
+            "scope": "room",
+            "room_type": "MasterRoom",
+            "category": "wall_finish",
+            "context": {
+                "room_id": "master_1",
+                "width_ft": 10.83,
+                "length_ft": 11.0,
+                "area_sqft": 119.17,
+                "attached_to": null
+            }
+        },
+        {
+            "requirement_id": "master_1_window",
+            "scope": "room",
+            "room_type": "MasterRoom",
+            "category": "window",
+            "context": {
+                "room_id": "master_1",
+                "width_ft": 10.83,
+                "length_ft": 11.0,
+                "area_sqft": 119.17,
+                "attached_to": null,
+                "window_ids": [
+                    "window_2"
+                ],
+                "conditional": true,
+                "note": "Material option for preliminary window candidates only."
+            }
+        },
+        {
+            "requirement_id": "bedroom_1_flooring",
+            "scope": "room",
+            "room_type": "CommonRoom",
+            "category": "flooring",
+            "context": {
+                "room_id": "bedroom_1",
+                "width_ft": 9.17,
+                "length_ft": 10.0,
+                "area_sqft": 91.67,
+                "attached_to": null
+            }
+        },
+        {
+            "requirement_id": "bedroom_1_wall_finish",
+            "scope": "room",
+            "room_type": "CommonRoom",
+            "category": "wall_finish",
+            "context": {
+                "room_id": "bedroom_1",
+                "width_ft": 9.17,
+                "length_ft": 10.0,
+                "area_sqft": 91.67,
+                "attached_to": null
+            }
+        },
+        {
+            "requirement_id": "bedroom_1_window",
+            "scope": "room",
+            "room_type": "CommonRoom",
+            "category": "window",
+            "context": {
+                "room_id": "bedroom_1",
+                "width_ft": 9.17,
+                "length_ft": 10.0,
+                "area_sqft": 91.67,
+                "attached_to": null,
+                "window_ids": [
+                    "window_4"
+                ],
+                "conditional": true,
+                "note": "Material option for preliminary window candidates only."
+            }
+        },
+        {
+            "requirement_id": "bathroom_1_flooring",
+            "scope": "room",
+            "room_type": "Bathroom",
+            "category": "flooring",
+            "context": {
+                "room_id": "bathroom_1",
+                "width_ft": 6.83,
+                "length_ft": 5.0,
+                "area_sqft": 34.17,
+                "attached_to": "master_1"
+            }
+        },
+        {
+            "requirement_id": "bathroom_1_wall_finish",
+            "scope": "room",
+            "room_type": "Bathroom",
+            "category": "wall_finish",
+            "context": {
+                "room_id": "bathroom_1",
+                "width_ft": 6.83,
+                "length_ft": 5.0,
+                "area_sqft": 34.17,
+                "attached_to": "master_1"
+            }
+        },
+        {
+            "requirement_id": "bathroom_1_waterproofing",
+            "scope": "room",
+            "room_type": "Bathroom",
+            "category": "waterproofing",
+            "context": {
+                "room_id": "bathroom_1",
+                "width_ft": 6.83,
+                "length_ft": 5.0,
+                "area_sqft": 34.17,
+                "attached_to": "master_1"
+            }
+        },
+        {
+            "requirement_id": "bathroom_1_window",
+            "scope": "room",
+            "room_type": "Bathroom",
+            "category": "window",
+            "context": {
+                "room_id": "bathroom_1",
+                "width_ft": 6.83,
+                "length_ft": 5.0,
+                "area_sqft": 34.17,
+                "attached_to": "master_1",
+                "window_ids": [
+                    "window_6"
+                ],
+                "conditional": true,
+                "note": "Material option for preliminary window candidates only."
+            }
+        },
+        {
+            "requirement_id": "bathroom_2_flooring",
+            "scope": "room",
+            "room_type": "Bathroom",
+            "category": "flooring",
+            "context": {
+                "room_id": "bathroom_2",
+                "width_ft": 4.0,
+                "length_ft": 5.0,
+                "area_sqft": 20.0,
+                "attached_to": null
+            }
+        },
+        {
+            "requirement_id": "bathroom_2_wall_finish",
+            "scope": "room",
+            "room_type": "Bathroom",
+            "category": "wall_finish",
+            "context": {
+                "room_id": "bathroom_2",
+                "width_ft": 4.0,
+                "length_ft": 5.0,
+                "area_sqft": 20.0,
+                "attached_to": null
+            }
+        },
+        {
+            "requirement_id": "bathroom_2_waterproofing",
+            "scope": "room",
+            "room_type": "Bathroom",
+            "category": "waterproofing",
+            "context": {
+                "room_id": "bathroom_2",
+                "width_ft": 4.0,
+                "length_ft": 5.0,
+                "area_sqft": 20.0,
+                "attached_to": null
+            }
+        },
+        {
+            "requirement_id": "kitchen_1_flooring",
+            "scope": "room",
+            "room_type": "Kitchen",
+            "category": "flooring",
+            "context": {
+                "room_id": "kitchen_1",
+                "width_ft": 9.17,
+                "length_ft": 8.0,
+                "area_sqft": 73.33,
+                "attached_to": null
+            }
+        },
+        {
+            "requirement_id": "kitchen_1_wall_finish",
+            "scope": "room",
+            "room_type": "Kitchen",
+            "category": "wall_finish",
+            "context": {
+                "room_id": "kitchen_1",
+                "width_ft": 9.17,
+                "length_ft": 8.0,
+                "area_sqft": 73.33,
+                "attached_to": null
+            }
+        },
+        {
+            "requirement_id": "kitchen_1_countertop",
+            "scope": "room",
+            "room_type": "Kitchen",
+            "category": "countertop",
+            "context": {
+                "room_id": "kitchen_1",
+                "width_ft": 9.17,
+                "length_ft": 8.0,
+                "area_sqft": 73.33,
+                "attached_to": null
+            }
+        },
+        {
+            "requirement_id": "kitchen_1_waterproofing",
+            "scope": "room",
+            "room_type": "Kitchen",
+            "category": "waterproofing",
+            "context": {
+                "room_id": "kitchen_1",
+                "width_ft": 9.17,
+                "length_ft": 8.0,
+                "area_sqft": 73.33,
+                "attached_to": null
+            }
+        },
+        {
+            "requirement_id": "kitchen_1_window",
+            "scope": "room",
+            "room_type": "Kitchen",
+            "category": "window",
+            "context": {
+                "room_id": "kitchen_1",
+                "width_ft": 9.17,
+                "length_ft": 8.0,
+                "area_sqft": 73.33,
+                "attached_to": null,
+                "window_ids": [
+                    "window_5"
+                ],
+                "conditional": true,
+                "note": "Material option for preliminary window candidates only."
+            }
+        },
+        {
+            "requirement_id": "dining_1_flooring",
+            "scope": "room",
+            "room_type": "DiningRoom",
+            "category": "flooring",
+            "context": {
+                "room_id": "dining_1",
+                "width_ft": 9.17,
+                "length_ft": 11.0,
+                "area_sqft": 100.83,
+                "attached_to": null
+            }
+        },
+        {
+            "requirement_id": "dining_1_wall_finish",
+            "scope": "room",
+            "room_type": "DiningRoom",
+            "category": "wall_finish",
+            "context": {
+                "room_id": "dining_1",
+                "width_ft": 9.17,
+                "length_ft": 11.0,
+                "area_sqft": 100.83,
+                "attached_to": null
+            }
+        },
+        {
+            "requirement_id": "dining_1_window",
+            "scope": "room",
+            "room_type": "DiningRoom",
+            "category": "window",
+            "context": {
+                "room_id": "dining_1",
+                "width_ft": 9.17,
+                "length_ft": 11.0,
+                "area_sqft": 100.83,
+                "attached_to": null,
+                "window_ids": [
+                    "window_3"
+                ],
+                "conditional": true,
+                "note": "Material option for preliminary window candidates only."
+            }
+        }
+    ],
+    "door_requirements": [
+        {
+            "requirement_id": "door_1_material",
+            "scope": "door",
+            "room_type": "Bathroom",
+            "category": "door",
+            "context": {
+                "door_id": "door_1",
+                "door_type": "internal",
+                "room_a": "bathroom_1",
+                "room_b": "master_1",
+                "connected_room_types": [
+                    "Bathroom",
+                    "MasterRoom"
+                ],
+                "width_inches": 30,
+                "width_ft": 2.5
+            }
+        },
+        {
+            "requirement_id": "door_2_material",
+            "scope": "door",
+            "room_type": "Bathroom",
+            "category": "door",
+            "context": {
+                "door_id": "door_2",
+                "door_type": "internal",
+                "room_a": "bathroom_2",
+                "room_b": "living_1",
+                "connected_room_types": [
+                    "Bathroom",
+                    "LivingRoom"
+                ],
+                "width_inches": 30,
+                "width_ft": 2.5
+            }
+        },
+        {
+            "requirement_id": "door_3_material",
+            "scope": "door",
+            "room_type": "CommonRoom",
+            "category": "door",
+            "context": {
+                "door_id": "door_3",
+                "door_type": "internal",
+                "room_a": "bedroom_1",
+                "room_b": "living_1",
+                "connected_room_types": [
+                    "CommonRoom",
+                    "LivingRoom"
+                ],
+                "width_inches": 32,
+                "width_ft": 2.67
+            }
+        },
+        {
+            "requirement_id": "door_4_material",
+            "scope": "door",
+            "room_type": "Kitchen",
+            "category": "door",
+            "context": {
+                "door_id": "door_4",
+                "door_type": "internal",
+                "room_a": "dining_1",
+                "room_b": "kitchen_1",
+                "connected_room_types": [
+                    "DiningRoom",
+                    "Kitchen"
+                ],
+                "width_inches": 32,
+                "width_ft": 2.67
+            }
+        },
+        {
+            "requirement_id": "door_5_material",
+            "scope": "door",
+            "room_type": "DiningRoom",
+            "category": "door",
+            "context": {
+                "door_id": "door_5",
+                "door_type": "internal",
+                "room_a": "dining_1",
+                "room_b": "living_1",
+                "connected_room_types": [
+                    "DiningRoom",
+                    "LivingRoom"
+                ],
+                "width_inches": 32,
+                "width_ft": 2.67
+            }
+        },
+        {
+            "requirement_id": "door_6_material",
+            "scope": "door",
+            "room_type": "MasterRoom",
+            "category": "door",
+            "context": {
+                "door_id": "door_6",
+                "door_type": "internal",
+                "room_a": "dining_1",
+                "room_b": "master_1",
+                "connected_room_types": [
+                    "DiningRoom",
+                    "MasterRoom"
+                ],
+                "width_inches": 32,
+                "width_ft": 2.67
+            }
+        },
+        {
+            "requirement_id": "main_entrance_material",
+            "scope": "door",
+            "room_type": "Building",
+            "category": "door",
+            "context": {
+                "door_id": "main_entrance",
+                "door_type": "main_entrance",
+                "room_a": "EXTERIOR",
+                "room_b": "living_1",
+                "connected_room_types": [
+                    "LivingRoom"
+                ],
+                "width_inches": 36,
+                "width_ft": 3.0
+            }
+        }
+    ],
+    "requirements": [
+        {
+            "requirement_id": "building_wall",
+            "scope": "building",
+            "room_type": "Building",
+            "category": "wall",
+            "context": {
+                "building_area_sqft": 580.0
+            }
+        },
+        {
+            "requirement_id": "building_roofing",
+            "scope": "building",
+            "room_type": "Building",
+            "category": "roofing",
+            "context": {
+                "building_area_sqft": 580.0
+            }
+        },
+        {
+            "requirement_id": "building_wall_finish",
+            "scope": "building",
+            "room_type": "Building",
+            "category": "wall_finish",
+            "context": {
+                "building_area_sqft": 580.0
+            }
+        },
+        {
+            "requirement_id": "building_waterproofing",
+            "scope": "building",
+            "room_type": "Building",
+            "category": "waterproofing",
+            "context": {
+                "building_area_sqft": 580.0,
+                "conditional": true,
+                "note": "Waterproofing system depends on the selected roof assembly and professional design."
+            }
+        },
+        {
+            "requirement_id": "living_1_flooring",
+            "scope": "room",
+            "room_type": "LivingRoom",
+            "category": "flooring",
+            "context": {
+                "room_id": "living_1",
+                "width_ft": 10.83,
+                "length_ft": 13.0,
+                "area_sqft": 140.83,
+                "attached_to": null
+            }
+        },
+        {
+            "requirement_id": "living_1_wall_finish",
+            "scope": "room",
+            "room_type": "LivingRoom",
+            "category": "wall_finish",
+            "context": {
+                "room_id": "living_1",
+                "width_ft": 10.83,
+                "length_ft": 13.0,
+                "area_sqft": 140.83,
+                "attached_to": null
+            }
+        },
+        {
+            "requirement_id": "living_1_window",
+            "scope": "room",
+            "room_type": "LivingRoom",
+            "category": "window",
+            "context": {
+                "room_id": "living_1",
+                "width_ft": 10.83,
+                "length_ft": 13.0,
+                "area_sqft": 140.83,
+                "attached_to": null,
+                "window_ids": [
+                    "window_1"
+                ],
+                "conditional": true,
+                "note": "Material option for preliminary window candidates only."
+            }
+        },
+        {
+            "requirement_id": "master_1_flooring",
+            "scope": "room",
+            "room_type": "MasterRoom",
+            "category": "flooring",
+            "context": {
+                "room_id": "master_1",
+                "width_ft": 10.83,
+                "length_ft": 11.0,
+                "area_sqft": 119.17,
+                "attached_to": null
+            }
+        },
+        {
+            "requirement_id": "master_1_wall_finish",
+            "scope": "room",
+            "room_type": "MasterRoom",
+            "category": "wall_finish",
+            "context": {
+                "room_id": "master_1",
+                "width_ft": 10.83,
+                "length_ft": 11.0,
+                "area_sqft": 119.17,
+                "attached_to": null
+            }
+        },
+        {
+            "requirement_id": "master_1_window",
+            "scope": "room",
+            "room_type": "MasterRoom",
+            "category": "window",
+            "context": {
+                "room_id": "master_1",
+                "width_ft": 10.83,
+                "length_ft": 11.0,
+                "area_sqft": 119.17,
+                "attached_to": null,
+                "window_ids": [
+                    "window_2"
+                ],
+                "conditional": true,
+                "note": "Material option for preliminary window candidates only."
+            }
+        },
+        {
+            "requirement_id": "bedroom_1_flooring",
+            "scope": "room",
+            "room_type": "CommonRoom",
+            "category": "flooring",
+            "context": {
+                "room_id": "bedroom_1",
+                "width_ft": 9.17,
+                "length_ft": 10.0,
+                "area_sqft": 91.67,
+                "attached_to": null
+            }
+        },
+        {
+            "requirement_id": "bedroom_1_wall_finish",
+            "scope": "room",
+            "room_type": "CommonRoom",
+            "category": "wall_finish",
+            "context": {
+                "room_id": "bedroom_1",
+                "width_ft": 9.17,
+                "length_ft": 10.0,
+                "area_sqft": 91.67,
+                "attached_to": null
+            }
+        },
+        {
+            "requirement_id": "bedroom_1_window",
+            "scope": "room",
+            "room_type": "CommonRoom",
+            "category": "window",
+            "context": {
+                "room_id": "bedroom_1",
+                "width_ft": 9.17,
+                "length_ft": 10.0,
+                "area_sqft": 91.67,
+                "attached_to": null,
+                "window_ids": [
+                    "window_4"
+                ],
+                "conditional": true,
+                "note": "Material option for preliminary window candidates only."
+            }
+        },
+        {
+            "requirement_id": "bathroom_1_flooring",
+            "scope": "room",
+            "room_type": "Bathroom",
+            "category": "flooring",
+            "context": {
+                "room_id": "bathroom_1",
+                "width_ft": 6.83,
+                "length_ft": 5.0,
+                "area_sqft": 34.17,
+                "attached_to": "master_1"
+            }
+        },
+        {
+            "requirement_id": "bathroom_1_wall_finish",
+            "scope": "room",
+            "room_type": "Bathroom",
+            "category": "wall_finish",
+            "context": {
+                "room_id": "bathroom_1",
+                "width_ft": 6.83,
+                "length_ft": 5.0,
+                "area_sqft": 34.17,
+                "attached_to": "master_1"
+            }
+        },
+        {
+            "requirement_id": "bathroom_1_waterproofing",
+            "scope": "room",
+            "room_type": "Bathroom",
+            "category": "waterproofing",
+            "context": {
+                "room_id": "bathroom_1",
+                "width_ft": 6.83,
+                "length_ft": 5.0,
+                "area_sqft": 34.17,
+                "attached_to": "master_1"
+            }
+        },
+        {
+            "requirement_id": "bathroom_1_window",
+            "scope": "room",
+            "room_type": "Bathroom",
+            "category": "window",
+            "context": {
+                "room_id": "bathroom_1",
+                "width_ft": 6.83,
+                "length_ft": 5.0,
+                "area_sqft": 34.17,
+                "attached_to": "master_1",
+                "window_ids": [
+                    "window_6"
+                ],
+                "conditional": true,
+                "note": "Material option for preliminary window candidates only."
+            }
+        },
+        {
+            "requirement_id": "bathroom_2_flooring",
+            "scope": "room",
+            "room_type": "Bathroom",
+            "category": "flooring",
+            "context": {
+                "room_id": "bathroom_2",
+                "width_ft": 4.0,
+                "length_ft": 5.0,
+                "area_sqft": 20.0,
+                "attached_to": null
+            }
+        },
+        {
+            "requirement_id": "bathroom_2_wall_finish",
+            "scope": "room",
+            "room_type": "Bathroom",
+            "category": "wall_finish",
+            "context": {
+                "room_id": "bathroom_2",
+                "width_ft": 4.0,
+                "length_ft": 5.0,
+                "area_sqft": 20.0,
+                "attached_to": null
+            }
+        },
+        {
+            "requirement_id": "bathroom_2_waterproofing",
+            "scope": "room",
+            "room_type": "Bathroom",
+            "category": "waterproofing",
+            "context": {
+                "room_id": "bathroom_2",
+                "width_ft": 4.0,
+                "length_ft": 5.0,
+                "area_sqft": 20.0,
+                "attached_to": null
+            }
+        },
+        {
+            "requirement_id": "kitchen_1_flooring",
+            "scope": "room",
+            "room_type": "Kitchen",
+            "category": "flooring",
+            "context": {
+                "room_id": "kitchen_1",
+                "width_ft": 9.17,
+                "length_ft": 8.0,
+                "area_sqft": 73.33,
+                "attached_to": null
+            }
+        },
+        {
+            "requirement_id": "kitchen_1_wall_finish",
+            "scope": "room",
+            "room_type": "Kitchen",
+            "category": "wall_finish",
+            "context": {
+                "room_id": "kitchen_1",
+                "width_ft": 9.17,
+                "length_ft": 8.0,
+                "area_sqft": 73.33,
+                "attached_to": null
+            }
+        },
+        {
+            "requirement_id": "kitchen_1_countertop",
+            "scope": "room",
+            "room_type": "Kitchen",
+            "category": "countertop",
+            "context": {
+                "room_id": "kitchen_1",
+                "width_ft": 9.17,
+                "length_ft": 8.0,
+                "area_sqft": 73.33,
+                "attached_to": null
+            }
+        },
+        {
+            "requirement_id": "kitchen_1_waterproofing",
+            "scope": "room",
+            "room_type": "Kitchen",
+            "category": "waterproofing",
+            "context": {
+                "room_id": "kitchen_1",
+                "width_ft": 9.17,
+                "length_ft": 8.0,
+                "area_sqft": 73.33,
+                "attached_to": null
+            }
+        },
+        {
+            "requirement_id": "kitchen_1_window",
+            "scope": "room",
+            "room_type": "Kitchen",
+            "category": "window",
+            "context": {
+                "room_id": "kitchen_1",
+                "width_ft": 9.17,
+                "length_ft": 8.0,
+                "area_sqft": 73.33,
+                "attached_to": null,
+                "window_ids": [
+                    "window_5"
+                ],
+                "conditional": true,
+                "note": "Material option for preliminary window candidates only."
+            }
+        },
+        {
+            "requirement_id": "dining_1_flooring",
+            "scope": "room",
+            "room_type": "DiningRoom",
+            "category": "flooring",
+            "context": {
+                "room_id": "dining_1",
+                "width_ft": 9.17,
+                "length_ft": 11.0,
+                "area_sqft": 100.83,
+                "attached_to": null
+            }
+        },
+        {
+            "requirement_id": "dining_1_wall_finish",
+            "scope": "room",
+            "room_type": "DiningRoom",
+            "category": "wall_finish",
+            "context": {
+                "room_id": "dining_1",
+                "width_ft": 9.17,
+                "length_ft": 11.0,
+                "area_sqft": 100.83,
+                "attached_to": null
+            }
+        },
+        {
+            "requirement_id": "dining_1_window",
+            "scope": "room",
+            "room_type": "DiningRoom",
+            "category": "window",
+            "context": {
+                "room_id": "dining_1",
+                "width_ft": 9.17,
+                "length_ft": 11.0,
+                "area_sqft": 100.83,
+                "attached_to": null,
+                "window_ids": [
+                    "window_3"
+                ],
+                "conditional": true,
+                "note": "Material option for preliminary window candidates only."
+            }
+        },
+        {
+            "requirement_id": "door_1_material",
+            "scope": "door",
+            "room_type": "Bathroom",
+            "category": "door",
+            "context": {
+                "door_id": "door_1",
+                "door_type": "internal",
+                "room_a": "bathroom_1",
+                "room_b": "master_1",
+                "connected_room_types": [
+                    "Bathroom",
+                    "MasterRoom"
+                ],
+                "width_inches": 30,
+                "width_ft": 2.5
+            }
+        },
+        {
+            "requirement_id": "door_2_material",
+            "scope": "door",
+            "room_type": "Bathroom",
+            "category": "door",
+            "context": {
+                "door_id": "door_2",
+                "door_type": "internal",
+                "room_a": "bathroom_2",
+                "room_b": "living_1",
+                "connected_room_types": [
+                    "Bathroom",
+                    "LivingRoom"
+                ],
+                "width_inches": 30,
+                "width_ft": 2.5
+            }
+        },
+        {
+            "requirement_id": "door_3_material",
+            "scope": "door",
+            "room_type": "CommonRoom",
+            "category": "door",
+            "context": {
+                "door_id": "door_3",
+                "door_type": "internal",
+                "room_a": "bedroom_1",
+                "room_b": "living_1",
+                "connected_room_types": [
+                    "CommonRoom",
+                    "LivingRoom"
+                ],
+                "width_inches": 32,
+                "width_ft": 2.67
+            }
+        },
+        {
+            "requirement_id": "door_4_material",
+            "scope": "door",
+            "room_type": "Kitchen",
+            "category": "door",
+            "context": {
+                "door_id": "door_4",
+                "door_type": "internal",
+                "room_a": "dining_1",
+                "room_b": "kitchen_1",
+                "connected_room_types": [
+                    "DiningRoom",
+                    "Kitchen"
+                ],
+                "width_inches": 32,
+                "width_ft": 2.67
+            }
+        },
+        {
+            "requirement_id": "door_5_material",
+            "scope": "door",
+            "room_type": "DiningRoom",
+            "category": "door",
+            "context": {
+                "door_id": "door_5",
+                "door_type": "internal",
+                "room_a": "dining_1",
+                "room_b": "living_1",
+                "connected_room_types": [
+                    "DiningRoom",
+                    "LivingRoom"
+                ],
+                "width_inches": 32,
+                "width_ft": 2.67
+            }
+        },
+        {
+            "requirement_id": "door_6_material",
+            "scope": "door",
+            "room_type": "MasterRoom",
+            "category": "door",
+            "context": {
+                "door_id": "door_6",
+                "door_type": "internal",
+                "room_a": "dining_1",
+                "room_b": "master_1",
+                "connected_room_types": [
+                    "DiningRoom",
+                    "MasterRoom"
+                ],
+                "width_inches": 32,
+                "width_ft": 2.67
+            }
+        },
+        {
+            "requirement_id": "main_entrance_material",
+            "scope": "door",
+            "room_type": "Building",
+            "category": "door",
+            "context": {
+                "door_id": "main_entrance",
+                "door_type": "main_entrance",
+                "room_a": "EXTERIOR",
+                "room_b": "living_1",
+                "connected_room_types": [
+                    "LivingRoom"
+                ],
+                "width_inches": 36,
+                "width_ft": 3.0
+            }
+        }
+    ],
+    "building_requirement_count": 4,
+    "room_requirement_count": 24,
+    "door_requirement_count": 7,
+    "total_requirements": 35
+}

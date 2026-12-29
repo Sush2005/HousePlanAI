@@ -1,0 +1,122 @@
+
+{
+  "version": "1.0",
+  "name": "Indian Residential Vastu Knowledge Base",
+  "description": "Configurable traditional Vastu room placement preferences for residential floor planning.",
+  "reference_frame": "building_footprint",
+  "traditional_guidelines": true,
+  "scientifically_validated": false,
+  "sources_verified": false,
+  "rules": [
+    {
+      "id": "vastu_master_001",
+      "room_type": "MasterRoom",
+      "preferred_directions": ["SW"],
+      "alternative_directions": ["S", "W"],
+      "discouraged_directions": ["NE"],
+      "weight": 10,
+      "description": "Traditional Vastu commonly prefers the southwest zone for the master bedroom.",
+      "suggestion": "Consider placing the master bedroom toward the southwest, subject to layout feasibility.",
+      "sources": []
+    },
+    {
+      "id": "vastu_kitchen_001",
+      "room_type": "Kitchen",
+      "preferred_directions": ["SE"],
+      "alternative_directions": ["NW"],
+      "discouraged_directions": ["NE"],
+      "weight": 10,
+      "description": "The southeast is traditionally associated with the fire element and is commonly preferred for kitchens.",
+      "suggestion": "Consider southeast placement or northwest as an alternative.",
+      "sources": []
+    },
+    {
+      "id": "vastu_pooja_001",
+      "room_type": "PoojaRoom",
+      "preferred_directions": ["NE"],
+      "alternative_directions": ["N", "E"],
+      "discouraged_directions": ["SW"],
+      "weight": 10,
+      "description": "The northeast is commonly preferred for prayer and meditation spaces in traditional Vastu.",
+      "suggestion": "Consider placing the pooja room toward the northeast.",
+      "sources": []
+    },
+    {
+      "id": "vastu_living_001",
+      "room_type": "LivingRoom",
+      "preferred_directions": ["N", "E", "NE"],
+      "alternative_directions": ["NW"],
+      "discouraged_directions": [],
+      "weight": 8,
+      "description": "North, east and northeast zones are commonly preferred for living spaces.",
+      "suggestion": "Consider locating the living room toward the north, east or northeast.",
+      "sources": []
+    },
+    {
+      "id": "vastu_bedroom_001",
+      "room_type": "CommonRoom",
+      "preferred_directions": ["W", "NW"],
+      "alternative_directions": ["S"],
+      "discouraged_directions": [],
+      "weight": 7,
+      "description": "West and northwest are commonly considered for additional residential bedrooms.",
+      "suggestion": "Consider west or northwest placement according to the bedroom's intended use.",
+      "sources": []
+    },
+    {
+      "id": "vastu_bathroom_001",
+      "room_type": "Bathroom",
+      "preferred_directions": ["W", "NW"],
+      "alternative_directions": ["S"],
+      "discouraged_directions": ["NE", "C"],
+      "weight": 8,
+      "description": "Traditional residential Vastu often prefers bathrooms toward the west or northwest.",
+      "suggestion": "Consider west or northwest placement while preserving plumbing and bedroom accessibility.",
+      "sources": []
+    },
+    {
+      "id": "vastu_dining_001",
+      "room_type": "DiningRoom",
+      "preferred_directions": ["W"],
+      "alternative_directions": ["E", "NW"],
+      "discouraged_directions": [],
+      "weight": 5,
+      "description": "The west is a commonly suggested dining room direction in traditional Vastu.",
+      "suggestion": "Consider west placement while maintaining convenient access to the kitchen.",
+      "sources": []
+    },
+    {
+      "id": "vastu_storage_001",
+      "room_type": "Storage",
+      "preferred_directions": ["SW", "W"],
+      "alternative_directions": ["S"],
+      "discouraged_directions": ["NE"],
+      "weight": 4,
+      "description": "Southwest and west zones are commonly suggested for storage spaces.",
+      "suggestion": "Consider southwest or west placement for storage.",
+      "sources": []
+    },
+    {
+      "id": "vastu_garden_001",
+      "room_type": "Garden",
+      "preferred_directions": ["N", "E", "NE"],
+      "alternative_directions": ["NW"],
+      "discouraged_directions": [],
+      "weight": 4,
+      "description": "North and east open spaces are commonly preferred in traditional Vastu planning.",
+      "suggestion": "Consider north, east or northeast garden placement relative to the plot.",
+      "sources": []
+    },
+    {
+      "id": "vastu_parking_001",
+      "room_type": "Parking",
+      "preferred_directions": ["NW"],
+      "alternative_directions": ["N", "E"],
+      "discouraged_directions": [],
+      "weight": 4,
+      "description": "Northwest is a commonly suggested parking zone in some residential Vastu traditions.",
+      "suggestion": "Consider northwest parking while prioritizing safe vehicle access and road connectivity.",
+      "sources": []
+    }
+  ]
+}

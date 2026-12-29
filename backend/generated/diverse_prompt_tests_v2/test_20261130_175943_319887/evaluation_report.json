@@ -1,0 +1,13 @@
+{
+    "pipeline_version": "2.0",
+    "success": false,
+    "status": "RUNNING",
+    "prompt": "Design a single-storey, north-facing 2BHK residential house on a rectangular plot measuring 40 feet in width and 50 feet in length. The road is located on the northern side of the plot.",
+    "mode": "natural_language",
+    "output_directory": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\diverse_prompt_tests_v2\\test_20261130_175943_319887",
+    "stages": {},
+    "evaluation": null,
+    "failure_stage": null,
+    "error": null,
+    "total_execution_seconds": 120.331
+}

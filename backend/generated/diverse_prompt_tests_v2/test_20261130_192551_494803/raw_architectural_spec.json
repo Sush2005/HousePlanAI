@@ -1,0 +1,136 @@
+{
+    "plot": {
+        "width": 35.0,
+        "length": 45.0,
+        "unit": "ft",
+        "facing": "north"
+    },
+    "building": {
+        "total_floors": 1,
+        "floor_level": 0
+    },
+    "house_type": "1BHK",
+    "rooms": [
+        {
+            "id": "living_1",
+            "type": "LivingRoom",
+            "dimensions": {
+                "width": 16.0,
+                "length": 18.0,
+                "unit": "ft",
+                "mode": "exact"
+            },
+            "size": "large"
+        },
+        {
+            "id": "master_1",
+            "type": "MasterRoom",
+            "dimensions": {
+                "width": 14.0,
+                "length": 16.0,
+                "unit": "ft",
+                "mode": "exact"
+            }
+        },
+        {
+            "id": "bathroom_1",
+            "type": "Bathroom",
+            "dimensions": {
+                "width": 6.0,
+                "length": 8.0,
+                "unit": "ft",
+                "mode": "exact"
+            }
+        },
+        {
+            "id": "kitchen_1",
+            "type": "Kitchen",
+            "dimensions": {
+                "width": 10.0,
+                "length": 12.0,
+                "unit": "ft",
+                "mode": "exact"
+            }
+        },
+        {
+            "id": "dining_1",
+            "type": "DiningRoom",
+            "dimensions": {
+                "width": 10.0,
+                "length": 12.0,
+                "unit": "ft",
+                "mode": "exact"
+            }
+        },
+        {
+            "id": "pooja_1",
+            "type": "PoojaRoom",
+            "dimensions": {
+                "width": 4.0,
+                "length": 5.0,
+                "unit": "ft",
+                "mode": "exact"
+            },
+            "size": "small"
+        },
+        {
+            "id": "parking_1",
+            "type": "Parking",
+            "dimensions": {
+                "width": 9.0,
+                "length": 16.0,
+                "unit": "ft",
+                "mode": "exact"
+            }
+        },
+        {
+            "id": "garden_1",
+            "type": "Garden",
+            "dimensions": {
+                "width": 10.0,
+                "length": 12.0,
+                "unit": "ft",
+                "mode": "exact"
+            }
+        }
+    ],
+    "relationships": [
+        {
+            "type": "located_in",
+            "source": "living_1",
+            "location": "front",
+            "priority": "hard"
+        },
+        {
+            "type": "located_in",
+            "source": "master_1",
+            "location": "rear_left",
+            "priority": "hard"
+        },
+        {
+            "type": "located_in",
+            "source": "kitchen_1",
+            "location": "rear_right",
+            "priority": "hard"
+        },
+        {
+            "type": "located_in",
+            "source": "parking_1",
+            "location": "front_right",
+            "priority": "hard"
+        },
+        {
+            "type": "located_in",
+            "source": "garden_1",
+            "location": "front_left",
+            "priority": "hard"
+        },
+        {
+            "type": "near",
+            "source": "dining_1",
+            "target": "kitchen_1",
+            "priority": "soft",
+            "weight": 5
+        }
+    ]
+}

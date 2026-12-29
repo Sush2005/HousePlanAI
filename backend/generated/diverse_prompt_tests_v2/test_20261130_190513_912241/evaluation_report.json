@@ -1,0 +1,60 @@
+{
+    "pipeline_version": "2.0",
+    "success": false,
+    "status": "clarification_required",
+    "prompt": "Design a single-storey east-facing 2BHK house on a 50 by 60 feet plot. Include a large living room, a master bedroom measuring 14 by 15 feet, a common bedroom measuring 12 by 12 feet, an attached bathroom for the master bedroom, a common bathroom, a kitchen, a dining room and a small pooja room. Provide car parking in the front right region and a garden in the front left region. Place the dining room near the kitchen and the pooja room near the living room.",
+    "mode": "automatic",
+    "parser_used": "offline",
+    "router": {
+        "version": "2.0",
+        "parser_used": "offline",
+        "fallback_used": true,
+        "fallback_reason": "online_timeout",
+        "online_attempted": true,
+        "online_timeout_seconds": 25.0,
+        "online_elapsed_seconds": 25.031,
+        "total_elapsed_seconds": 25.032,
+        "requires_specification_review": false
+    },
+    "architectural_preferences": {
+        "main_entrance": {
+            "requested": false,
+            "direction": null,
+            "opens_into": null
+        },
+        "preserve_bedroom_privacy": false,
+        "common_bathroom_public_access": false,
+        "attached_bathroom_exclusive_access": false,
+        "minimize_unused_space": false
+    },
+    "specification_review": {
+        "required": false,
+        "approved": null
+    },
+    "output_directory": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\diverse_prompt_tests_v2\\test_20261130_190513_912241",
+    "stages": {
+        "1. INTELLIGENT PARSING": {
+            "execution_success": true,
+            "elapsed_seconds": 25.032
+        }
+    },
+    "evaluation": null,
+    "failure_stage": "1. INTELLIGENT PARSING",
+    "error": null,
+    "parser_response": {
+        "status": "clarification_required",
+        "message": "Additional information is required before generating your house plan.",
+        "can_generate_plan": false,
+        "questions": [
+            "Please clarify the relationship between dining room and kitchen.",
+            "Please clarify the relationship between pooja room and living room.",
+            "You mentioned 'dining room' 2 times. Are these separate rooms or references to the same room?",
+            "You mentioned 'pooja room' 2 times. Are these separate rooms or references to the same room?"
+        ],
+        "unsupported_requirements": [],
+        "warnings": [],
+        "assumptions": [],
+        "error": null
+    },
+    "total_execution_seconds": 25.035
+}

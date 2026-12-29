@@ -1,0 +1,62 @@
+{
+    "pipeline_version": "2.0",
+    "success": false,
+    "status": "clarification_required",
+    "prompt": "Design a 2BHK house on a 30 by 40 feet plot. Include a medium living room at the front, a master bedroom with an attached bathroom, one common bedroom, a common bathroom, a kitchen at the rear and a dining room near the kitchen. Place the master bedroom on the left side of the plot and the common bedroom on the right side. Preserve bedroom privacy and minimize unused indoor space.",
+    "mode": "automatic",
+    "parser_used": "offline",
+    "router": {
+        "version": "2.0",
+        "parser_used": "offline",
+        "fallback_used": true,
+        "fallback_reason": "online_timeout",
+        "online_attempted": true,
+        "online_timeout_seconds": 25.0,
+        "online_elapsed_seconds": 25.024,
+        "total_elapsed_seconds": 25.026,
+        "requires_specification_review": false
+    },
+    "architectural_preferences": {
+        "main_entrance": {
+            "requested": false,
+            "direction": null,
+            "opens_into": null
+        },
+        "preserve_bedroom_privacy": true,
+        "common_bathroom_public_access": false,
+        "attached_bathroom_exclusive_access": false,
+        "minimize_unused_space": true
+    },
+    "specification_review": {
+        "required": false,
+        "approved": null
+    },
+    "output_directory": "D:\\Sushmitha\\HousePlanAI\\backend\\generated\\diverse_prompt_tests_v2\\test_20261130_185821_192960",
+    "stages": {
+        "1. INTELLIGENT PARSING": {
+            "execution_success": true,
+            "elapsed_seconds": 25.026
+        }
+    },
+    "evaluation": null,
+    "failure_stage": "1. INTELLIGENT PARSING",
+    "error": null,
+    "parser_response": {
+        "status": "clarification_required",
+        "message": "Additional information is required before generating your house plan.",
+        "can_generate_plan": false,
+        "questions": [
+            "Which master bedroom should receive the requested location?",
+            "Which common bedroom should receive the requested location?",
+            "Which bedroom should bathroom_1 be attached to?",
+            "You requested 2BHK but specified 4 bedrooms. How many bedrooms do you need?",
+            "You mentioned 'master bedroom' 2 times. Are these separate rooms or references to the same room?",
+            "You mentioned 'common bedroom' 2 times. Are these separate rooms or references to the same room?"
+        ],
+        "unsupported_requirements": [],
+        "warnings": [],
+        "assumptions": [],
+        "error": null
+    },
+    "total_execution_seconds": 25.029
+}

@@ -1,0 +1,198 @@
+{
+    "version": "1.0",
+    "stage": "impossible_connectivity_testing",
+    "success": true,
+    "invalid_configurations": 8,
+    "correctly_rejected": 8,
+    "specification_level_rejections": 4,
+    "solver_level_rejections": 4,
+    "feasible_control_configurations": 4,
+    "feasible_controls_accepted": 4,
+    "invalid_geometry_exposed": 0,
+    "false_acceptances": 0,
+    "false_rejections": 0,
+    "unknown_results": 0,
+    "invalid_case_rejection_percentage": 100.0,
+    "feasible_control_acceptance_percentage": 100.0,
+    "tests_passed": 141,
+    "invalid_case_reports": [
+        {
+            "case": "Opposite horizontal directions",
+            "expected_status": "MODEL_BUILD_REJECTED",
+            "actual_status": "MODEL_BUILD_REJECTED",
+            "solver_status": null,
+            "correctly_rejected": true,
+            "geometry_available": false,
+            "message": "The architectural specification could not be converted into a valid spatial model. Please review the room and plot requirements.",
+            "execution_statistics": null
+        },
+        {
+            "case": "Opposite vertical directions",
+            "expected_status": "MODEL_BUILD_REJECTED",
+            "actual_status": "MODEL_BUILD_REJECTED",
+            "solver_status": null,
+            "correctly_rejected": true,
+            "geometry_available": false,
+            "message": "The architectural specification could not be converted into a valid spatial model. Please review the room and plot requirements.",
+            "execution_statistics": null
+        },
+        {
+            "case": "Circular directional dependency",
+            "expected_status": "MODEL_BUILD_REJECTED",
+            "actual_status": "MODEL_BUILD_REJECTED",
+            "solver_status": null,
+            "correctly_rejected": true,
+            "geometry_available": false,
+            "message": "The architectural specification could not be converted into a valid spatial model. Please review the room and plot requirements.",
+            "execution_statistics": null
+        },
+        {
+            "case": "Unknown attachment parent",
+            "expected_status": "MODEL_BUILD_REJECTED",
+            "actual_status": "MODEL_BUILD_REJECTED",
+            "solver_status": null,
+            "correctly_rejected": true,
+            "geometry_available": false,
+            "message": "The architectural specification could not be converted into a valid spatial model. Please review the room and plot requirements.",
+            "execution_statistics": null
+        },
+        {
+            "case": "Diagonal kitchen-dining connection",
+            "expected_status": "INFEASIBLE",
+            "actual_status": "INFEASIBLE",
+            "solver_status": "INFEASIBLE",
+            "correctly_rejected": true,
+            "geometry_available": false,
+            "message": "CP-SAT proved that the current mathematical constraints are infeasible.",
+            "execution_statistics": {
+                "wall_time_seconds": 0.0030544,
+                "user_time_seconds": 0.0030544,
+                "deterministic_time": 4.857999999999997e-06,
+                "num_conflicts": 0,
+                "num_branches": 0,
+                "num_booleans": 0
+            }
+        },
+        {
+            "case": "Diagonal bathroom attachment",
+            "expected_status": "INFEASIBLE",
+            "actual_status": "INFEASIBLE",
+            "solver_status": "INFEASIBLE",
+            "correctly_rejected": true,
+            "geometry_available": false,
+            "message": "CP-SAT proved that the current mathematical constraints are infeasible.",
+            "execution_statistics": {
+                "wall_time_seconds": 0.0012602000000000002,
+                "user_time_seconds": 0.0012603,
+                "deterministic_time": 4.857999999999997e-06,
+                "num_conflicts": 0,
+                "num_branches": 0,
+                "num_booleans": 0
+            }
+        },
+        {
+            "case": "Separated connected rooms",
+            "expected_status": "INFEASIBLE",
+            "actual_status": "INFEASIBLE",
+            "solver_status": "INFEASIBLE",
+            "correctly_rejected": true,
+            "geometry_available": false,
+            "message": "CP-SAT proved that the current mathematical constraints are infeasible.",
+            "execution_statistics": {
+                "wall_time_seconds": 0.0032795000000000003,
+                "user_time_seconds": 0.0032796,
+                "deterministic_time": 1.4324000000000004e-05,
+                "num_conflicts": 0,
+                "num_branches": 0,
+                "num_booleans": 0
+            }
+        },
+        {
+            "case": "Diagonal garden attachment",
+            "expected_status": "INFEASIBLE",
+            "actual_status": "INFEASIBLE",
+            "solver_status": "INFEASIBLE",
+            "correctly_rejected": true,
+            "geometry_available": false,
+            "message": "CP-SAT proved that the current mathematical constraints are infeasible.",
+            "execution_statistics": {
+                "wall_time_seconds": 0.0012469,
+                "user_time_seconds": 0.0012469,
+                "deterministic_time": 4.857999999999997e-06,
+                "num_conflicts": 0,
+                "num_branches": 0,
+                "num_booleans": 0
+            }
+        }
+    ],
+    "valid_control_reports": [
+        {
+            "case": "Kitchen connection after conflict removal",
+            "status": "SUCCESS",
+            "solver_status": "OPTIMAL",
+            "total_rooms": 8,
+            "remaining_relationships": 2,
+            "mandatory_connectivity_satisfaction": 100.0,
+            "geometry_available": true,
+            "execution_statistics": {
+                "wall_time_seconds": 0.0288043,
+                "user_time_seconds": 0.0288044,
+                "deterministic_time": 0.0011941918555200739,
+                "num_conflicts": 4,
+                "num_branches": 819,
+                "num_booleans": 145
+            }
+        },
+        {
+            "case": "Bathroom attachment after conflict removal",
+            "status": "SUCCESS",
+            "solver_status": "OPTIMAL",
+            "total_rooms": 8,
+            "remaining_relationships": 1,
+            "mandatory_connectivity_satisfaction": 100.0,
+            "geometry_available": true,
+            "execution_statistics": {
+                "wall_time_seconds": 0.0290064,
+                "user_time_seconds": 0.0290064,
+                "deterministic_time": 0.0014331295225351443,
+                "num_conflicts": 18,
+                "num_branches": 1255,
+                "num_booleans": 150
+            }
+        },
+        {
+            "case": "Separated connection after conflict removal",
+            "status": "SUCCESS",
+            "solver_status": "OPTIMAL",
+            "total_rooms": 8,
+            "remaining_relationships": 2,
+            "mandatory_connectivity_satisfaction": 100.0,
+            "geometry_available": true,
+            "execution_statistics": {
+                "wall_time_seconds": 0.030783400000000002,
+                "user_time_seconds": 0.030783400000000002,
+                "deterministic_time": 0.001504591988505166,
+                "num_conflicts": 25,
+                "num_branches": 1053,
+                "num_booleans": 152
+            }
+        },
+        {
+            "case": "Garden attachment after conflict removal",
+            "status": "SUCCESS",
+            "solver_status": "OPTIMAL",
+            "total_rooms": 8,
+            "remaining_relationships": 1,
+            "mandatory_connectivity_satisfaction": 100.0,
+            "geometry_available": true,
+            "execution_statistics": {
+                "wall_time_seconds": 0.027727500000000002,
+                "user_time_seconds": 0.0277276,
+                "deterministic_time": 0.0012072313768284357,
+                "num_conflicts": 25,
+                "num_branches": 827,
+                "num_booleans": 142
+            }
+        }
+    ]
+}
