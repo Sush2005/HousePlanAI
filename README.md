@@ -15,6 +15,12 @@ React and Vite (frontend), FastAPI and PyTorch (backend)
 
 ## Setup
 
+## Dataset
+The model was trained on a subset of 4,003 records prepared from
+Tell2Design (Leng et al., ACL 2023): 3,603 training, 200 validation and
+200 test. The data is not included here. Please obtain it from the
+original authors under their terms.
+
 ### Backend
 ```bash
 cd backend
